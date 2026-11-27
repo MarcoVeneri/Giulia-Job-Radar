@@ -8114,13 +8114,15 @@
         "scheduledFor": "2026-11-27T08:00:00+01:00",
         "startedAt": "2026-11-27T09:00:36.952+01:00",
         "recoveryStartedAt": "2026-11-27T09:11:46+01:00",
-        "heartbeatAt": "2026-11-27T09:11:46+01:00",
+        "heartbeatAt": "2026-11-27T09:12:57+01:00",
         "status": "running",
         "requiredSourcesTotal": 60,
-        "requiredSourcesChecked": 0,
-        "sourcesChecked": [],
+        "requiredSourcesChecked": 1,
+        "sourcesChecked": [
+          "Indeed API"
+        ],
         "sourcesUnavailable": [],
-        "queriesRun": 0,
+        "queriesRun": 30,
         "newJobs": null,
         "activeJobs": 235,
         "notes": "Recupero manuale dello slot fallito; avvio originale dal log automazione, nessun checkpoint originale nel repository.",
@@ -8128,6 +8130,30 @@
           "status": "failed",
           "completedAt": "2026-11-27T09:00:38.526+01:00",
           "error": "There was a problem with your scheduled task."
+        },
+        "indeedConnector": {
+          "status": "partial",
+          "startedAt": "2026-11-27T09:11:46+01:00",
+          "heartbeatAt": "2026-11-27T09:12:57+01:00",
+          "queriesPlanned": 10,
+          "queriesSucceeded": 1,
+          "entriesRead": 10,
+          "totalDeclared": 33,
+          "published": 0,
+          "queryLog": [
+            {
+              "query": "addetta vendita",
+              "location": "Montevarchi, Arezzo",
+              "status": "success",
+              "entriesRead": 10,
+              "totalDeclared": 33
+            }
+          ],
+          "errors": [
+            "Link abbreviati Indeed non apribili nel verificatore web; alcuni annunci riscontrati su fonti individuali indicizzate."
+          ],
+          "nativeHttpStatus": null,
+          "coverageLimits": "Solo prima query API; 10 risultati effettivi su 33 dichiarati."
         }
       }
     },
