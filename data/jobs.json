@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-12T08:13:03+01:00",
+  "generatedAt": "2026-11-27T09:13:21+01:00",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -4961,19 +4961,21 @@
       "category": "Vendita",
       "score": 9.4,
       "source": "Action / LinkedIn Jobs",
-      "url": "https://it.linkedin.com/jobs/view/addetto-a-alle-vendite-contratto-a-chiamata-at-action-4478462120",
+      "url": "https://it.action.jobs/offerte-di-lavoro/addettoa-alle-vendite-contratto-a-chiamata-e125633",
       "summary": "Rifornimento e riordino scaffali, assistenza clienti e attività di cassa nel punto vendita Action.",
       "checks": [
         "Pagina specifica verificata il 15/10/2026",
         "Sede verificata: Figline e Incisa Valdarno",
         "Pubblicato circa 23 ore prima del controllo",
         "Diploma e maggiore età richiesti",
-        "Retribuzione e inquadramento dichiarati; chiamata con almeno 24 ore di preavviso"
+        "Retribuzione e inquadramento dichiarati; chiamata con almeno 24 ore di preavviso",
+        "27/11/2026: riscontro API Indeed e pagina individuale ufficiale Action indicizzata oggi; codice 240025. Conservato ID e stato."
       ],
       "remote": false,
       "active": true,
       "firstSeenAt": "2026-10-15T14:58:02+02:00",
-      "firstSeenRun": "15:00"
+      "firstSeenRun": "15:00",
+      "originalUrl": "https://it.action.jobs/offerte-di-lavoro/addettoa-alle-vendite-contratto-a-chiamata-e125633"
     },
     {
       "id": "openjobmetis-figline-commerciale-138919",
@@ -8105,6 +8107,58 @@
       "active": true,
       "firstSeenAt": "2026-11-12T08:13:03+01:00",
       "firstSeenRun": "08:00"
+    },
+    {
+      "id": "indeed-edilizia-san-giorgio-reggello-24d238e61d229678",
+      "date": "2026-11-04",
+      "company": "Edilizia San Giorgio Srl",
+      "title": "Magazziniere mulettista",
+      "location": "Reggello (FI)",
+      "contract": "Full-time; tipologie contrattuali diverse indicate",
+      "salary": "1.600–1.900 €/mese (lordo/netto non dichiarato)",
+      "score": 6.5,
+      "url": "https://it.indeed.com/viewjob?jk=24d238e61d229678",
+      "summary": "Gestione materiali e attrezzature, carico/scarico con muletto; esperienza e uso del computer richiesti.",
+      "workMode": "In presenza",
+      "category": "Magazzino",
+      "source": "Indeed",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=24d238e61d229678",
+      "checks": [
+        "Annuncio restituito dall'API Indeed autorizzata il 27/11/2026",
+        "Pagina individuale Indeed identificata con corrispondenza di azienda, ruolo, località e descrizione",
+        "Annuncio presente anche nella ricerca Indeed indicizzata del 26–27 novembre 2026",
+        "Id e link confrontati con archivio; requisito esperienza da verificare prima di candidatura"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-11-27T09:13:21+01:00",
+      "firstSeenRun": "08:00"
+    },
+    {
+      "id": "indeed-spazio-terranuova-9109dba02ff8474b",
+      "date": "2026-11-04",
+      "company": "Spazio società cooperativa",
+      "title": "Magazziniere carrellista",
+      "location": "La Penna, Terranuova Bracciolini (AR)",
+      "contract": "Full-time; 08:00–17:00",
+      "salary": "1.300–1.400 €/mese (lordo/netto non dichiarato)",
+      "score": 6.5,
+      "url": "https://it.indeed.com/viewjob?jk=9109dba02ff8474b",
+      "summary": "Preparazione ordini e movimentazione merci; esperienza e uso del carrello elevatore tassativi.",
+      "workMode": "In presenza",
+      "category": "Magazzino",
+      "source": "Indeed",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=9109dba02ff8474b",
+      "checks": [
+        "Annuncio restituito dall'API Indeed autorizzata il 27/11/2026",
+        "Pagina individuale Indeed identificata con corrispondenza di azienda, ruolo, località e descrizione",
+        "Annuncio presente anche nella ricerca Indeed indicizzata del 26–27 novembre 2026",
+        "Id e link confrontati con archivio; requisito esperienza da verificare prima di candidatura"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-11-27T09:13:21+01:00",
+      "firstSeenRun": "08:00"
     }
   ],
   "audit": {
@@ -8114,18 +8168,22 @@
         "scheduledFor": "2026-11-27T08:00:00+01:00",
         "startedAt": "2026-11-27T09:00:36.952+01:00",
         "recoveryStartedAt": "2026-11-27T09:11:46+01:00",
-        "heartbeatAt": "2026-11-27T09:12:57+01:00",
-        "status": "running",
+        "heartbeatAt": "2026-11-27T09:13:21+01:00",
+        "status": "partial",
         "requiredSourcesTotal": 60,
         "requiredSourcesChecked": 1,
         "sourcesChecked": [
           "Indeed API"
         ],
-        "sourcesUnavailable": [],
-        "queriesRun": 30,
-        "newJobs": null,
-        "activeJobs": 235,
-        "notes": "Recupero manuale dello slot fallito; avvio originale dal log automazione, nessun checkpoint originale nel repository.",
+        "sourcesUnavailable": [
+          "LinkedIn: ricerca indicizzata riuscita, apertura individuale non riuscita (cache miss), verifica diretta incompleta",
+          "Adecco e Action: pagine individuali indicizzate, apertura diretta cache miss",
+          "Indeed: URL brevi non risolvibili nel verificatore web; riscontro tramite pagine individuali indicizzate e API"
+        ],
+        "queriesRun": 37,
+        "newJobs": 2,
+        "activeJobs": 237,
+        "notes": "Recupero manuale parziale. 4 query API con 17 righe effettivamente lette su 53 risultati dichiarati (non unici). Fonti web supplementari non equiparate a verifiche native complete. Pubblicati solo riscontri API con pagina individuale e presenza in elenco recente; nessuna chiusura generalizzata, nessun invio candidature. Non completate 60 fonti, né revisione integrale degli annunci storici; non certificato runtime automatico.",
         "previousAttempt": {
           "status": "failed",
           "completedAt": "2026-11-27T09:00:38.526+01:00",
@@ -8134,12 +8192,12 @@
         "indeedConnector": {
           "status": "partial",
           "startedAt": "2026-11-27T09:11:46+01:00",
-          "heartbeatAt": "2026-11-27T09:12:57+01:00",
+          "heartbeatAt": "2026-11-27T09:13:21+01:00",
           "queriesPlanned": 10,
-          "queriesSucceeded": 1,
-          "entriesRead": 10,
-          "totalDeclared": 33,
-          "published": 0,
+          "queriesSucceeded": 4,
+          "entriesRead": 17,
+          "totalDeclared": 53,
+          "published": 2,
           "queryLog": [
             {
               "query": "addetta vendita",
@@ -8147,13 +8205,82 @@
               "status": "success",
               "entriesRead": 10,
               "totalDeclared": 33
+            },
+            {
+              "query": "addetto mensa ristorazione",
+              "location": "Montevarchi, Arezzo",
+              "status": "success",
+              "entriesRead": 1,
+              "totalDeclared": 2
+            },
+            {
+              "query": "confezionamento produzione",
+              "location": "Montevarchi, Arezzo",
+              "status": "success",
+              "entriesRead": 2,
+              "totalDeclared": 5
+            },
+            {
+              "query": "magazziniere",
+              "location": "Montevarchi, Arezzo",
+              "status": "success",
+              "entriesRead": 4,
+              "totalDeclared": 13
             }
           ],
           "errors": [
             "Link abbreviati Indeed non apribili nel verificatore web; alcuni annunci riscontrati su fonti individuali indicizzate."
           ],
           "nativeHttpStatus": null,
-          "coverageLimits": "Solo prima query API; 10 risultati effettivi su 33 dichiarati."
+          "coverageLimits": "4 query API, unica area di interrogazione Montevarchi e raggio 15 miglia; verifica territoriale dei singoli risultati. Copertura API incompleta.",
+          "completedAt": "2026-11-27T09:13:21+01:00"
+        },
+        "completedAt": "2026-11-27T09:13:21+01:00",
+        "recoveryCompletedAt": "2026-11-27T09:13:21+01:00",
+        "extraSourcesChecked": [
+          "LinkedIn Jobs (indicizzato)",
+          "Action (pagina ufficiale indicizzata)",
+          "Adecco (indicizzato)",
+          "Randstad (pagina elenco aperta, snapshot non recente)",
+          "Synergie (indicizzato)",
+          "Manpower (indicizzato)",
+          "Gi Group (indicizzato)",
+          "Life In (indicizzato)",
+          "ARTI Toscana (indicizzato)",
+          "HelpLavoro (discovery)",
+          "Sodexo (discovery)",
+          "Staff (discovery)"
+        ],
+        "companiesChecked": [
+          "Action",
+          "Euronics",
+          "Gamelife",
+          "MediaWorld",
+          "Unicomm",
+          "GrandVision",
+          "Cooperativa Skills",
+          "Edilizia San Giorgio",
+          "Spazio società cooperativa"
+        ],
+        "verifiedNewJobs": 2,
+        "layersCompleted": [
+          "lettura archivio",
+          "checkpoint GitHub",
+          "4 query Indeed API",
+          "ricerca web indicizzata",
+          "deduplicazione dei candidati selezionati",
+          "salvataggio parziale"
+        ],
+        "secondPassSources": [
+          "Indeed",
+          "LinkedIn (ricerca web)",
+          "Action"
+        ],
+        "linkedinProbe": {
+          "status": "partial",
+          "method": "ricerca web indicizzata",
+          "directVerification": false,
+          "error": "cache miss sulle aperture individuali"
         }
       }
     },
