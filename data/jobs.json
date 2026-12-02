@@ -8676,6 +8676,15 @@
         ]
       },
       "notes": "Intervento manuale fuori slot. Verifica delle pagine individuali selezionate. Copertura parziale."
+    },
+    "employerRecovery": {
+      "manual-46828758240": {
+        "startedAt": "2026-12-02T07:57:48.050136+01:00",
+        "status": "running",
+        "newJobs": null,
+        "sourcesChecked": [],
+        "errors": {}
+      }
     }
   }
 }
