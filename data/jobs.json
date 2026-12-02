@@ -11055,6 +11055,15 @@
             "pagination": "Risultati indicizzati, copertura limitata"
           }
         }
+      },
+      "15:30": {
+        "scheduledFor": "2026-12-02T15:30:00+01:00",
+        "startedAt": "2026-12-02T14:34:16.322Z",
+        "heartbeatAt": "2026-12-02T14:34:16.322Z",
+        "status": "running",
+        "newJobs": null,
+        "delaySeconds": 256,
+        "requiredSourcesTotal": 10
       }
     },
     "history": {
