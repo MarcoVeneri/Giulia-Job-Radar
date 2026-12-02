@@ -1,7 +1,145 @@
 {
-  "generatedAt": "2026-12-02T09:16:12.182Z",
+  "generatedAt": "2026-12-02T14:37:42.056Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "gigroup-1407759",
+      "date": "2026-12-02",
+      "title": "Addetti alla caffetteria – Firenze centro",
+      "company": "Locale tramite Gi Group",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "contract": "Assunzione diretta per 3–6 mesi, full-time o part-time",
+      "salary": "20.416 € lordi annui per il full-time",
+      "summary": "Servizio di caffetteria su turni, anche nei weekend e festivi.",
+      "score": 8,
+      "source": "Gi Group",
+      "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetti-e-alla-caffetteria-full-o-part-time/1407759/",
+      "originalUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetti-e-alla-caffetteria-full-o-part-time/1407759/",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e confrontata con profilo e comune il 2 dicembre 2026"
+      ],
+      "firstSeenAt": "2026-12-02T14:37:42.056Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "synergie-361634",
+      "date": "2026-12-02",
+      "title": "Banconista di caffetteria",
+      "company": "Azienda cliente tramite Synergie",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "contract": "Somministrazione di un mese prorogabile, part-time 24 ore",
+      "salary": "Non dichiarato",
+      "summary": "Caffetteria in centro, con turni nella fascia 05:30–21:30. Esperienza di banco e conoscenza HACCP.",
+      "score": 8,
+      "source": "Synergie Italia",
+      "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/banconista-addettoa-alla-caffetteria-361634",
+      "originalUrl": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/banconista-addettoa-alla-caffetteria-361634",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e confrontata con profilo e comune il 2 dicembre 2026"
+      ],
+      "firstSeenAt": "2026-12-02T14:37:42.056Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "linkedin-4492441212",
+      "date": "2026-12-02",
+      "title": "Barista",
+      "company": "La Ménagère",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "contract": "Full-time",
+      "salary": "Non dichiarato",
+      "summary": "Preparazione bevande, gestione ordini e servizio al banco. Inglese di base preferenziale.",
+      "score": 8,
+      "source": "LinkedIn Jobs",
+      "url": "https://it.linkedin.com/jobs/view/barista-at-la-m%C3%A9nag%C3%A8re-4492441212",
+      "originalUrl": "https://it.linkedin.com/jobs/view/barista-at-la-m%C3%A9nag%C3%A8re-4492441212",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e confrontata con profilo e comune il 2 dicembre 2026"
+      ],
+      "firstSeenAt": "2026-12-02T14:37:42.056Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "randstad-e07fce72",
+      "date": "2026-12-02",
+      "title": "Magazziniere con patentino muletto",
+      "company": "Azienda cliente tramite Randstad",
+      "location": "Arezzo",
+      "category": "Magazzino",
+      "contract": "Somministrazione full-time, CCNL Chimico",
+      "salary": "21.000–26.000 € lordi annui",
+      "summary": "Ricerca rivolta a chi ha esperienza e patentino del muletto. Scadenza 16 dicembre.",
+      "score": 8,
+      "source": "Randstad Italia",
+      "url": "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_arezzo_e07fce72-44ec-43df-ac4a-86a724bd020b/",
+      "originalUrl": "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_arezzo_e07fce72-44ec-43df-ac4a-86a724bd020b/",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e confrontata con profilo e comune il 2 dicembre 2026"
+      ],
+      "firstSeenAt": "2026-12-02T14:37:42.056Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-e8fdf2a90985938c",
+      "date": "2026-12-02",
+      "title": "Promoter piccoli elettrodomestici",
+      "company": "Free-Way S.r.l.",
+      "location": "Arezzo",
+      "category": "Vendita",
+      "contract": "Giornate promozionali",
+      "salary": "50 € al giorno",
+      "summary": "Presso Euronics Butali il 5, 6, 12, 13, 18, 19 e 20 dicembre, dalle 10:30 alle 19:30 con pausa.",
+      "score": 8,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=e8fdf2a90985938c",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=e8fdf2a90985938c",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e confrontata con profilo e comune il 2 dicembre 2026"
+      ],
+      "firstSeenAt": "2026-12-02T14:37:42.056Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "manpower-1066482",
+      "date": "2026-12-02",
+      "title": "Addetti ai banchi macelleria e pescheria",
+      "company": "Insegna GDO tramite Manpower",
+      "location": "Arezzo",
+      "category": "Vendita",
+      "contract": "Assunzione diretta, durata secondo esperienza",
+      "salary": "23.240 € lordi annui per il full-time",
+      "summary": "Richiesta esperienza in ristorazione o GDO. Turni anche nei festivi. Scadenza 4 dicembre.",
+      "score": 8,
+      "source": "Manpower Italia",
+      "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/amministrazione/addettie-supermercato-arezzo/1066482",
+      "originalUrl": "https://www.manpower.it/it/annuncio-lavoro/gdo/amministrazione/addettie-supermercato-arezzo/1066482",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e confrontata con profilo e comune il 2 dicembre 2026"
+      ],
+      "firstSeenAt": "2026-12-02T14:37:42.056Z",
+      "firstSeenRun": "15:30"
+    },
     {
       "id": "indeed-d988e350085cf795",
       "date": "2026-11-30",
@@ -11059,9 +11197,9 @@
       "15:30": {
         "scheduledFor": "2026-12-02T15:30:00+01:00",
         "startedAt": "2026-12-02T14:34:16.322Z",
-        "heartbeatAt": "2026-12-02T14:36:43.818Z",
-        "status": "running",
-        "newJobs": null,
+        "heartbeatAt": "2026-12-02T14:37:42.056Z",
+        "status": "partial",
+        "newJobs": 6,
         "delaySeconds": 256,
         "requiredSourcesTotal": 10,
         "indeedConnector": {
@@ -11155,7 +11293,621 @@
             "https://it.linkedin.com/jobs/view/barista-at-la-m%C3%A9nag%C3%A8re-4492441212",
             "https://it.linkedin.com/jobs/view/arezzo-ar-operai-e-settore-pelletteria-at-elasio-agenzia-per-il-lavoro-4481747629"
           ]
-        }
+        },
+        "completedAt": "2026-12-02T14:37:42.056Z",
+        "verifiedNewJobs": 6,
+        "newJobIds": [
+          "manpower-1066482",
+          "indeed-e8fdf2a90985938c",
+          "randstad-e07fce72",
+          "linkedin-4492441212",
+          "synergie-361634",
+          "gigroup-1407759"
+        ],
+        "activeJobs": 258,
+        "sourceChecks": [
+          {
+            "name": "LinkedIn Jobs",
+            "status": "partial",
+            "method": "Ricerca indicizzata e consultazione schede originali",
+            "queries": [
+              "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026"
+            ],
+            "distinctSearchLinks": 49,
+            "pages": [
+              {
+                "url": "https://it.linkedin.com/jobs/view/aiuto-commessa-at-la-via-del-t%C3%A8-4467985960",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/add-accettazione-e-vendita-ricambi-auto-firenze-campi-bisenzio-at-norauto-italia-4496638136",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/contract-support-assistente-di-commessa-firenze-at-cbre-global-workplace-solutions-gws-4483597729",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/bartender-ostello-bello-firenze-at-ostello-bello-4489371843",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/provincia-di-arezzo-addetti-e-alla-ristorazione-at-elasio-agenzia-per-il-lavoro-4483442761",
+                "result": "apertura non riuscita"
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/barista-at-la-m%C3%A9nag%C3%A8re-4492441212",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/arezzo-ar-operai-e-settore-pelletteria-at-elasio-agenzia-per-il-lavoro-4481747629",
+                "result": "aperta"
+              }
+            ],
+            "additionalVerifiedUrls": [],
+            "pagination": "Risultati indicizzati limitati e selezione delle schede, paginazione non integrale",
+            "published": 1
+          },
+          {
+            "name": "Randstad Italia",
+            "status": "partial",
+            "method": "Ricerca indicizzata e consultazione schede originali",
+            "queries": [
+              "site:randstad.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:randstad.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:randstad.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:randstad.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:randstad.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:randstad.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:randstad.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:randstad.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:randstad.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:randstad.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:randstad.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:randstad.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:randstad.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:randstad.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:randstad.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:randstad.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026"
+            ],
+            "distinctSearchLinks": 35,
+            "pages": [
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/cassiere-settore-gdo-fmnb-firenze-e-provincia_firenze_3a96d85b-b0d7-4ac0-ab95-55ff13f08d6b/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/barista-aeroporto-firenze_firenze_b996a599-9bf6-4f73-9a52-000e26b89c45/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/macchinista-di-produzione-pelletteria-borse_scandicci_48f98cab-fdcf-4a48-8f07-f1d1e7c199de/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/modellista-cad-borse-e-slg_firenze_9cb1105d-9386-4b2b-99e1-1f225d624495/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_arezzo_e07fce72-44ec-43df-ac4a-86a724bd020b/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/operaio-generico-pelletteria-mfnb_figline-e-incisa-valdarno_321bc1b6-41df-43c8-b044-3a33d3822706/",
+                "result": "aperta"
+              }
+            ],
+            "additionalVerifiedUrls": [],
+            "pagination": "Risultati indicizzati limitati e selezione delle schede, paginazione non integrale",
+            "published": 1
+          },
+          {
+            "name": "Gi Group",
+            "status": "partial",
+            "method": "Ricerca indicizzata e consultazione schede originali",
+            "queries": [
+              "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:gigroup.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:gigroup.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:gigroup.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:gigroup.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:gigroup.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:gigroup.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:gigroup.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:gigroup.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:gigroup.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:gigroup.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:gigroup.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:gigroup.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026"
+            ],
+            "distinctSearchLinks": 44,
+            "pages": [
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetti-e-alla-caffetteria-full-o-part-time/1407759/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/sesto-fiorentino-firenze-barista/1407695/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/marciano-della-chiana-arezzo-magazziniere-accettazione-merci/1398481/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/sesto-fiorentino-firenze-capo-reparto-addetto-a-al-magazzino/1414543/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-magazziniere-mulettista-azienda-farmaceutica/1384803/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/montevarchi-arezzo-geometra-progettista-impianti-galvanici-e-trattamento-acque/1384795/",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro/toscana-re/firenze-pr/vinci-ci/",
+                "result": "aperta"
+              }
+            ],
+            "additionalVerifiedUrls": [],
+            "pagination": "Risultati indicizzati limitati e selezione delle schede, paginazione non integrale",
+            "published": 1
+          },
+          {
+            "name": "Indeed Italia",
+            "status": "partial",
+            "method": "Ricerca indicizzata e consultazione schede originali",
+            "queries": [
+              "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:it.indeed.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:it.indeed.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:it.indeed.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:it.indeed.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:it.indeed.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:it.indeed.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:it.indeed.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:it.indeed.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026"
+            ],
+            "distinctSearchLinks": 49,
+            "pages": [
+              {
+                "url": "https://it.indeed.com/viewjob?jk=e8fdf2a90985938c",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=50e1eb86873976b0",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=fd7f36252eb0dcf4",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=5567d8490a195807",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=86de6f2717c54fe7",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=e9cffa6e5ef5ef04",
+                "result": "aperta"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=d8ee9d6ab1b218c4",
+                "result": "aperta"
+              }
+            ],
+            "additionalVerifiedUrls": [],
+            "pagination": "Risultati indicizzati limitati e selezione delle schede, paginazione non integrale",
+            "published": 1
+          },
+          {
+            "name": "Adecco Italia",
+            "status": "partial",
+            "method": "Ricerca indicizzata e consultazione schede originali",
+            "queries": [
+              "site:adecco.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:adecco.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:adecco.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:adecco.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:adecco.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:adecco.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:adecco.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:adecco.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:adecco.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:adecco.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:adecco.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:adecco.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:adecco.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:adecco.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:adecco.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:adecco.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026"
+            ],
+            "distinctSearchLinks": 15,
+            "pages": [
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/project-manager-arezzo-firenze-arezzo-arezzo/d0d35368-c332-4da0-8015-898ab9e20994",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/ausiliarioa-alle-vendite-gdo-firenze-centro-firenze-firenze/1519-946",
+                "result": "apertura non riuscita"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/operatore-pluriservizio-part-time-24h-badia-al-pino-civitella-in-val-di-chiana-arezzo/f74245ec-5464-4703-be27-10d97c77e18b",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/barista-firenze-firenze-firenze/1635-8734",
+                "result": "apertura non riuscita"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/cuoco-a-firenze-firenze-firenze/0193-3887",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-alla-rifinitura-pulitura-e-confezionamento-borse-sesto-fiorentino-firenze/0301-4108",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-produzione-gomma-plastica-campi-bisenzio-firenze/0087-3550",
+                "result": "aperta"
+              }
+            ],
+            "additionalVerifiedUrls": [],
+            "pagination": "Risultati indicizzati limitati e selezione delle schede, paginazione non integrale",
+            "published": 0
+          },
+          {
+            "name": "Manpower Italia",
+            "status": "partial",
+            "method": "Ricerca indicizzata e consultazione schede originali",
+            "queries": [
+              "site:manpower.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:manpower.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:manpower.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:manpower.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:manpower.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:manpower.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:manpower.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:manpower.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:manpower.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:manpower.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:manpower.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:manpower.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:manpower.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:manpower.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:manpower.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:manpower.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026"
+            ],
+            "distinctSearchLinks": 45,
+            "pages": [
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addetto-addetta-alle-vendite-categorie-protette-l6899-firenze/1042972",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/amministrazione/addettie-supermercato-arezzo/1066482",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/horeca/ristorazione/camerierea-di-sala-ristorante/1071117",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/food-beverage/ristorazione/addettao-gastronomia-e-bar/1059726",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/horeca/ristorazione/firenze-fi-barista/1013921",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/produzione/operaioa-generico-confezionamento/1071303",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/chimico-farmaceutico/sector/operatoretrice-di-confezionamento-farmaceutico/1054469",
+                "result": "aperta"
+              }
+            ],
+            "additionalVerifiedUrls": [],
+            "pagination": "Risultati indicizzati limitati e selezione delle schede, paginazione non integrale",
+            "published": 1
+          },
+          {
+            "name": "Synergie Italia",
+            "status": "partial",
+            "method": "Ricerca indicizzata e consultazione schede originali",
+            "queries": [
+              "site:synergie-italia.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:synergie-italia.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026"
+            ],
+            "distinctSearchLinks": 24,
+            "pages": [
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/banconista-addettoa-alla-caffetteria-361634",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/preparatoretrice-orafoa-363801",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/offerte-di-lavoro-a-taranto?page=3",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/offerte-di-lavoro-a-macerata?page=2",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/offerte-di-lavoro-a-brindisi?page=230",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/offerte-di-lavoro-a-verona?page=7",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro?industry=Produzione+Tessile%2C+Abbigliamento+e+Moda&page=4",
+                "result": "aperta"
+              }
+            ],
+            "additionalVerifiedUrls": [],
+            "pagination": "Risultati indicizzati limitati e selezione delle schede, paginazione non integrale",
+            "published": 1
+          },
+          {
+            "name": "Openjobmetis",
+            "status": "partial",
+            "method": "Ricerca indicizzata e consultazione schede originali",
+            "queries": [
+              "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026"
+            ],
+            "distinctSearchLinks": 25,
+            "pages": [
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/capocantiere-impianti-elettrostrumentali-139756",
+                "result": "aperta"
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-servizio-di-prevenzione-e-protezione-aspp-143519",
+                "result": "apertura non riuscita"
+              },
+              {
+                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/barista-banconista-gestione-bar-141976",
+                "result": "aperta"
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-banco-bar-e-gastronomia-part-time-136017",
+                "result": "apertura non riuscita"
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-banco-espertosettore-pelletteriaprototipia-140631",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-colore-pelletteria-143838",
+                "result": "aperta"
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-colore-pelletteria-143508",
+                "result": "aperta"
+              }
+            ],
+            "additionalVerifiedUrls": [],
+            "pagination": "Risultati indicizzati limitati e selezione delle schede, paginazione non integrale",
+            "published": 0
+          },
+          {
+            "name": "Michael Page Italia",
+            "status": "partial",
+            "method": "Ricerca indicizzata e consultazione schede originali",
+            "queries": [
+              "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:michaelpage.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:michaelpage.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:michaelpage.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:michaelpage.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:michaelpage.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:michaelpage.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:michaelpage.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:michaelpage.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:michaelpage.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:michaelpage.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:michaelpage.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:michaelpage.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026"
+            ],
+            "distinctSearchLinks": 11,
+            "pages": [
+              {
+                "url": "https://www.michaelpage.it/jobs/lavori",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.michaelpage.it/jobs/manager/jserrors/aggregate?page=1&sort_by=relevance",
+                "result": "apertura non riuscita"
+              },
+              {
+                "url": "https://www.michaelpage.it/jobs/italia?page=12&sort_by=most_recent",
+                "result": "apertura non riuscita"
+              },
+              {
+                "url": "https://www.michaelpage.it/jobs/marketing/industry-retail",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.michaelpage.it/jobs/horeca",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.michaelpage.it/jobs/fmcg/fmcg-fast-moving-consumer-goods?page=1",
+                "result": "aperta"
+              },
+              {
+                "url": "https://www.michaelpage.it/jobs/retail/italia?page=1",
+                "result": "aperta"
+              }
+            ],
+            "additionalVerifiedUrls": [
+              "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139"
+            ],
+            "pagination": "Risultati indicizzati limitati e selezione delle schede, paginazione non integrale",
+            "published": 0
+          },
+          {
+            "name": "Lavoro per Te Toscana",
+            "status": "partial",
+            "method": "Ricerca indicizzata e consultazione schede originali",
+            "queries": [
+              "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline OR Incisa OR Reggello OR Rignano) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026",
+              "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) lavoro dicembre 2026"
+            ],
+            "distinctSearchLinks": 9,
+            "pages": [
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR302968",
+                "result": "aperta"
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6a043008b43a6728fa7eb2c8",
+                "result": "aperta"
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6a043063b43a6728fa7eb301",
+                "result": "aperta"
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=63d3a740666cf77eed587514",
+                "result": "aperta"
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5f92bff72be9925c0e5221f7",
+                "result": "aperta"
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6173c0612be992974b42035b",
+                "result": "aperta"
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=61614bdbfc9f5662477eb35d",
+                "result": "aperta"
+              }
+            ],
+            "additionalVerifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR304581"
+            ],
+            "pagination": "Risultati indicizzati limitati e selezione delle schede, paginazione non integrale",
+            "published": 0
+          }
+        ],
+        "sourcesAttempted": [
+          "LinkedIn Jobs",
+          "Randstad Italia",
+          "Gi Group",
+          "Indeed Italia",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia",
+          "Openjobmetis",
+          "Michael Page Italia",
+          "Lavoro per Te Toscana"
+        ],
+        "sourcesChecked": [
+          "LinkedIn Jobs",
+          "Randstad Italia",
+          "Gi Group",
+          "Indeed Italia",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia",
+          "Openjobmetis",
+          "Michael Page Italia",
+          "Lavoro per Te Toscana"
+        ],
+        "sourcesUnavailable": [],
+        "requiredSourcesChecked": 10,
+        "notes": "Tutti i portali consultati con schede individuali. Copertura parziale per limiti del connettore Indeed e paginazione non integrale. Nessuna chiusura dedotta da indisponibilità."
       }
     },
     "history": {
