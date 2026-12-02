@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:57:59.069985+01:00",
+  "generatedAt": "2026-12-02T07:59:31.161046+01:00",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -8772,10 +8772,29 @@
       },
       "manual-46828971647": {
         "startedAt": "2026-12-02T07:59:27.617395+01:00",
-        "status": "running",
+        "status": "partial",
         "newJobs": null,
-        "sourcesChecked": [],
-        "errors": {}
+        "sourcesChecked": [
+          "JYSK",
+          "METROMAKRO",
+          "HMGroup",
+          "Kiabi",
+          "IKEA"
+        ],
+        "errors": {},
+        "entriesRead": {
+          "JYSK": 221,
+          "METROMAKRO": 120,
+          "HMGroup": 6,
+          "Kiabi": 36,
+          "IKEA": 0
+        },
+        "completedAt": "2026-12-02T07:59:31.161046+01:00",
+        "verifiedNewJobs": 0,
+        "requiredSourcesTotal": 60,
+        "requiredSourcesChecked": 5,
+        "activeJobs": 243,
+        "notes": "Recupero tramite portali aziendali. Copertura parziale."
       }
     }
   }
