@@ -1,7 +1,30 @@
 {
-  "generatedAt": "2026-12-02T08:40:21.232Z",
+  "generatedAt": "2026-12-02T09:16:12.182Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "indeed-d988e350085cf795",
+      "date": "2026-11-30",
+      "company": "Caffé le Cure",
+      "title": "Barista",
+      "location": "Firenze",
+      "workMode": "In presenza",
+      "contract": "35 ore a settimana su turni",
+      "salary": "1.300–1.700 € al mese",
+      "category": "Ristorazione",
+      "score": 8,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=d988e350085cf795",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=d988e350085cf795",
+      "summary": "Servizio al banco in piazza delle Cure 12. Richiesta esperienza in caffetteria. Due giorni liberi alla settimana.",
+      "checks": [
+        "Verificati scheda Indeed e riscontro nel connettore il 2 dicembre 2026"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-02T09:16:12.182Z",
+      "firstSeenRun": "09:30"
+    },
     {
       "id": "adecco-a66d3ef4",
       "date": "2026-12-02",
@@ -9091,9 +9114,9 @@
       "09:30": {
         "scheduledFor": "2026-12-02T09:30:00+01:00",
         "startedAt": "2026-12-02T08:35:21.560Z",
-        "heartbeatAt": "2026-12-02T09:13:08.657Z",
+        "heartbeatAt": "2026-12-02T09:16:12.182Z",
         "status": "partial",
-        "newJobs": 7,
+        "newJobs": 8,
         "requiredSourcesTotal": 10,
         "delaySeconds": 322,
         "indeedConnector": {
@@ -9861,15 +9884,372 @@
             }
           ],
           "error": "Limite richieste del connettore rilevato nei tentativi successivi. Fallback su schede individuali Indeed.",
-          "verifiedUrl": "https://it.indeed.com/viewjob?jk=134eb702b82eedf7"
+          "verifiedUrl": "https://it.indeed.com/viewjob?jk=134eb702b82eedf7",
+          "recovery": {
+            "status": "partial",
+            "method": "Indeed API IT",
+            "queryLog": [
+              {
+                "query": "addetto vendita",
+                "location": "Montevarchi",
+                "entriesRead": 10,
+                "totalDeclared": 27,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "addetto vendita",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 188,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "addetto vendita",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 10,
+                "totalDeclared": 30,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "commessa",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "totalDeclared": 21,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "commessa",
+                "location": "Montevarchi",
+                "entriesRead": 10,
+                "totalDeclared": 18,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "cassiere",
+                "location": "Firenze",
+                "entriesRead": 7,
+                "totalDeclared": 8,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "cassiere",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "supermercato",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "totalDeclared": 21,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "supermercato",
+                "location": "Montevarchi",
+                "entriesRead": 8,
+                "totalDeclared": 12,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "GDO",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 109,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "GDO",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 7,
+                "totalDeclared": 11,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "alimentari",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "totalDeclared": 18,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "alimentari",
+                "location": "Montevarchi",
+                "entriesRead": 10,
+                "totalDeclared": 23,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "surgelati",
+                "location": "Firenze",
+                "entriesRead": 3,
+                "totalDeclared": 4,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "surgelati",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 1,
+                "totalDeclared": 1,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Arezzo",
+                "entriesRead": 1,
+                "totalDeclared": 1,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Montevarchi",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "barista",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 65,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "barista",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 8,
+                "totalDeclared": 11,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "banconista",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "totalDeclared": 14,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "banconista",
+                "location": "Montevarchi",
+                "entriesRead": 6,
+                "totalDeclared": 10,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "ristorazione",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 361,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "ristorazione",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 10,
+                "totalDeclared": 112,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Arezzo",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Montevarchi",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Firenze",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Arezzo",
+                "entriesRead": 5,
+                "totalDeclared": 7,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Montevarchi",
+                "entriesRead": 4,
+                "totalDeclared": 6,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "confezionamento",
+                "location": "Firenze",
+                "entriesRead": 5,
+                "totalDeclared": 27,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "confezionamento",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 1,
+                "totalDeclared": 7,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "pelletteria",
+                "location": "Arezzo",
+                "entriesRead": 5,
+                "totalDeclared": 5,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "pelletteria",
+                "location": "Montevarchi",
+                "entriesRead": 3,
+                "totalDeclared": 9,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 95,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 10,
+                "totalDeclared": 32,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "magazziniere",
+                "location": "Arezzo",
+                "entriesRead": 3,
+                "totalDeclared": 8,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "magazziniere",
+                "location": "Montevarchi",
+                "entriesRead": 5,
+                "totalDeclared": 12,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Firenze",
+                "entriesRead": 2,
+                "totalDeclared": 7,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 1,
+                "totalDeclared": 3,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Arezzo",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Montevarchi",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 314,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 10,
+                "totalDeclared": 76,
+                "error": null,
+                "ok": true
+              }
+            ],
+            "queriesSucceeded": 43,
+            "entriesRead": 245,
+            "urlsVerified": [
+              "https://it.indeed.com/viewjob?jk=d988e350085cf795",
+              "https://it.indeed.com/viewjob?jk=0855b8415503a45f"
+            ],
+            "limit": "Prima pagina disponibile, risultati non unici. Esclusa gioielleria con requisito di buon inglese."
+          }
         },
         "linkedinProbe": {
           "status": "partial",
           "method": "Ricerca indicizzata e scheda individuale LinkedIn Jobs",
           "verifiedUrl": "https://it.linkedin.com/jobs/view/barista-at-caff%C3%A8-elite-4483003064"
         },
-        "completedAt": "2026-12-02T08:40:21.232Z",
-        "verifiedNewJobs": 7,
+        "completedAt": "2026-12-02T09:16:12.182Z",
+        "verifiedNewJobs": 8,
         "newJobIds": [
           "arti-ar304581",
           "indeed-134eb702b82eedf7",
@@ -9877,10 +10257,11 @@
           "randstad-be00d337",
           "gigroup-1400397",
           "synergie-365350",
-          "adecco-a66d3ef4"
+          "adecco-a66d3ef4",
+          "indeed-d988e350085cf795"
         ],
-        "activeJobs": 251,
-        "requiredSourcesChecked": 9,
+        "activeJobs": 252,
+        "requiredSourcesChecked": 10,
         "sourcesAttempted": [
           "LinkedIn Jobs",
           "Randstad Italia",
@@ -9902,7 +10283,8 @@
           "Manpower Italia",
           "Synergie Italia",
           "Openjobmetis",
-          "Lavoro per Te Toscana"
+          "Lavoro per Te Toscana",
+          "Michael Page Italia"
         ],
         "sourcesUnavailable": [],
         "sourceChecks": [
@@ -10184,7 +10566,7 @@
           },
           {
             "name": "Michael Page Italia",
-            "status": "partial",
+            "status": "individual_checked",
             "searches": [
               "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo) lavoro",
               "site:michaelpage.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo) lavoro",
@@ -10212,7 +10594,33 @@
               "https://www.michaelpage.it/jobs/human/italia"
             ],
             "extraIndividual": "https://www.michaelpage.it/job-detail/area-manager-toscana-divisione-pelletteria/ref/jn-102025-6851933",
-            "limit": "Scheda manageriale storica; copertura attuale non confermata"
+            "limit": "Scheda manageriale storica; copertura attuale non confermata",
+            "recovery": {
+              "queries": [
+                "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline OR Incisa OR Reggello OR Rignano) dicembre 2026",
+                "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline OR Incisa OR Reggello OR Rignano) dicembre 2026",
+                "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Figline OR Incisa OR Reggello OR Rignano) dicembre 2026",
+                "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline OR Incisa OR Reggello OR Rignano) dicembre 2026",
+                "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) dicembre 2026",
+                "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) dicembre 2026",
+                "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) dicembre 2026",
+                "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) dicembre 2026",
+                "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) dicembre 2026",
+                "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) dicembre 2026",
+                "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) dicembre 2026",
+                "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) dicembre 2026"
+              ],
+              "verifiedUrls": [
+                "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139",
+                "https://www.michaelpage.it/job-detail/team-assistant-l6899-art-1/ref/jn-112026-7145320"
+              ],
+              "excluded": "Ruolo dirigenziale e attività amministrative fuori profilo.",
+              "pagination": "Risultati indicizzati, copertura limitata"
+            }
           },
           {
             "name": "Lavoro per Te Toscana",
@@ -10250,16 +10658,402 @@
             "limit": "Ricerca indicizzata, prima pagina per query, selezione di schede individuali; nessuna paginazione integrale"
           }
         ],
-        "notes": "Tutti i portali tentati. Michael Page: risultati recenti pertinenti non verificati. Indeed: connettore limitato, schede individuali lette sul sito. Query per gruppi di comuni, copertura e paginazione parziali.",
+        "notes": "Tutti i portali tentati. Michael Page: risultati recenti pertinenti non verificati. Indeed: connettore limitato, schede individuali lette sul sito. Query per gruppi di comuni, copertura e paginazione parziali. Recupero: connettore Indeed utilizzabile, schede Michael Page recenti verificate. Tutte le fonti controllate. Paginazione e copertura territoriale incomplete.",
         "recovery": {
           "scheduledFor": "2026-12-02T10:15:00+01:00",
           "startedAt": "2026-12-02T09:13:08.657Z",
-          "heartbeatAt": "2026-12-02T09:13:08.657Z",
-          "status": "running",
+          "heartbeatAt": "2026-12-02T09:16:12.182Z",
+          "status": "partial",
           "targets": [
             "Indeed API",
             "Michael Page Italia"
-          ]
+          ],
+          "completedAt": "2026-12-02T09:16:12.182Z",
+          "newJobs": 1,
+          "verifiedNewJobs": 1,
+          "indeed": {
+            "status": "partial",
+            "method": "Indeed API IT",
+            "queryLog": [
+              {
+                "query": "addetto vendita",
+                "location": "Montevarchi",
+                "entriesRead": 10,
+                "totalDeclared": 27,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "addetto vendita",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 188,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "addetto vendita",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 10,
+                "totalDeclared": 30,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "commessa",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "totalDeclared": 21,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "commessa",
+                "location": "Montevarchi",
+                "entriesRead": 10,
+                "totalDeclared": 18,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "cassiere",
+                "location": "Firenze",
+                "entriesRead": 7,
+                "totalDeclared": 8,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "cassiere",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "supermercato",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "totalDeclared": 21,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "supermercato",
+                "location": "Montevarchi",
+                "entriesRead": 8,
+                "totalDeclared": 12,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "GDO",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 109,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "GDO",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 7,
+                "totalDeclared": 11,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "alimentari",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "totalDeclared": 18,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "alimentari",
+                "location": "Montevarchi",
+                "entriesRead": 10,
+                "totalDeclared": 23,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "surgelati",
+                "location": "Firenze",
+                "entriesRead": 3,
+                "totalDeclared": 4,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "surgelati",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 1,
+                "totalDeclared": 1,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Arezzo",
+                "entriesRead": 1,
+                "totalDeclared": 1,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Montevarchi",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "barista",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 65,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "barista",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 8,
+                "totalDeclared": 11,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "banconista",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "totalDeclared": 14,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "banconista",
+                "location": "Montevarchi",
+                "entriesRead": 6,
+                "totalDeclared": 10,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "ristorazione",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 361,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "ristorazione",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 10,
+                "totalDeclared": 112,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Arezzo",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Montevarchi",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Firenze",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Arezzo",
+                "entriesRead": 5,
+                "totalDeclared": 7,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Montevarchi",
+                "entriesRead": 4,
+                "totalDeclared": 6,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "confezionamento",
+                "location": "Firenze",
+                "entriesRead": 5,
+                "totalDeclared": 27,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "confezionamento",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 1,
+                "totalDeclared": 7,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "pelletteria",
+                "location": "Arezzo",
+                "entriesRead": 5,
+                "totalDeclared": 5,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "pelletteria",
+                "location": "Montevarchi",
+                "entriesRead": 3,
+                "totalDeclared": 9,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 95,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 10,
+                "totalDeclared": 32,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "magazziniere",
+                "location": "Arezzo",
+                "entriesRead": 3,
+                "totalDeclared": 8,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "magazziniere",
+                "location": "Montevarchi",
+                "entriesRead": 5,
+                "totalDeclared": 12,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Firenze",
+                "entriesRead": 2,
+                "totalDeclared": 7,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 1,
+                "totalDeclared": 3,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Arezzo",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Montevarchi",
+                "entriesRead": 0,
+                "totalDeclared": 0,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "totalDeclared": 314,
+                "error": null,
+                "ok": true
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 10,
+                "totalDeclared": 76,
+                "error": null,
+                "ok": true
+              }
+            ],
+            "queriesSucceeded": 43,
+            "entriesRead": 245,
+            "urlsVerified": [
+              "https://it.indeed.com/viewjob?jk=d988e350085cf795",
+              "https://it.indeed.com/viewjob?jk=0855b8415503a45f"
+            ],
+            "limit": "Prima pagina disponibile, risultati non unici. Esclusa gioielleria con requisito di buon inglese."
+          },
+          "michaelPage": {
+            "queries": [
+              "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline OR Incisa OR Reggello OR Rignano) dicembre 2026",
+              "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline OR Incisa OR Reggello OR Rignano) dicembre 2026",
+              "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Figline OR Incisa OR Reggello OR Rignano) dicembre 2026",
+              "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline OR Incisa OR Reggello OR Rignano) dicembre 2026",
+              "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) dicembre 2026",
+              "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) dicembre 2026",
+              "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) dicembre 2026",
+              "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Montevarchi OR \"San Giovanni Valdarno\" OR Terranuova OR Cavriglia) dicembre 2026",
+              "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) dicembre 2026",
+              "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) dicembre 2026",
+              "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) dicembre 2026",
+              "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR Piandiscò OR Bucine OR Laterina OR Pergine) dicembre 2026"
+            ],
+            "verifiedUrls": [
+              "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139",
+              "https://www.michaelpage.it/job-detail/team-assistant-l6899-art-1/ref/jn-112026-7145320"
+            ],
+            "excluded": "Ruolo dirigenziale e attività amministrative fuori profilo.",
+            "pagination": "Risultati indicizzati, copertura limitata"
+          }
         }
       }
     },
