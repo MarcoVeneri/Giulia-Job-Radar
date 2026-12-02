@@ -8287,9 +8287,200 @@
           "reason": "Errore task prima del checkpoint"
         },
         "recoveryStartedAt": "2026-12-02T07:02:40.347Z",
-        "heartbeatAt": "2026-12-02T07:02:40.347Z",
+        "heartbeatAt": "2026-12-02T07:03:00.687Z",
         "newJobs": null,
-        "trigger": "Recupero manuale dello slot fallito"
+        "trigger": "Recupero manuale dello slot fallito",
+        "indeedConnector": {
+          "startedAt": "2026-12-02T07:02:40.347Z",
+          "completedAt": "2026-12-02T07:03:00.687Z",
+          "status": "partial",
+          "queriesPlanned": 30,
+          "queriesSucceeded": 0,
+          "entriesRead": 0,
+          "queryLog": [
+            {
+              "query": "addetta vendita",
+              "location": "Montevarchi",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "supermercato GDO",
+              "location": "Montevarchi",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "gastronomia banco",
+              "location": "Montevarchi",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "barista",
+              "location": "Montevarchi",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "ristorazione",
+              "location": "Montevarchi",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "addetto mensa distribuzione pasti",
+              "location": "Montevarchi",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "confezionamento",
+              "location": "Montevarchi",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "pelletteria produzione",
+              "location": "Montevarchi",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "magazziniere",
+              "location": "Montevarchi",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "servizi operativi",
+              "location": "Montevarchi",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "addetta vendita",
+              "location": "Firenze",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "supermercato GDO",
+              "location": "Firenze",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "gastronomia banco",
+              "location": "Firenze",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "barista",
+              "location": "Firenze",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "ristorazione",
+              "location": "Firenze",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "addetto mensa distribuzione pasti",
+              "location": "Firenze",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "confezionamento",
+              "location": "Firenze",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "pelletteria produzione",
+              "location": "Firenze",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "magazziniere",
+              "location": "Firenze",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "servizi operativi",
+              "location": "Firenze",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "addetta vendita",
+              "location": "Arezzo",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "supermercato GDO",
+              "location": "Arezzo",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "gastronomia banco",
+              "location": "Arezzo",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "barista",
+              "location": "Arezzo",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "ristorazione",
+              "location": "Arezzo",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "addetto mensa distribuzione pasti",
+              "location": "Arezzo",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "confezionamento",
+              "location": "Arezzo",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "pelletteria produzione",
+              "location": "Arezzo",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "magazziniere",
+              "location": "Arezzo",
+              "status": "unavailable",
+              "entriesRead": 0
+            },
+            {
+              "query": "servizi operativi",
+              "location": "Arezzo",
+              "status": "unavailable",
+              "entriesRead": 0
+            }
+          ],
+          "published": 0
+        }
       }
     },
     "history": {
