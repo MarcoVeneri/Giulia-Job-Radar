@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-02T07:59:31.161046+01:00",
+  "generatedAt": "2026-12-02T07:06:03.415Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "etjca-111854",
+      "date": "2026-11-23",
+      "company": "Etjca",
+      "title": "Addetto/a banco gastronomia, macelleria o pescheria",
+      "location": "Firenze",
+      "workMode": "In presenza",
+      "contract": "Tempo determinato in somministrazione",
+      "salary": "Non dichiarato",
+      "category": "Vendita",
+      "score": 8,
+      "source": "Etjca",
+      "url": "https://career.etjca.it/job/view-job.php?id=111854-addetto-banco-firenze&language=it",
+      "summary": "Preparazione e vendita al banco. Richiesti esperienza e HACCP valido. Scadenza 10 dicembre.",
+      "checks": [
+        "Scheda ufficiale verificata il 2 dicembre 2026"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-02T07:06:03.415Z",
+      "firstSeenRun": "08:00"
+    },
+    {
+      "id": "synergie-364559",
+      "date": "2026-11-12",
+      "company": "Synergie",
+      "title": "Addetto/a vendite arredamento – Firenze Sud",
+      "location": "Firenze",
+      "workMode": "In presenza",
+      "contract": "Part-time a tempo determinato",
+      "salary": "1.140 € lordi al mese",
+      "category": "Vendita",
+      "score": 8,
+      "source": "Synergie",
+      "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-part-time-firenze-sud-364559",
+      "summary": "Assistenza clienti, preventivi e ordini. Quattro giorni a settimana con disponibilità nel weekend.",
+      "checks": [
+        "Scheda ufficiale verificata il 2 dicembre 2026"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-02T07:06:03.415Z",
+      "firstSeenRun": "08:00"
+    },
+    {
+      "id": "randstad-33339f5f",
+      "date": "2026-11-06",
+      "company": "Randstad",
+      "title": "Addetto/a mensa",
+      "location": "Firenze",
+      "workMode": "In presenza",
+      "contract": "Part-time in somministrazione",
+      "salary": "18.000–22.000 € annui dichiarati",
+      "category": "Ristorazione",
+      "score": 8,
+      "source": "Randstad",
+      "url": "https://www.randstad.it/offerte-lavoro/addettoa-mensa-mfnb_firenze_33339f5f-f92f-48c2-8bac-9a491438055c/",
+      "summary": "Mensa a Firenze. Richiesto un anno di esperienza. Scadenza 6 gennaio.",
+      "checks": [
+        "Scheda ufficiale verificata il 2 dicembre 2026"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-02T07:06:03.415Z",
+      "firstSeenRun": "08:00"
+    },
     {
       "id": "sr-METROMAKRO-744000154696260",
       "date": "2026-10-09",
@@ -8278,7 +8344,7 @@
     "date": "2026-12-02",
     "runs": {
       "08:00": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-02T08:00:00+01:00",
         "startedAt": "2026-12-02T08:00:18.869+01:00",
         "previousAttempt": {
@@ -8287,8 +8353,8 @@
           "reason": "Errore task prima del checkpoint"
         },
         "recoveryStartedAt": "2026-12-02T07:02:40.347Z",
-        "heartbeatAt": "2026-12-02T07:03:00.687Z",
-        "newJobs": null,
+        "heartbeatAt": "2026-12-02T07:06:03.415Z",
+        "newJobs": 3,
         "trigger": "Recupero manuale dello slot fallito",
         "indeedConnector": {
           "startedAt": "2026-12-02T07:02:40.347Z",
@@ -8480,7 +8546,385 @@
             }
           ],
           "published": 0
-        }
+        },
+        "completedAt": "2026-12-02T07:06:03.415Z",
+        "recoveryCompletedAt": "2026-12-02T07:06:03.415Z",
+        "verifiedNewJobs": 3,
+        "activeJobs": 245,
+        "requiredSourcesTotal": 60,
+        "requiredSourcesChecked": 14,
+        "sourcesChecked": [
+          "it.linkedin.com/jobs/view",
+          "randstad.it",
+          "adecco.com",
+          "manpower.it",
+          "gigroup.it",
+          "openjobmetis.it",
+          "synergie-italia.it",
+          "umana.it",
+          "decathlon-careers.it",
+          "jobs.smartrecruiters.com",
+          "it.indeed.com",
+          "etjca.it",
+          "areajob.it",
+          "e-workspa.it"
+        ],
+        "queriesRun": 90,
+        "sourceChecks": [
+          {
+            "domain": "it.linkedin.com/jobs/view",
+            "status": "annunci consultati",
+            "url": "https://it.linkedin.com/jobs/view/1-promoter-per-cofanetti-regalo-montevarchi-14%2B19%2B20%2B24-12-at-hostess-it-4495833984"
+          },
+          {
+            "domain": "randstad.it",
+            "status": "annunci consultati",
+            "url": "https://www.randstad.it/offerte-lavoro/addettoa-mensa-mfnb_firenze_33339f5f-f92f-48c2-8bac-9a491438055c/"
+          },
+          {
+            "domain": "adecco.com",
+            "status": "annunci consultati",
+            "url": "https://www.adecco.com/it-it/cerca-lavoro/hostess-steward-di-boutique-christmas-support-firenze-firenze/e62547ce-3663-43c9-b327-66561785b480"
+          },
+          {
+            "domain": "manpower.it",
+            "status": "annunci consultati",
+            "url": "https://www.manpower.it/it/annuncio-lavoro/tessile-abbigliamento/acquisti/addettoa-vendita-part-time/1066402"
+          },
+          {
+            "domain": "gigroup.it",
+            "status": "annunci consultati",
+            "url": "https://www.gigroup.it/offerte-lavoro/retail-vendite-ap/toscana-re/firenze-pr/"
+          },
+          {
+            "domain": "openjobmetis.it",
+            "status": "annunci consultati",
+            "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-vendite-firenze-centro-143446"
+          },
+          {
+            "domain": "synergie-italia.it",
+            "status": "annunci consultati",
+            "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-part-time-firenze-sud-364559"
+          },
+          {
+            "domain": "umana.it",
+            "status": "annunci consultati",
+            "url": "https://www.umana.it/per-le-persone/offerte-di-lavoro/addetto-alla-vendita-b2c/316432/"
+          },
+          {
+            "domain": "orienta.net",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://www.orienta.net/it/orienta-job/offerta-di-lavoro/addetti-e-alla-vendita-part-time-24-ore/167140"
+          },
+          {
+            "domain": "lavoro.regione.toscana.it",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6a043008b43a6728fa7eb2c8"
+          },
+          {
+            "domain": "careers.lidl.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "eurospin.it",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://www.eurospin.it/affiliarsi/"
+          },
+          {
+            "domain": "careers.autogrill.com",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "carrefour.it",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://www.carrefour.it/volantino/supermercato-carrefour-market-firenze-via-pratese-191/4383/-volantino-supermercato-carrefour-market-firenze-via-pratese-191-4383-prezzi-imbattibili-carrefour-market-57141-carrefour-market/57141"
+          },
+          {
+            "domain": "unicoopfirenze.it",
+            "status": "nessuna scheda verificata",
+            "url": "https://dipendenti.unicoopfirenze.it/public/Informativa-privacy-dipendenti-completa.pdf#page=8"
+          },
+          {
+            "domain": "careers.esselunga.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "job.sisal.com",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "careers.leroymerlin.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "mondoconv.it",
+            "status": "nessuna scheda verificata",
+            "url": "https://www.mondoconv.it/Catalogo/Pdf/Catalogo-Inverno-2026.pdf#page=98"
+          },
+          {
+            "domain": "careers.obi-italia.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "decathlon-careers.it",
+            "status": "annunci consultati",
+            "url": "https://lavoraconnoi.decathlon-careers.it/it/annonce/4571397-sales-assistant-tecnico-di-laboratorio-ciclismo-50127-florence"
+          },
+          {
+            "domain": "primark.com",
+            "status": "nessuna scheda verificata",
+            "url": "https://careers.primark.com/it/lavoro/firenze/addetto-a-alle-vendite/8171/103107203152"
+          },
+          {
+            "domain": "ovscorporate.it",
+            "status": "nessuna scheda verificata",
+            "url": "https://www.ovscorporate.it/sites/default/files/documents/2025-11/report_ovs_def.pdf#page=32"
+          },
+          {
+            "domain": "careers.ikea.com",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "jobs.smartrecruiters.com",
+            "status": "annunci consultati",
+            "url": "https://jobs.smartrecruiters.com/maxmarafashiongroup/744000152159230"
+          },
+          {
+            "domain": "it.indeed.com",
+            "status": "annunci consultati",
+            "url": "https://it.indeed.com/Firenze%2C-Toscana-offerte-lavoro-Addetti-Alla-Vendita"
+          },
+          {
+            "domain": "sodexo.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "camstgroup.com",
+            "status": "nessuna scheda verificata",
+            "url": "https://sostenibilita.camstgroup.com/app/uploads/2013/12/bilancio-sostenibilita-2013.pdf#page=16"
+          },
+          {
+            "domain": "elior.it",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://www.elior.it/news/vantaggi-cuoco-ristorazione-collettiva"
+          },
+          {
+            "domain": "cirfood.com",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "intempo.it",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://intempo.it/it/punti-vendita"
+          },
+          {
+            "domain": "lavoropiu.it",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://oliverweb.lavoropiu.it/Consenso.aspx?cdFonte=041&cdannu=osfzBX4NUGgV9rzyGQPlIg%3D%3D"
+          },
+          {
+            "domain": "alispa.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "maw.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "during.it",
+            "status": "nessuna scheda verificata",
+            "url": "https://portale.during.it/offerta-lavoro/addetta-addetto-mensa-firenze-fi--85100--1"
+          },
+          {
+            "domain": "etjca.it",
+            "status": "annunci consultati",
+            "url": "https://career.etjca.it/job/view-job.php?id=111854-addetto-banco-firenze&language=it"
+          },
+          {
+            "domain": "staff.it",
+            "status": "nessuna scheda verificata",
+            "url": "https://www.staff.it/dettaglio-offerta/?idJob=70590"
+          },
+          {
+            "domain": "lifein.it",
+            "status": "nessuna scheda verificata",
+            "url": "https://www.lifein.it/offerta/addettoa-vendite-part-time-periodo-natalizio--porta-di-roma/728826"
+          },
+          {
+            "domain": "areajob.it",
+            "status": "annunci consultati",
+            "url": "https://areajob.it/offerta/addetto-a-alla-mensa-48468/?localita=offerte-di-lavoro-firenze&offerte-tag=&s="
+          },
+          {
+            "domain": "adhr.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "intempospa.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "tempor.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "temporary.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "jobitalia.net",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://www.jobitalia.net/annuncio/?id=724491"
+          },
+          {
+            "domain": "onlyjob.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "quojobis.it",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://www.quojobis.it/rassegna-stampa/"
+          },
+          {
+            "domain": "injob.com",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://www.injob.com/injob-api/get-offers-page"
+          },
+          {
+            "domain": "justonbusiness.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "humangest.it",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://lavoro.humangest.it/jobs.php?country=109&hide_filters=1&location=italia-toscana&region=1443"
+          },
+          {
+            "domain": "e-workspa.it",
+            "status": "annunci consultati",
+            "url": "https://www.e-workspa.it/annuncio-di-lavoro/categorie-protette-art-18-l-68-99-addetti-e-ai-servizi-mensa/"
+          },
+          {
+            "domain": "jobcamere.com",
+            "status": "nessuna scheda verificata",
+            "url": "https://portale.jobcamere.com/offerte-lavoro/firenze/c/1884"
+          },
+          {
+            "domain": "jobros.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "gesfor.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "ab-lavoro.it",
+            "status": "nessuna scheda verificata",
+            "url": null
+          },
+          {
+            "domain": "iziwork.com",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://jobs.iziwork.com/it/professioni/dipendente-di-ristorante?page=4"
+          },
+          {
+            "domain": "ticonsiglio.com",
+            "status": "pagina aperta, verifica annunci incompleta",
+            "url": "https://www.ticonsiglio.com/chanel-assume-boutique-milano-roma-fashion-advisor-sarti-addetti-accoglienza/"
+          }
+        ],
+        "sourcesUnavailable": [
+          "orienta.net",
+          "lavoro.regione.toscana.it",
+          "careers.lidl.it",
+          "eurospin.it",
+          "careers.autogrill.com",
+          "carrefour.it",
+          "unicoopfirenze.it",
+          "careers.esselunga.it",
+          "job.sisal.com",
+          "careers.leroymerlin.it",
+          "mondoconv.it",
+          "careers.obi-italia.it",
+          "primark.com",
+          "ovscorporate.it",
+          "careers.ikea.com",
+          "sodexo.it",
+          "camstgroup.com",
+          "elior.it",
+          "cirfood.com",
+          "intempo.it",
+          "lavoropiu.it",
+          "alispa.it",
+          "maw.it",
+          "during.it",
+          "staff.it",
+          "lifein.it",
+          "adhr.it",
+          "intempospa.it",
+          "tempor.it",
+          "temporary.it",
+          "jobitalia.net",
+          "onlyjob.it",
+          "quojobis.it",
+          "injob.com",
+          "justonbusiness.it",
+          "humangest.it",
+          "jobcamere.com",
+          "jobros.it",
+          "gesfor.it",
+          "ab-lavoro.it",
+          "iziwork.com",
+          "ticonsiglio.com"
+        ],
+        "extraSourcesChecked": [
+          "Jobtome",
+          "FoundRole",
+          "Jobicy"
+        ],
+        "companiesChecked": [
+          "Randstad",
+          "Synergie",
+          "Etjca"
+        ],
+        "layersCompleted": [
+          "Indeed API",
+          "ricerca indicizzata",
+          "lettura schede individuali",
+          "deduplicazione"
+        ],
+        "secondPassSources": [
+          "Indeed",
+          "LinkedIn",
+          "Randstad",
+          "Etjca",
+          "Synergie"
+        ],
+        "linkedinProbe": {
+          "status": "partial",
+          "method": "ricerca indicizzata e scheda individuale su LinkedIn Jobs",
+          "verifiedUrl": "https://it.linkedin.com/jobs/view/1-promoter-per-cofanetti-regalo-montevarchi-14%2B19%2B20%2B24-12-at-hostess-it-4495833984"
+        },
+        "notes": "Recupero manuale verificato. L’obiettivo di 60 fonti indipendenti non è raggiunto. Conteggio prudente delle fonti con annunci consultati. Aggregatori usati per discovery."
       }
     },
     "history": {
