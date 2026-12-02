@@ -59,7 +59,7 @@ def scan(tenant, seen_at, slot):
             if city.lower() not in CITIES or loc.get("country", "").lower() != "it":
                 continue
             category = next((name for name, expr in ROLES.items() if re.search(expr, title, re.I)), None)
-            if not category or re.search("manager|responsabile|director|senior|capo reparto", title, re.I):
+            if not category or re.search("manager|responsabile|director|senior|capo reparto|portafoglio clienti|agente di commercio|account executive", title, re.I):
                 continue
             detail = get(base + "/" + urllib.parse.quote(item["id"], safe=""))
             url = detail.get("postingUrl")
