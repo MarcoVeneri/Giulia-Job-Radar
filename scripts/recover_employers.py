@@ -1,5 +1,8 @@
-"""Recover Giulia's scheduled scans through public employer vacancy feeds."""
+"""Recover Giulia's scheduled scans on the configured job portals."""
+import hashlib
+import html
 import json
+import xml.etree.ElementTree as ET
 import os
 import re
 import subprocess
@@ -12,16 +15,16 @@ from zoneinfo import ZoneInfo
 
 ROME = ZoneInfo("Europe/Rome")
 DATA = Path("data/jobs.json")
-TENANTS = ["JYSK", "METROMAKRO", "HMGroup", "Kiabi", "IKEA"]
+CATALOG = json.loads(Path("data/source_catalog.json").read_text())
 CITIES = {"firenze", "arezzo", "figline valdarno", "incisa valdarno", "figline e incisa valdarno", "reggello", "rignano sull'arno", "san giovanni valdarno", "montevarchi", "terranuova bracciolini", "cavriglia", "loro ciuffenna", "castelfranco piandiscò", "bucine", "laterina pergine valdarno"}
-ROLES = {"Vendita": "vendit|commess|sales advisor|sales assistant|cassier|gastronom", "Magazzino": "magazzin|warehouse|ricevimento merci", "Ristorazione": "barista|ristorazione|mensa|cucina", "Produzione": "confezionamento|pelletteria"}
+ROLES = {"Vendita": "vendit|commess|sales advisor|sales assistant|cassier|gastronom|banconist|supermercat|surgelat", "Magazzino": "magazzin|warehouse|ricevimento merci|smistamento merci", "Ristorazione": "barista|ristorazione|mensa|cucina|porzionamento|distribuzione pasti", "Produzione": "confezionamento|pelletteria|operaio.*produzione", "Servizi": "servizi operativi"}
 def now():
     return datetime.now(ROME)
 
-def get(url):
-    req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "GiuliaJobRadar/1.0"})
-    with urllib.request.urlopen(req, timeout=12) as res:
-        return json.load(res)
+def read(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "GiuliaJobRadar/1.1"})
+    with urllib.request.urlopen(req, timeout=6) as res:
+        return res.read(12000000).decode("utf-8", "replace")
 
 def git(*args):
     return subprocess.run(["git", *args], check=True, capture_output=True, text=True).stdout.strip()
@@ -45,53 +48,82 @@ def save(change):
                 raise
             time.sleep(2)
 
-def scan(tenant, seen_at, slot):
-    base = "https://api.smartrecruiters.com/v1/companies/" + tenant + "/postings"
-    vacancies = []
-    offset = 0
-    while True:
-        page = get(base + "?" + urllib.parse.urlencode({"country": "it", "limit": 100, "offset": offset}))
-        entries = page["content"]
-        for item in entries:
-            loc = item.get("location") or {}
-            title = item["name"]
-            city = loc.get("city", "").strip()
-            if city.lower() not in CITIES or loc.get("country", "").lower() != "it":
-                continue
-            category = next((name for name, expr in ROLES.items() if re.search(expr, title, re.I)), None)
-            if not category or re.search("manager|responsabile|director|senior|capo reparto|portafoglio clienti|agente di commercio|account executive", title, re.I):
-                continue
-            detail = get(base + "/" + urllib.parse.quote(item["id"], safe=""))
-            url = detail.get("postingUrl")
-            if not url or urllib.parse.urlsplit(url).hostname != "jobs.smartrecruiters.com":
-                continue
-            company = detail["company"]["name"]
-            vacancies.append(dict(id="sr-" + tenant + "-" + item["id"], date=item["releasedDate"][:10],
-                company=company, title=title, location=city, workMode="Non dichiarato",
-                contract=(detail.get("typeOfEmployment") or {}).get("label") or "Non dichiarato",
-                salary="Non dichiarato", category=category, score=8, source=company, url=url,
-                summary=title + " presso " + company + ", " + city + ".",
-                checks=["Scheda individuale ATS aziendale verificata " + seen_at],
-                remote=False, active=True, firstSeenAt=seen_at, firstSeenRun=slot))
-        offset += len(entries)
-        if offset >= page["totalFound"] or not entries:
-            return vacancies, offset
+def scan(source, previous, seen_at, slot):
+    domain = source["searchDomain"]
+    aliases = [domain] + (["adecco.com"] if domain == "adecco.it" else [])
+    def allowed(url):
+        parsed = urllib.parse.urlsplit(url)
+        host = parsed.hostname or ""
+        return parsed.scheme == "https" and any(host == d or host.endswith("." + d) for d in aliases)
+    def matches(url):
+        slug = urllib.parse.unquote(url).replace("-", " ").lower()
+        return any(re.search(expr, slug, re.I) for expr in ROLES.values()) and any(city in slug for city in CITIES)
+    candidates = []
+    errors = []
+    if source.get("sitemap"):
+        try:
+            root = ET.fromstring(read(source["sitemap"]))
+            candidates.extend(u.text for u in root.findall(".//{*}url/{*}loc") if u.text and allowed(u.text) and matches(u.text))
+        except Exception as exc:
+            errors.append(str(exc))
+    # Recheck recent individual listings even when a native search needs a connector.
+    candidates.extend(j["url"] for j in sorted(previous, key=lambda x: str(x.get("firstSeenAt", "")), reverse=True)
+                      if j.get("active") and allowed(j.get("url", "")))
+    jobs, checked = [], 0
+    for url in list(dict.fromkeys(candidates))[:4]:
+        try:
+            page = read(url)
+            for raw in re.findall(r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', page, re.I | re.S):
+                try:
+                    value = json.loads(raw)
+                except ValueError:
+                    continue
+                nodes = value if isinstance(value, list) else value.get("@graph", [value]) if isinstance(value, dict) else []
+                for item in nodes:
+                    if not isinstance(item, dict) or item.get("@type") != "JobPosting":
+                        continue
+                    checked += 1
+                    title = html.unescape(item.get("title", "")).strip()
+                    cat = next((k for k, exp in ROLES.items() if re.search(exp, title, re.I)), None)
+                    if not cat or re.search("manager|responsabile|director|senior|capo reparto|portafoglio clienti|agente di commercio", title, re.I):
+                        continue
+                    locations = item.get("jobLocation") or []
+                    if not isinstance(locations, list):
+                        locations = [locations]
+                    city = next((loc["address"]["addressLocality"] for loc in locations if isinstance(loc, dict)
+                            and isinstance(loc.get("address"), dict) and str(loc["address"].get("addressLocality","")).lower().strip() in CITIES), None)
+                    expiry = str(item.get("validThrough") or "")[:10]
+                    if not city or not expiry or expiry < seen_at[:10]:
+                        continue
+                    company = (item.get("hiringOrganization") or {}).get("name")
+                    if not company:
+                        continue
+                    jobs.append(dict(id="portal-"+hashlib.sha256(url.encode()).hexdigest()[:16], date=str(item.get("datePosted") or seen_at)[:10],
+                        company=company, title=title, location=city, workMode="Non dichiarato", contract="Non dichiarato", salary="Non dichiarato",
+                        category=cat, score=8, source=source["name"], url=url, summary=title+" presso "+company+", "+city+".",
+                        checks=["Scheda individuale verificata "+seen_at], remote=False, active=True, firstSeenAt=seen_at, firstSeenRun=slot))
+        except Exception as exc:
+            errors.append(str(exc))
+    if not checked:
+        raise ValueError("; ".join(errors[:2]) or "Nessuna scheda individuale verificata; usare la ricerca principale")
+    return jobs, checked
 
 def main():
     instant = now()
     cron = os.environ.get("EVENT_CRON", "")
     if cron:
         hour = int(cron.split()[1])
-        due = instant.astimezone(timezone.utc).replace(hour=hour, minute=35, second=0, microsecond=0)
+        due = instant.astimezone(timezone.utc).replace(hour=hour, minute=15, second=0, microsecond=0)
         if due > instant:
             due -= timedelta(days=1)
         due = due.astimezone(ROME)
-        if due.hour not in (8, 15):
+        if due.hour not in (10, 16):
             return
+        due -= timedelta(minutes=45)
     else:
         due = instant
     manual = not cron
-    slot = "Manuale" if manual else due.strftime("%H:00")
+    slot = "Manuale" if manual else due.strftime("%H:%M")
     day = due.date().isoformat()
     key = "manual-" + os.environ["GITHUB_RUN_ID"] if manual else day + "/" + slot
     record = dict(startedAt=instant.isoformat(), status="running", newJobs=None, sourcesChecked=[], errors={})
@@ -113,9 +145,11 @@ def main():
     print("Checkpoint pubblicato:", key, flush=True)
     jobs = []
     record["entriesRead"] = {}
-    for tenant in TENANTS:
+    previous = json.loads(DATA.read_text())["jobs"]
+    for source in CATALOG["sources"]:
+        tenant = source["name"]
         try:
-            found, count = scan(tenant, instant.isoformat(), slot)
+            found, count = scan(source, previous, instant.isoformat(), slot)
             jobs.extend(found)
             record["entriesRead"][tenant] = count
             record["sourcesChecked"].append(tenant)
@@ -136,9 +170,9 @@ def main():
         doc["jobs"][:0] = new
         ok = bool(record["sourcesChecked"])
         record.update(completedAt=now().isoformat(), status="partial" if ok else "failed",
-                      newJobs=len(new) or None, verifiedNewJobs=len(new), requiredSourcesTotal=60,
+                      newJobs=len(new) or None, verifiedNewJobs=len(new), requiredSourcesTotal=len(CATALOG["sources"]),
                       requiredSourcesChecked=len(record["sourcesChecked"]), activeJobs=sum(j.get("active") is True for j in doc["jobs"]),
-                      notes="Recupero tramite portali aziendali. Copertura parziale.")
+                      notes="Recupero delle schede individuali sui portali del catalogo. Copertura parziale.")
         audit["employerRecovery"][key] = record.copy()
         if not manual:
             if audit.get("date", "") < day:
@@ -147,7 +181,7 @@ def main():
             runs = audit["runs"] if audit["date"] == day else audit.setdefault("history", {}).setdefault(day, {})
             old = runs.get(slot, {})
             if old.get("status") in (None, "failed"):
-                runs[slot] = dict(record, scheduledFor=due.replace(minute=0).isoformat(), previousAttempt=old or None)
+                runs[slot] = dict(record, scheduledFor=due.isoformat(), previousAttempt=old or None)
             else:
                 old["employerRecoveryKey"] = key
         if ok:

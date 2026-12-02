@@ -368,8 +368,8 @@ h1{display:inline-block;margin:8px 0 8px;font-size:36px;line-height:1;letter-spa
 </header>
 
   <section class="runAudit" aria-label="Stato ricerche di oggi">
-    <div id="run08box" class="runChip"><strong>08:00</strong><span id="run08">In attesa</span></div>
-    <div id="run15box" class="runChip"><strong>15:00</strong><span id="run15">In attesa</span></div>
+    <div id="run08box" class="runChip"><strong>09:30</strong><span id="run08">In attesa</span></div>
+    <div id="run15box" class="runChip"><strong>15:30</strong><span id="run15">In attesa</span></div>
 </section>
 <section class="stats">
     <div class="stat" data-stat="Nuove">
@@ -399,7 +399,7 @@ h1{display:inline-block;margin:8px 0 8px;font-size:36px;line-height:1;letter-spa
     </div>
   </nav>
 
-  <div class="footer">Giulia Job Radar · PWA v1.1 · aggiornamento automatico 08:00 / 15:00</div>
+  <div class="footer">Giulia Job Radar · PWA v1.1 · aggiornamento automatico 09:30 / 15:30</div>
 </main>
 
 <script>
@@ -663,7 +663,7 @@ function renderAudit(audit){
      el.textContent=localTime<slot?"Da eseguire":"In attesa di registrazione";
      return;
    }
-   const checked=Number(r.requiredSourcesChecked||0), total=Number(r.requiredSourcesTotal||35);
+   const checked=Number(r.requiredSourcesChecked||0), total=Number(r.requiredSourcesTotal||10);
    if(r.status==="running"){
      el.textContent="In corso";
    }else if(r.status==="complete"){
@@ -677,8 +677,8 @@ function renderAudit(audit){
      el.textContent="✕ non completata";
    }
  }
- one("08:00",ui.run08,ui.run08box);
- one("15:00",ui.run15,ui.run15box);
+ one("09:30",ui.run08,ui.run08box);
+ one("15:30",ui.run15,ui.run15box);
 }
 async function load(){ ui.notice.classList.remove('show');
  if(ui.refreshBtn){ui.refreshBtn.disabled=true;ui.refreshBtn.classList.add("spinning")}

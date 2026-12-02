@@ -1,14 +1,14 @@
-name: Giulia employer recovery
+name: Giulia · Recupero portali
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths: ['.github/workflows/recover-employers.yml', 'scripts/recover_employers.py']
   schedule:
-    - cron: '35 6 * * *'
-    - cron: '35 7 * * *'
-    - cron: '35 13 * * *'
-    - cron: '35 14 * * *'
+    - cron: '15 8 * * *'
+    - cron: '15 9 * * *'
+    - cron: '15 14 * * *'
+    - cron: '15 15 * * *'
 permissions:
   contents: write
   pages: write

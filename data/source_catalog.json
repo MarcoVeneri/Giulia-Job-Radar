@@ -1,0 +1,103 @@
+{
+  "sources": [
+    {
+      "name": "LinkedIn Jobs",
+      "type": "generalist",
+      "tier": "A",
+      "searchDomain": "linkedin.com"
+    },
+    {
+      "name": "Randstad Italia",
+      "type": "agency",
+      "tier": "A",
+      "searchDomain": "randstad.it"
+    },
+    {
+      "name": "Gi Group",
+      "type": "agency",
+      "tier": "A",
+      "searchDomain": "gigroup.it"
+    },
+    {
+      "name": "Indeed Italia",
+      "searchDomain": "it.indeed.com",
+      "type": "generalist",
+      "tier": "candidate",
+      "verificationRequired": true
+    },
+    {
+      "name": "Adecco Italia",
+      "searchDomain": "adecco.it",
+      "type": "agency",
+      "tier": "candidate",
+      "verificationRequired": true
+    },
+    {
+      "name": "Manpower Italia",
+      "searchDomain": "manpower.it",
+      "type": "agency",
+      "tier": "candidate",
+      "verificationRequired": true,
+      "sitemap": "https://www.manpower.it/sitemap/italy/it-manpower/sitemap_job-offer.xml"
+    },
+    {
+      "name": "Synergie Italia",
+      "searchDomain": "synergie-italia.it",
+      "type": "agency",
+      "tier": "candidate",
+      "verificationRequired": true,
+      "sitemap": "https://www.synergie-italia.it/sitemap-jobs.xml"
+    },
+    {
+      "name": "Openjobmetis",
+      "searchDomain": "openjobmetis.it",
+      "type": "agency",
+      "tier": "candidate",
+      "verificationRequired": true
+    },
+    {
+      "name": "Michael Page Italia",
+      "searchDomain": "michaelpage.it",
+      "type": "agency",
+      "tier": "candidate",
+      "verificationRequired": true
+    },
+    {
+      "name": "Lavoro per Te Toscana",
+      "searchDomain": "lavoro.regione.toscana.it",
+      "type": "public",
+      "tier": "candidate",
+      "verificationRequired": true
+    }
+  ],
+  "excluded": [
+    {
+      "name": "InfoJobs Italia",
+      "reason": "Servizio Italia chiuso dal 31/12/2025; non spendere tempo di scansione salvo verifica di eventuale riapertura/replacement ufficiale."
+    }
+  ],
+  "keywords": [
+    "addetto vendita",
+    "commessa",
+    "cassiere",
+    "supermercato",
+    "GDO",
+    "alimentari",
+    "surgelati",
+    "banco gastronomia",
+    "barista",
+    "banconista",
+    "ristorazione",
+    "addetto mensa",
+    "porzionamento pasti",
+    "distribuzione pasti",
+    "confezionamento",
+    "pelletteria",
+    "operaio produzione",
+    "magazziniere",
+    "ricevimento merci",
+    "smistamento merci",
+    "servizi operativi"
+  ],
+  "profile": "PROFILO GIULIA: vendita retail/GDO e alimentari/surgelati; gastronomia/banco; bar e ristorazione; porzionamento mense scolastiche/ospedaliere e distribuzione pasti; confezionamento, pelletteria, produzione semplice; magazzino, ricevimento e smistamento merci; servizi operativi. Diploma alberghiero, inglese A1, competenze digitali base. Matching semantico sui compiti, anche per titoli generici. Categorie consentite SOLO Vendita, Ristorazione, Produzione, Magazzino, Servizi. Geografia RIGIDA SOLO Firenze città, Arezzo città, Figline e Incisa Valdarno, Reggello, Rignano sull'Arno, San Giovanni Valdarno, Montevarchi, Terranuova Bracciolini, Cavriglia, Loro Ciuffenna, Castelfranco Piandiscò, Bucine, Laterina Pergine Valdarno e frazioni verificabili; escludere tutti gli altri comuni."
+}
