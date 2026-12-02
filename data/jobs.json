@@ -3,28 +3,6 @@
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
-      "id": "sr-METROMAKRO-744000156563720",
-      "date": "2026-10-20",
-      "company": "METRO/MAKRO",
-      "title": "VENDITORE/VENDITRICE JUNIOR (SVILUPPO PORTAFOGLIO CLIENTI) ",
-      "location": "Firenze",
-      "workMode": "Non dichiarato",
-      "contract": "Full-time",
-      "salary": "Non dichiarato",
-      "category": "Vendita",
-      "score": 8,
-      "source": "METRO/MAKRO",
-      "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000156563720-venditore-venditrice-junior-sviluppo-portafoglio-clienti-",
-      "summary": "VENDITORE/VENDITRICE JUNIOR (SVILUPPO PORTAFOGLIO CLIENTI)  presso METRO/MAKRO, Firenze.",
-      "checks": [
-        "Scheda individuale ATS aziendale verificata 2026-12-02T07:57:48.050136+01:00"
-      ],
-      "remote": false,
-      "active": true,
-      "firstSeenAt": "2026-12-02T07:57:48.050136+01:00",
-      "firstSeenRun": "Manuale"
-    },
-    {
       "id": "sr-METROMAKRO-744000154696260",
       "date": "2026-10-09",
       "company": "METRO/MAKRO",
@@ -8747,7 +8725,7 @@
       "manual-46828758240": {
         "startedAt": "2026-12-02T07:57:48.050136+01:00",
         "status": "partial",
-        "newJobs": 3,
+        "newJobs": 2,
         "sourcesChecked": [
           "JYSK",
           "METROMAKRO",
@@ -8764,11 +8742,11 @@
           "IKEA": 0
         },
         "completedAt": "2026-12-02T07:57:59.069985+01:00",
-        "verifiedNewJobs": 3,
+        "verifiedNewJobs": 2,
         "requiredSourcesTotal": 60,
         "requiredSourcesChecked": 5,
-        "activeJobs": 243,
-        "notes": "Recupero tramite portali aziendali. Copertura parziale."
+        "activeJobs": 242,
+        "notes": "Recupero tramite portali aziendali. Copertura parziale. Esclusa in revisione una posizione commerciale di sviluppo portafoglio."
       },
       "manual-46828971647": {
         "startedAt": "2026-12-02T07:59:27.617395+01:00",
@@ -8793,7 +8771,7 @@
         "verifiedNewJobs": 0,
         "requiredSourcesTotal": 60,
         "requiredSourcesChecked": 5,
-        "activeJobs": 243,
+        "activeJobs": 242,
         "notes": "Recupero tramite portali aziendali. Copertura parziale."
       }
     }
