@@ -8275,126 +8275,21 @@
     }
   ],
   "audit": {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "runs": {
       "08:00": {
-        "scheduledFor": "2026-11-27T08:00:00+01:00",
-        "startedAt": "2026-11-27T09:00:36.952+01:00",
-        "recoveryStartedAt": "2026-11-27T09:11:46+01:00",
-        "heartbeatAt": "2026-11-27T09:13:21+01:00",
-        "status": "partial",
-        "requiredSourcesTotal": 60,
-        "requiredSourcesChecked": 1,
-        "sourcesChecked": [
-          "Indeed API"
-        ],
-        "sourcesUnavailable": [
-          "LinkedIn: ricerca indicizzata riuscita, apertura individuale non riuscita (cache miss), verifica diretta incompleta",
-          "Adecco e Action: pagine individuali indicizzate, apertura diretta cache miss",
-          "Indeed: URL brevi non risolvibili nel verificatore web; riscontro tramite pagine individuali indicizzate e API"
-        ],
-        "queriesRun": 37,
-        "newJobs": 2,
-        "activeJobs": 237,
-        "notes": "Recupero manuale parziale. 4 query API con 17 righe effettivamente lette su 53 risultati dichiarati (non unici). Fonti web supplementari non equiparate a verifiche native complete. Pubblicati solo riscontri API con pagina individuale e presenza in elenco recente; nessuna chiusura generalizzata, nessun invio candidature. Non completate 60 fonti, né revisione integrale degli annunci storici; non certificato runtime automatico.",
+        "status": "running",
+        "scheduledFor": "2026-12-02T08:00:00+01:00",
+        "startedAt": "2026-12-02T08:00:18.869+01:00",
         "previousAttempt": {
           "status": "failed",
-          "completedAt": "2026-11-27T09:00:38.526+01:00",
-          "error": "There was a problem with your scheduled task."
+          "completedAt": "2026-12-02T08:00:20.069+01:00",
+          "reason": "Errore task prima del checkpoint"
         },
-        "indeedConnector": {
-          "status": "partial",
-          "startedAt": "2026-11-27T09:11:46+01:00",
-          "heartbeatAt": "2026-11-27T09:13:21+01:00",
-          "queriesPlanned": 10,
-          "queriesSucceeded": 4,
-          "entriesRead": 17,
-          "totalDeclared": 53,
-          "published": 2,
-          "queryLog": [
-            {
-              "query": "addetta vendita",
-              "location": "Montevarchi, Arezzo",
-              "status": "success",
-              "entriesRead": 10,
-              "totalDeclared": 33
-            },
-            {
-              "query": "addetto mensa ristorazione",
-              "location": "Montevarchi, Arezzo",
-              "status": "success",
-              "entriesRead": 1,
-              "totalDeclared": 2
-            },
-            {
-              "query": "confezionamento produzione",
-              "location": "Montevarchi, Arezzo",
-              "status": "success",
-              "entriesRead": 2,
-              "totalDeclared": 5
-            },
-            {
-              "query": "magazziniere",
-              "location": "Montevarchi, Arezzo",
-              "status": "success",
-              "entriesRead": 4,
-              "totalDeclared": 13
-            }
-          ],
-          "errors": [
-            "Link abbreviati Indeed non apribili nel verificatore web; alcuni annunci riscontrati su fonti individuali indicizzate."
-          ],
-          "nativeHttpStatus": null,
-          "coverageLimits": "4 query API, unica area di interrogazione Montevarchi e raggio 15 miglia; verifica territoriale dei singoli risultati. Copertura API incompleta.",
-          "completedAt": "2026-11-27T09:13:21+01:00"
-        },
-        "completedAt": "2026-11-27T09:13:21+01:00",
-        "recoveryCompletedAt": "2026-11-27T09:13:21+01:00",
-        "extraSourcesChecked": [
-          "LinkedIn Jobs (indicizzato)",
-          "Action (pagina ufficiale indicizzata)",
-          "Adecco (indicizzato)",
-          "Randstad (pagina elenco aperta, snapshot non recente)",
-          "Synergie (indicizzato)",
-          "Manpower (indicizzato)",
-          "Gi Group (indicizzato)",
-          "Life In (indicizzato)",
-          "ARTI Toscana (indicizzato)",
-          "HelpLavoro (discovery)",
-          "Sodexo (discovery)",
-          "Staff (discovery)"
-        ],
-        "companiesChecked": [
-          "Action",
-          "Euronics",
-          "Gamelife",
-          "MediaWorld",
-          "Unicomm",
-          "GrandVision",
-          "Cooperativa Skills",
-          "Edilizia San Giorgio",
-          "Spazio società cooperativa"
-        ],
-        "verifiedNewJobs": 2,
-        "layersCompleted": [
-          "lettura archivio",
-          "checkpoint GitHub",
-          "4 query Indeed API",
-          "ricerca web indicizzata",
-          "deduplicazione dei candidati selezionati",
-          "salvataggio parziale"
-        ],
-        "secondPassSources": [
-          "Indeed",
-          "LinkedIn (ricerca web)",
-          "Action"
-        ],
-        "linkedinProbe": {
-          "status": "partial",
-          "method": "ricerca web indicizzata",
-          "directVerification": false,
-          "error": "cache miss sulle aperture individuali"
-        }
+        "recoveryStartedAt": "2026-12-02T07:02:40.347Z",
+        "heartbeatAt": "2026-12-02T07:02:40.347Z",
+        "newJobs": null,
+        "trigger": "Recupero manuale dello slot fallito"
       }
     },
     "history": {
@@ -8516,6 +8411,127 @@
             "Jobijoba"
           ],
           "notes": "Scansione mattutina completa su 60 fonti indipendenti e 81 query reali. Inserite 6 offerte verificate e non duplicate: vendita Pascia, bartender Ostello Bello, sala/bar Anglo American Hotel, vendita natalizia Tempi Moderni, sales assistant stagionale Lavoropiù e vendita calzature Openjobmetis, tutte nelle località ammesse. Ricontrollate tutte le 231 offerte attive. Sostituiti tre collegamenti non più raggiungibili dopo conferma su fonti alternative. Disattivate due offerte risultate chiuse dopo il secondo passaggio. Esclusi aggregati generici, duplicati semantici, risultati fuori geografia e una posizione Primark a Campi Bisenzio. Nessuna candidatura o comunicazione inviata."
+        }
+      },
+      "2026-11-27": {
+        "08:00": {
+          "scheduledFor": "2026-11-27T08:00:00+01:00",
+          "startedAt": "2026-11-27T09:00:36.952+01:00",
+          "recoveryStartedAt": "2026-11-27T09:11:46+01:00",
+          "heartbeatAt": "2026-11-27T09:13:21+01:00",
+          "status": "partial",
+          "requiredSourcesTotal": 60,
+          "requiredSourcesChecked": 1,
+          "sourcesChecked": [
+            "Indeed API"
+          ],
+          "sourcesUnavailable": [
+            "LinkedIn: ricerca indicizzata riuscita, apertura individuale non riuscita (cache miss), verifica diretta incompleta",
+            "Adecco e Action: pagine individuali indicizzate, apertura diretta cache miss",
+            "Indeed: URL brevi non risolvibili nel verificatore web; riscontro tramite pagine individuali indicizzate e API"
+          ],
+          "queriesRun": 37,
+          "newJobs": 2,
+          "activeJobs": 237,
+          "notes": "Recupero manuale parziale. 4 query API con 17 righe effettivamente lette su 53 risultati dichiarati (non unici). Fonti web supplementari non equiparate a verifiche native complete. Pubblicati solo riscontri API con pagina individuale e presenza in elenco recente; nessuna chiusura generalizzata, nessun invio candidature. Non completate 60 fonti, né revisione integrale degli annunci storici; non certificato runtime automatico.",
+          "previousAttempt": {
+            "status": "failed",
+            "completedAt": "2026-11-27T09:00:38.526+01:00",
+            "error": "There was a problem with your scheduled task."
+          },
+          "indeedConnector": {
+            "status": "partial",
+            "startedAt": "2026-11-27T09:11:46+01:00",
+            "heartbeatAt": "2026-11-27T09:13:21+01:00",
+            "queriesPlanned": 10,
+            "queriesSucceeded": 4,
+            "entriesRead": 17,
+            "totalDeclared": 53,
+            "published": 2,
+            "queryLog": [
+              {
+                "query": "addetta vendita",
+                "location": "Montevarchi, Arezzo",
+                "status": "success",
+                "entriesRead": 10,
+                "totalDeclared": 33
+              },
+              {
+                "query": "addetto mensa ristorazione",
+                "location": "Montevarchi, Arezzo",
+                "status": "success",
+                "entriesRead": 1,
+                "totalDeclared": 2
+              },
+              {
+                "query": "confezionamento produzione",
+                "location": "Montevarchi, Arezzo",
+                "status": "success",
+                "entriesRead": 2,
+                "totalDeclared": 5
+              },
+              {
+                "query": "magazziniere",
+                "location": "Montevarchi, Arezzo",
+                "status": "success",
+                "entriesRead": 4,
+                "totalDeclared": 13
+              }
+            ],
+            "errors": [
+              "Link abbreviati Indeed non apribili nel verificatore web; alcuni annunci riscontrati su fonti individuali indicizzate."
+            ],
+            "nativeHttpStatus": null,
+            "coverageLimits": "4 query API, unica area di interrogazione Montevarchi e raggio 15 miglia; verifica territoriale dei singoli risultati. Copertura API incompleta.",
+            "completedAt": "2026-11-27T09:13:21+01:00"
+          },
+          "completedAt": "2026-11-27T09:13:21+01:00",
+          "recoveryCompletedAt": "2026-11-27T09:13:21+01:00",
+          "extraSourcesChecked": [
+            "LinkedIn Jobs (indicizzato)",
+            "Action (pagina ufficiale indicizzata)",
+            "Adecco (indicizzato)",
+            "Randstad (pagina elenco aperta, snapshot non recente)",
+            "Synergie (indicizzato)",
+            "Manpower (indicizzato)",
+            "Gi Group (indicizzato)",
+            "Life In (indicizzato)",
+            "ARTI Toscana (indicizzato)",
+            "HelpLavoro (discovery)",
+            "Sodexo (discovery)",
+            "Staff (discovery)"
+          ],
+          "companiesChecked": [
+            "Action",
+            "Euronics",
+            "Gamelife",
+            "MediaWorld",
+            "Unicomm",
+            "GrandVision",
+            "Cooperativa Skills",
+            "Edilizia San Giorgio",
+            "Spazio società cooperativa"
+          ],
+          "verifiedNewJobs": 2,
+          "layersCompleted": [
+            "lettura archivio",
+            "checkpoint GitHub",
+            "4 query Indeed API",
+            "ricerca web indicizzata",
+            "deduplicazione dei candidati selezionati",
+            "salvataggio parziale"
+          ],
+          "secondPassSources": [
+            "Indeed",
+            "LinkedIn (ricerca web)",
+            "Action"
+          ],
+          "linkedinProbe": {
+            "status": "partial",
+            "method": "ricerca web indicizzata",
+            "directVerification": false,
+            "error": "cache miss sulle aperture individuali"
+          }
         }
       }
     },
