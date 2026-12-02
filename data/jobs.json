@@ -9091,7 +9091,7 @@
       "09:30": {
         "scheduledFor": "2026-12-02T09:30:00+01:00",
         "startedAt": "2026-12-02T08:35:21.560Z",
-        "heartbeatAt": "2026-12-02T08:40:21.232Z",
+        "heartbeatAt": "2026-12-02T09:13:08.657Z",
         "status": "partial",
         "newJobs": 7,
         "requiredSourcesTotal": 10,
@@ -10250,7 +10250,17 @@
             "limit": "Ricerca indicizzata, prima pagina per query, selezione di schede individuali; nessuna paginazione integrale"
           }
         ],
-        "notes": "Tutti i portali tentati. Michael Page: risultati recenti pertinenti non verificati. Indeed: connettore limitato, schede individuali lette sul sito. Query per gruppi di comuni, copertura e paginazione parziali."
+        "notes": "Tutti i portali tentati. Michael Page: risultati recenti pertinenti non verificati. Indeed: connettore limitato, schede individuali lette sul sito. Query per gruppi di comuni, copertura e paginazione parziali.",
+        "recovery": {
+          "scheduledFor": "2026-12-02T10:15:00+01:00",
+          "startedAt": "2026-12-02T09:13:08.657Z",
+          "heartbeatAt": "2026-12-02T09:13:08.657Z",
+          "status": "running",
+          "targets": [
+            "Indeed API",
+            "Michael Page Italia"
+          ]
+        }
       }
     },
     "history": {
