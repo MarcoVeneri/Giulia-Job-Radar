@@ -11059,7 +11059,7 @@
       "15:30": {
         "scheduledFor": "2026-12-02T15:30:00+01:00",
         "startedAt": "2026-12-02T14:34:16.322Z",
-        "heartbeatAt": "2026-12-02T14:35:26.881Z",
+        "heartbeatAt": "2026-12-02T14:36:43.818Z",
         "status": "running",
         "newJobs": null,
         "delaySeconds": 256,
@@ -11135,7 +11135,26 @@
               "ok": false
             }
           ],
-          "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 8 seconds."
+          "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 8 seconds.",
+          "retry": {
+            "query": "banco gastronomia",
+            "location": "Montevarchi",
+            "ok": false,
+            "count": 0,
+            "error": "UNKNOWN"
+          }
+        },
+        "linkedinProbe": {
+          "method": "Ricerche mirate e lettura delle schede LinkedIn Jobs",
+          "status": "partial",
+          "urls": [
+            "https://it.linkedin.com/jobs/view/aiuto-commessa-at-la-via-del-t%C3%A8-4467985960",
+            "https://it.linkedin.com/jobs/view/add-accettazione-e-vendita-ricambi-auto-firenze-campi-bisenzio-at-norauto-italia-4496638136",
+            "https://it.linkedin.com/jobs/view/contract-support-assistente-di-commessa-firenze-at-cbre-global-workplace-solutions-gws-4483597729",
+            "https://it.linkedin.com/jobs/view/bartender-ostello-bello-firenze-at-ostello-bello-4489371843",
+            "https://it.linkedin.com/jobs/view/barista-at-la-m%C3%A9nag%C3%A8re-4492441212",
+            "https://it.linkedin.com/jobs/view/arezzo-ar-operai-e-settore-pelletteria-at-elasio-agenzia-per-il-lavoro-4481747629"
+          ]
         }
       }
     },
