@@ -11197,7 +11197,7 @@
       "15:30": {
         "scheduledFor": "2026-12-02T15:30:00+01:00",
         "startedAt": "2026-12-02T14:34:16.322Z",
-        "heartbeatAt": "2026-12-02T14:37:42.056Z",
+        "heartbeatAt": "2026-12-02T15:16:31.076Z",
         "status": "partial",
         "newJobs": 6,
         "delaySeconds": 256,
@@ -11907,7 +11907,17 @@
         ],
         "sourcesUnavailable": [],
         "requiredSourcesChecked": 10,
-        "notes": "Tutti i portali consultati con schede individuali. Copertura parziale per limiti del connettore Indeed e paginazione non integrale. Nessuna chiusura dedotta da indisponibilità."
+        "notes": "Tutti i portali consultati con schede individuali. Copertura parziale per limiti del connettore Indeed e paginazione non integrale. Nessuna chiusura dedotta da indisponibilità.",
+        "recovery": {
+          "scheduledFor": "2026-12-02T16:15:00+01:00",
+          "startedAt": "2026-12-02T15:16:31.076Z",
+          "heartbeatAt": "2026-12-02T15:16:31.076Z",
+          "status": "running",
+          "targets": [
+            "Indeed API: parole chiave dalla gastronomia ai servizi operativi",
+            "schede individuali e pagine successive"
+          ]
+        }
       }
     },
     "history": {
