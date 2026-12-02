@@ -9424,6 +9424,13 @@
         "requiredSourcesChecked": 5,
         "activeJobs": 242,
         "notes": "Recupero tramite portali aziendali. Copertura parziale."
+      },
+      "manual-46835587714": {
+        "startedAt": "2026-12-02T08:47:47.166492+01:00",
+        "status": "running",
+        "newJobs": null,
+        "sourcesChecked": [],
+        "errors": {}
       }
     }
   }
