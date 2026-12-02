@@ -654,15 +654,19 @@ function renderAudit(audit){
  const sameDay=audit&&audit.date===today;
  const runs=sameDay&&audit.runs?audit.runs:{};
  function one(slot,el,box){
-   const r=runs[slot];
+   const recovery=audit?.employerRecovery?.[today+"/"+slot];
+   const r=runs[slot]||recovery;
    box.classList.remove("ok","partial","failed");
-   const runDate=String((r&&(r.completedAt||r.scheduledFor))||"").slice(0,10);
+   const runDate=String((r&&(r.scheduledFor||r.startedAt||r.completedAt))||"").slice(0,10);
    if(!r || runDate!==today){
-     el.textContent="Da eseguire";
+     const localTime=new Intl.DateTimeFormat("it-IT",{timeZone:"Europe/Rome",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date());
+     el.textContent=localTime<slot?"Da eseguire":"In attesa di registrazione";
      return;
    }
    const checked=Number(r.requiredSourcesChecked||0), total=Number(r.requiredSourcesTotal||35);
-   if(r.status==="complete"){
+   if(r.status==="running"){
+     el.textContent="In corso";
+   }else if(r.status==="complete"){
      box.classList.add("ok");
      el.textContent="✓ aggiornata · "+checked+"/"+total;
    }else if(r.status==="partial"){
