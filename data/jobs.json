@@ -8925,6 +8925,15 @@
           "verifiedUrl": "https://it.linkedin.com/jobs/view/1-promoter-per-cofanetti-regalo-montevarchi-14%2B19%2B20%2B24-12-at-hostess-it-4495833984"
         },
         "notes": "Recupero manuale verificato. L’obiettivo di 60 fonti indipendenti non è raggiunto. Conteggio prudente delle fonti con annunci consultati. Aggregatori usati per discovery."
+      },
+      "09:30": {
+        "scheduledFor": "2026-12-02T09:30:00+01:00",
+        "startedAt": "2026-12-02T08:35:21.560Z",
+        "heartbeatAt": "2026-12-02T08:35:21.560Z",
+        "status": "running",
+        "newJobs": null,
+        "requiredSourcesTotal": 10,
+        "delaySeconds": 322
       }
     },
     "history": {
