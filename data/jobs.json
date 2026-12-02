@@ -11059,11 +11059,84 @@
       "15:30": {
         "scheduledFor": "2026-12-02T15:30:00+01:00",
         "startedAt": "2026-12-02T14:34:16.322Z",
-        "heartbeatAt": "2026-12-02T14:34:16.322Z",
+        "heartbeatAt": "2026-12-02T14:35:26.881Z",
         "status": "running",
         "newJobs": null,
         "delaySeconds": 256,
-        "requiredSourcesTotal": 10
+        "requiredSourcesTotal": 10,
+        "indeedConnector": {
+          "status": "partial",
+          "method": "Indeed API IT",
+          "queriesSucceeded": 7,
+          "entriesRead": 50,
+          "queryLog": [
+            {
+              "query": "addetto vendita",
+              "location": "Firenze",
+              "count": 10,
+              "total": 210,
+              "error": null,
+              "ok": true
+            },
+            {
+              "query": "commessa",
+              "location": "Arezzo",
+              "count": 10,
+              "total": 24,
+              "error": null,
+              "ok": true
+            },
+            {
+              "query": "cassiere",
+              "location": "Montevarchi",
+              "count": 0,
+              "total": 0,
+              "error": null,
+              "ok": true
+            },
+            {
+              "query": "supermercato",
+              "location": "Figline e Incisa Valdarno",
+              "count": 10,
+              "total": 14,
+              "error": null,
+              "ok": true
+            },
+            {
+              "query": "GDO",
+              "location": "Reggello",
+              "count": 7,
+              "total": 11,
+              "error": null,
+              "ok": true
+            },
+            {
+              "query": "alimentari",
+              "location": "Bucine",
+              "count": 10,
+              "total": 18,
+              "error": null,
+              "ok": true
+            },
+            {
+              "query": "surgelati",
+              "location": "Firenze",
+              "count": 3,
+              "total": 4,
+              "error": null,
+              "ok": true
+            },
+            {
+              "query": "banco gastronomia",
+              "location": "Arezzo",
+              "count": 0,
+              "total": null,
+              "error": "UNKNOWN",
+              "ok": false
+            }
+          ],
+          "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 8 seconds."
+        }
       }
     },
     "history": {
