@@ -8405,6 +8405,12 @@
           "notes": "Scansione mattutina completa su 60 fonti indipendenti e 81 query reali. Inserite 6 offerte verificate e non duplicate: vendita Pascia, bartender Ostello Bello, sala/bar Anglo American Hotel, vendita natalizia Tempi Moderni, sales assistant stagionale Lavoropiù e vendita calzature Openjobmetis, tutte nelle località ammesse. Ricontrollate tutte le 231 offerte attive. Sostituiti tre collegamenti non più raggiungibili dopo conferma su fonti alternative. Disattivate due offerte risultate chiuse dopo il secondo passaggio. Esclusi aggregati generici, duplicati semantici, risultati fuori geografia e una posizione Primark a Campi Bisenzio. Nessuna candidatura o comunicazione inviata."
         }
       }
+    },
+    "manualRecovery": {
+      "startedAt": "2026-12-02T06:54:06.246Z",
+      "status": "running",
+      "trigger": "manual",
+      "newJobs": null
     }
   }
 }
