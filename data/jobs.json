@@ -8929,11 +8929,783 @@
       "09:30": {
         "scheduledFor": "2026-12-02T09:30:00+01:00",
         "startedAt": "2026-12-02T08:35:21.560Z",
-        "heartbeatAt": "2026-12-02T08:35:21.560Z",
+        "heartbeatAt": "2026-12-02T08:38:36.826Z",
         "status": "running",
         "newJobs": null,
         "requiredSourcesTotal": 10,
-        "delaySeconds": 322
+        "delaySeconds": 322,
+        "indeedConnector": {
+          "status": "partial",
+          "method": "Connettore IT e schede individuali Indeed",
+          "queriesPlanned": 126,
+          "queriesSucceeded": 0,
+          "entriesRead": 0,
+          "queryLog": [
+            {
+              "query": "addetto vendita",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "commessa",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "cassiere",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "supermercato",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "GDO",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "alimentari",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "surgelati",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banco gastronomia",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "barista",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banconista",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ristorazione",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto mensa",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "porzionamento pasti",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "distribuzione pasti",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "confezionamento",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "pelletteria",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "operaio produzione",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "magazziniere",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ricevimento merci",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "smistamento merci",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "servizi operativi",
+              "location": "Firenze",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto vendita",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "commessa",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "cassiere",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "supermercato",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "GDO",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "alimentari",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "surgelati",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banco gastronomia",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "barista",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banconista",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ristorazione",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto mensa",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "porzionamento pasti",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "distribuzione pasti",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "confezionamento",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "pelletteria",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "operaio produzione",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "magazziniere",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ricevimento merci",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "smistamento merci",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "servizi operativi",
+              "location": "Arezzo",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto vendita",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "commessa",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "cassiere",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "supermercato",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "GDO",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "alimentari",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "surgelati",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banco gastronomia",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "barista",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banconista",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ristorazione",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto mensa",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "porzionamento pasti",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "distribuzione pasti",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "confezionamento",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "pelletteria",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "operaio produzione",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "magazziniere",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ricevimento merci",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "smistamento merci",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "servizi operativi",
+              "location": "Figline e Incisa Valdarno",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto vendita",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "commessa",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "cassiere",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "supermercato",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "GDO",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "alimentari",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "surgelati",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banco gastronomia",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "barista",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banconista",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ristorazione",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto mensa",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "porzionamento pasti",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "distribuzione pasti",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "confezionamento",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "pelletteria",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "operaio produzione",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "magazziniere",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ricevimento merci",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "smistamento merci",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "servizi operativi",
+              "location": "Montevarchi",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto vendita",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "commessa",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "cassiere",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "supermercato",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "GDO",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "alimentari",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "surgelati",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banco gastronomia",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "barista",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banconista",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ristorazione",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto mensa",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "porzionamento pasti",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "distribuzione pasti",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "confezionamento",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "pelletteria",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "operaio produzione",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "magazziniere",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ricevimento merci",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "smistamento merci",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "servizi operativi",
+              "location": "Bucine",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto vendita",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "commessa",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "cassiere",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "supermercato",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "GDO",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "alimentari",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "surgelati",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banco gastronomia",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "barista",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "banconista",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ristorazione",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "addetto mensa",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "porzionamento pasti",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "distribuzione pasti",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "confezionamento",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "pelletteria",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "operaio produzione",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "magazziniere",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "ricevimento merci",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "smistamento merci",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            },
+            {
+              "query": "servizi operativi",
+              "location": "Reggello",
+              "ok": false,
+              "rows": 0
+            }
+          ],
+          "error": "Limite richieste del connettore rilevato nei tentativi successivi. Fallback su schede individuali Indeed.",
+          "verifiedUrl": "https://it.indeed.com/viewjob?jk=134eb702b82eedf7"
+        },
+        "linkedinProbe": {
+          "status": "partial",
+          "method": "Ricerca indicizzata e scheda individuale LinkedIn Jobs",
+          "verifiedUrl": "https://it.linkedin.com/jobs/view/barista-at-caff%C3%A8-elite-4483003064"
+        }
       }
     },
     "history": {
