@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-02T06:56:20.857Z",
+  "generatedAt": "2026-12-02T07:57:59.069985+01:00",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "sr-METROMAKRO-744000156563720",
+      "date": "2026-10-20",
+      "company": "METRO/MAKRO",
+      "title": "VENDITORE/VENDITRICE JUNIOR (SVILUPPO PORTAFOGLIO CLIENTI) ",
+      "location": "Firenze",
+      "workMode": "Non dichiarato",
+      "contract": "Full-time",
+      "salary": "Non dichiarato",
+      "category": "Vendita",
+      "score": 8,
+      "source": "METRO/MAKRO",
+      "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000156563720-venditore-venditrice-junior-sviluppo-portafoglio-clienti-",
+      "summary": "VENDITORE/VENDITRICE JUNIOR (SVILUPPO PORTAFOGLIO CLIENTI)  presso METRO/MAKRO, Firenze.",
+      "checks": [
+        "Scheda individuale ATS aziendale verificata 2026-12-02T07:57:48.050136+01:00"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-02T07:57:48.050136+01:00",
+      "firstSeenRun": "Manuale"
+    },
+    {
+      "id": "sr-METROMAKRO-744000154696260",
+      "date": "2026-10-09",
+      "company": "METRO/MAKRO",
+      "title": "Addetta/Addetto vendite",
+      "location": "Firenze",
+      "workMode": "Non dichiarato",
+      "contract": "Part-time",
+      "salary": "Non dichiarato",
+      "category": "Vendita",
+      "score": 8,
+      "source": "METRO/MAKRO",
+      "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000154696260-addetta-addetto-vendite",
+      "summary": "Addetta/Addetto vendite presso METRO/MAKRO, Firenze.",
+      "checks": [
+        "Scheda individuale ATS aziendale verificata 2026-12-02T07:57:48.050136+01:00"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-02T07:57:48.050136+01:00",
+      "firstSeenRun": "Manuale"
+    },
+    {
+      "id": "sr-METROMAKRO-744000152440829",
+      "date": "2026-09-29",
+      "company": "METRO/MAKRO",
+      "title": "Addetto/a alle vendite Categorie Protette - ex Legge 68/99",
+      "location": "Firenze",
+      "workMode": "Non dichiarato",
+      "contract": "Part-time",
+      "salary": "Non dichiarato",
+      "category": "Vendita",
+      "score": 8,
+      "source": "METRO/MAKRO",
+      "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000152440829-addetto-a-alle-vendite-categorie-protette-ex-legge-68-99",
+      "summary": "Addetto/a alle vendite Categorie Protette - ex Legge 68/99 presso METRO/MAKRO, Firenze.",
+      "checks": [
+        "Scheda individuale ATS aziendale verificata 2026-12-02T07:57:48.050136+01:00"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-02T07:57:48.050136+01:00",
+      "firstSeenRun": "Manuale"
+    },
     {
       "id": "linkedin-4495833984",
       "date": "2026-12-02",
@@ -8680,10 +8746,29 @@
     "employerRecovery": {
       "manual-46828758240": {
         "startedAt": "2026-12-02T07:57:48.050136+01:00",
-        "status": "running",
-        "newJobs": null,
-        "sourcesChecked": [],
-        "errors": {}
+        "status": "partial",
+        "newJobs": 3,
+        "sourcesChecked": [
+          "JYSK",
+          "METROMAKRO",
+          "HMGroup",
+          "Kiabi",
+          "IKEA"
+        ],
+        "errors": {},
+        "entriesRead": {
+          "JYSK": 221,
+          "METROMAKRO": 120,
+          "HMGroup": 6,
+          "Kiabi": 36,
+          "IKEA": 0
+        },
+        "completedAt": "2026-12-02T07:57:59.069985+01:00",
+        "verifiedNewJobs": 3,
+        "requiredSourcesTotal": 60,
+        "requiredSourcesChecked": 5,
+        "activeJobs": 243,
+        "notes": "Recupero tramite portali aziendali. Copertura parziale."
       }
     }
   }
