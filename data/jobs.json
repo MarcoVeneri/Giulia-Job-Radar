@@ -1,7 +1,53 @@
 {
-  "generatedAt": "2026-12-02T14:37:42.056Z",
+  "generatedAt": "2026-12-02T15:19:17.310Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "adecco-1519-970",
+      "date": "2026-12-02",
+      "title": "Operaio/a di produzione e magazzino – settore moda",
+      "company": "Azienda di alta moda tramite Adecco",
+      "location": "Montevarchi",
+      "category": "Magazzino",
+      "contract": "Somministrazione a tempo determinato prorogabile, full-time",
+      "salary": "1.814 € lordi al mese",
+      "summary": "Controllo qualità in produzione oppure imballaggio, prelievo e spedizioni. Diploma di scuola secondaria. Orario ordinario lun–ven 8:30–17:30, pausa di un’ora.",
+      "score": 8,
+      "source": "Adecco Italia",
+      "url": "https://www.adecco.com/it-it/cerca-lavoro/operai-e-di-produzione-e-magazzino-settore-moda_-montevarchi-montevarchi-arezzo/1519-970",
+      "originalUrl": "https://www.adecco.com/it-it/cerca-lavoro/operai-e-di-produzione-e-magazzino-settore-moda_-montevarchi-montevarchi-arezzo/1519-970",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda originale consultata il 2 dicembre, verificati sede e requisiti"
+      ],
+      "firstSeenAt": "2026-12-02T15:19:17.310Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "linkedin-4489256504",
+      "date": "2026-12-02",
+      "title": "Addetto/a servizi mensa – Galluzzo",
+      "company": "Gruppo Camst",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "contract": "Part-time a tempo determinato",
+      "salary": "5.220–9.000 € lordi annui",
+      "summary": "Distribuzione pasti, lavaggio stoviglie e riordino. Dal lunedì al venerdì nella fascia 11–16. Richiesti patente B e attestato alimentaristi valido.",
+      "score": 8,
+      "source": "LinkedIn Jobs",
+      "url": "https://it.linkedin.com/jobs/view/opportunit%C3%A0-professionali-addetta-addetto-servizi-mensa-ristorazione-collettiva-firenze-galluzzo-11-26-13997-at-camst-group-4489256504",
+      "originalUrl": "https://it.linkedin.com/jobs/view/opportunit%C3%A0-professionali-addetta-addetto-servizi-mensa-ristorazione-collettiva-firenze-galluzzo-11-26-13997-at-camst-group-4489256504",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda originale consultata il 2 dicembre, verificati sede e requisiti"
+      ],
+      "firstSeenAt": "2026-12-02T15:19:17.310Z",
+      "firstSeenRun": "15:30"
+    },
     {
       "id": "gigroup-1407759",
       "date": "2026-12-02",
@@ -11197,9 +11243,9 @@
       "15:30": {
         "scheduledFor": "2026-12-02T15:30:00+01:00",
         "startedAt": "2026-12-02T14:34:16.322Z",
-        "heartbeatAt": "2026-12-02T15:16:31.076Z",
+        "heartbeatAt": "2026-12-02T15:19:17.310Z",
         "status": "partial",
-        "newJobs": 6,
+        "newJobs": 8,
         "delaySeconds": 256,
         "requiredSourcesTotal": 10,
         "indeedConnector": {
@@ -11280,6 +11326,25 @@
             "ok": false,
             "count": 0,
             "error": "UNKNOWN"
+          },
+          "recovery": {
+            "attempts": [
+              {
+                "query": "banco gastronomia",
+                "location": "Montevarchi",
+                "entriesRead": 0,
+                "total": null,
+                "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 55 seconds."
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Montevarchi",
+                "entriesRead": 0,
+                "total": null,
+                "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 31 seconds."
+              }
+            ],
+            "status": "rate_limited"
           }
         },
         "linkedinProbe": {
@@ -11292,19 +11357,25 @@
             "https://it.linkedin.com/jobs/view/bartender-ostello-bello-firenze-at-ostello-bello-4489371843",
             "https://it.linkedin.com/jobs/view/barista-at-la-m%C3%A9nag%C3%A8re-4492441212",
             "https://it.linkedin.com/jobs/view/arezzo-ar-operai-e-settore-pelletteria-at-elasio-agenzia-per-il-lavoro-4481747629"
-          ]
+          ],
+          "recovery": {
+            "status": "individual_checked",
+            "verifiedUrl": "https://it.linkedin.com/jobs/view/opportunit%C3%A0-professionali-addetta-addetto-servizi-mensa-ristorazione-collettiva-firenze-galluzzo-11-26-13997-at-camst-group-4489256504"
+          }
         },
-        "completedAt": "2026-12-02T14:37:42.056Z",
-        "verifiedNewJobs": 6,
+        "completedAt": "2026-12-02T15:19:17.310Z",
+        "verifiedNewJobs": 8,
         "newJobIds": [
           "manpower-1066482",
           "indeed-e8fdf2a90985938c",
           "randstad-e07fce72",
           "linkedin-4492441212",
           "synergie-361634",
-          "gigroup-1407759"
+          "gigroup-1407759",
+          "linkedin-4489256504",
+          "adecco-1519-970"
         ],
-        "activeJobs": 258,
+        "activeJobs": 260,
         "sourceChecks": [
           {
             "name": "LinkedIn Jobs",
@@ -11907,16 +11978,208 @@
         ],
         "sourcesUnavailable": [],
         "requiredSourcesChecked": 10,
-        "notes": "Tutti i portali consultati con schede individuali. Copertura parziale per limiti del connettore Indeed e paginazione non integrale. Nessuna chiusura dedotta da indisponibilità.",
+        "notes": "Tutti i portali consultati con schede individuali. Copertura parziale per limiti del connettore Indeed e paginazione non integrale. Nessuna chiusura dedotta da indisponibilità. Recupero mirato su schede ancora da valutare e seconda pagina Randstad. Indeed API ancora limitato dopo il nuovo tentativo.",
         "recovery": {
           "scheduledFor": "2026-12-02T16:15:00+01:00",
           "startedAt": "2026-12-02T15:16:31.076Z",
-          "heartbeatAt": "2026-12-02T15:16:31.076Z",
-          "status": "running",
+          "heartbeatAt": "2026-12-02T15:19:17.310Z",
+          "status": "partial",
           "targets": [
             "Indeed API: parole chiave dalla gastronomia ai servizi operativi",
             "schede individuali e pagine successive"
-          ]
+          ],
+          "completedAt": "2026-12-02T15:19:17.310Z",
+          "newJobs": 2,
+          "verifiedNewJobs": 2,
+          "newJobIds": [
+            "linkedin-4489256504",
+            "adecco-1519-970"
+          ],
+          "sourceChecks": [
+            {
+              "query": "site:it.linkedin.com/jobs/view (mensa OR porzionamento OR gastronomia) (Reggello OR Montevarchi OR Firenze) dicembre 2026",
+              "opened": [
+                {
+                  "url": "https://it.linkedin.com/jobs/view/opportunit%C3%A0-professionali-addetta-addetto-servizi-mensa-ristorazione-collettiva-firenze-galluzzo-11-26-13997-at-camst-group-4489256504",
+                  "read": true
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/it-manager-at-grafton-recruitment-4487163010",
+                  "read": true
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/tirocinio-in-controlling-cost-accounting-at-fareva-4478655908",
+                  "read": true
+                }
+              ]
+            },
+            {
+              "query": "site:it.indeed.com/viewjob (mensa OR banconista OR barista OR confezionamento) (Reggello OR Montevarchi OR Terranuova) dicembre lavoro",
+              "opened": [
+                {
+                  "url": "https://it.indeed.com/jobs?fromage=3&l=montevarchi%2C+toscana&q=",
+                  "read": true
+                },
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=e9cffa6e5ef5ef04",
+                  "read": true
+                },
+                {
+                  "url": "https://it.indeed.com/q-mensa-l-montevarchi%2C-toscana-offerte-lavoro.html",
+                  "read": true
+                }
+              ]
+            },
+            {
+              "query": "site:randstad.it/offerte-lavoro (produzione OR magazzino) (Bucine OR Terranuova OR San Giovanni Valdarno) dicembre 2026",
+              "opened": [
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/s-trasporti-e-logistica/s2-impiegati-e-lavoratori-della-logistica/re-toscana/",
+                  "read": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-bucine/",
+                  "read": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-al-magazzino-picco-stagionale-mfnb_san-giovanni-in-marignano_fc199f3b-51e4-4bb6-a6bc-b22c6577e6e6/",
+                  "read": false
+                }
+              ]
+            },
+            {
+              "query": "site:gigroup.it/offerte-lavoro-dettaglio confezionamento OR produzione San Giovanni Valdarno OR Montevarchi dicembre 2026",
+              "opened": [
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/montevarchi-arezzo-operai-e-di-produzione/1402173/",
+                  "read": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro/toscana-re/arezzo-pr/montevarchi-ci/",
+                  "read": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/san-giovanni-valdarno-arezzo-operaio-di-produzione/1373083/",
+                  "read": true
+                }
+              ]
+            },
+            {
+              "query": "site:adecco.com/it-it/cerca-lavoro distribuzione pasti OR magazzino OR confezionamento Montevarchi OR Reggello dicembre 2026",
+              "opened": [
+                {
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro/operai-e-di-produzione-e-magazzino-settore-moda_-montevarchi-montevarchi-arezzo/1519-970",
+                  "read": true
+                },
+                {
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-resi-settore-pelletteria-abbigliamento_-montevarchi-montevarchi-arezzo/50132724-509b-4c98-a9c0-a5ff9529f61e",
+                  "read": true
+                },
+                {
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro/addett-resi-pelletteria-montevarchi-arezzo/1519-963",
+                  "read": true
+                }
+              ]
+            },
+            {
+              "query": "site:manpower.it/it/annuncio-lavoro pelletteria OR magazzino Terranuova OR Montevarchi dicembre 2026",
+              "opened": [
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/pelletteria-addettoa-al-taglio-automatico-pelle-e-infustiture/1057810",
+                  "read": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-al-banco-reparto-campionario-pelletteria/1065102",
+                  "read": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-alla-rifinitura-borse-sostituzione-maternita/1070033",
+                  "read": true
+                }
+              ]
+            },
+            {
+              "query": "site:synergie-italia.it/candidato/offerte-di-lavoro produzione OR confezionamento OR mensa Rignano OR Figline OR Castelfranco Piandiscò dicembre 2026",
+              "opened": [
+                {
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-ai-processi-produttivi-settore-chimico-362961",
+                  "read": true
+                },
+                {
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-magazzino-settore-chimico-362908",
+                  "read": true
+                },
+                {
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/offerte-di-lavoro-per-agricoltura-allevamento-caccia-e-pesca?page=4",
+                  "read": true
+                }
+              ]
+            },
+            {
+              "query": "site:openjobmetis.it/it/candidati/offerte-di-lavoro pelletteria OR produzione Rignano OR Bucine OR Laterina dicembre 2026",
+              "opened": [
+                {
+                  "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro",
+                  "read": true
+                },
+                {
+                  "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-controllo-qualita-e-magazzino-fiscale-settore-orafo-140239",
+                  "read": true
+                },
+                {
+                  "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-allassemblaggio-meccanico-143912",
+                  "read": false
+                }
+              ]
+            },
+            {
+              "query": "site:michaelpage.it/job-detail ricevimento merci OR servizi operativi Firenze OR Arezzo dicembre 2026",
+              "opened": [
+                {
+                  "url": "https://www.michaelpage.it/job-detail/site-services-e-facility-manager/ref/jn-112026-7146219?%3Fjaj=solr-similar-jobs&ng-jn=job-detail&ng-src=other-users-applied&trk=public_post_comment-text",
+                  "read": false
+                },
+                {
+                  "url": "https://www.michaelpage.it/jobs/facility",
+                  "read": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/jobs/service",
+                  "read": true
+                }
+              ]
+            },
+            {
+              "query": "site:lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml \"Dettaglio Offerta\" \"dicembre\" gastronomia OR mensa OR magazzino Cavriglia OR Arezzo OR Firenze",
+              "opened": []
+            }
+          ],
+          "indeed": {
+            "attempts": [
+              {
+                "query": "banco gastronomia",
+                "location": "Montevarchi",
+                "entriesRead": 0,
+                "total": null,
+                "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 55 seconds."
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Montevarchi",
+                "entriesRead": 0,
+                "total": null,
+                "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 31 seconds."
+              }
+            ],
+            "status": "rate_limited"
+          },
+          "linkedin": {
+            "status": "individual_checked",
+            "verifiedUrl": "https://it.linkedin.com/jobs/view/opportunit%C3%A0-professionali-addetta-addetto-servizi-mensa-ristorazione-collettiva-firenze-galluzzo-11-26-13997-at-camst-group-4489256504"
+          },
+          "pagination": {
+            "Randstad": "Seconda pagina Bucine aperta; altre pagine non verificate integralmente."
+          }
         }
       }
     },
