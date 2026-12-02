@@ -1,7 +1,76 @@
 {
-  "generatedAt": "2026-11-27T09:13:21+01:00",
+  "generatedAt": "2026-12-02T06:56:20.857Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "linkedin-4495833984",
+      "date": "2026-12-02",
+      "company": "HOSTESS.IT",
+      "title": "Promoter cofanetti regalo",
+      "location": "Montevarchi",
+      "workMode": "In presenza",
+      "contract": "A chiamata a tempo determinato",
+      "salary": "66 € netti a giornata",
+      "category": "Vendita",
+      "score": 8,
+      "source": "LinkedIn",
+      "url": "https://it.linkedin.com/jobs/view/1-promoter-per-cofanetti-regalo-montevarchi-14%2B19%2B20%2B24-12-at-hostess-it-4495833984",
+      "summary": "Vendita assistita presso Euronics Butali il 14, 19, 20 e 24 dicembre dalle 10 alle 19, con un’ora di pausa.",
+      "checks": [
+        "Pagina individuale consultata il 2 dicembre 2026",
+        "Verificati sede, ruolo e condizioni dichiarate"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-02T06:56:20.857Z",
+      "firstSeenRun": "Manuale"
+    },
+    {
+      "id": "indeed-33864ee20ffccf2e",
+      "date": "2026-11-30",
+      "company": "Tommasini Srl",
+      "title": "Magazziniere",
+      "location": "Figline e Incisa Valdarno",
+      "workMode": "In presenza",
+      "contract": "Tempo determinato, 40 ore settimanali",
+      "salary": "970–2.000 € al mese",
+      "category": "Magazzino",
+      "score": 8,
+      "source": "Indeed",
+      "url": "https://it.indeed.com/viewjob?jk=33864ee20ffccf2e",
+      "summary": "Magazzino di materiale elettrico. Richiesta esperienza nel settore. Turni dal lunedì al venerdì.",
+      "checks": [
+        "Pagina individuale consultata il 2 dicembre 2026",
+        "Verificati sede, ruolo e condizioni dichiarate"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-02T06:56:20.857Z",
+      "firstSeenRun": "Manuale"
+    },
+    {
+      "id": "indeed-afc95660f352dc4a",
+      "date": "2026-12-01",
+      "company": "L’Antico Forno Canu Srl",
+      "title": "Barista/banconiere",
+      "location": "Montevarchi",
+      "workMode": "In presenza",
+      "contract": "Tempo pieno",
+      "salary": "1.000–1.500 € al mese",
+      "category": "Ristorazione",
+      "score": 8,
+      "source": "Indeed",
+      "url": "https://it.indeed.com/viewjob?jk=afc95660f352dc4a",
+      "summary": "Servizio al banco. È richiesta un’esperienza minima.",
+      "checks": [
+        "Pagina individuale consultata il 2 dicembre 2026",
+        "Verificati sede, ruolo e condizioni dichiarate"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-02T06:56:20.857Z",
+      "firstSeenRun": "Manuale"
+    },
     {
       "id": "adecco-montevarchi-vendita-fulltime-bd5ce275",
       "date": "2026-10-01",
@@ -8408,9 +8477,205 @@
     },
     "manualRecovery": {
       "startedAt": "2026-12-02T06:54:06.246Z",
-      "status": "running",
+      "completedAt": "2026-12-02T06:56:20.857Z",
+      "status": "partial",
       "trigger": "manual",
-      "newJobs": null
+      "newJobs": 3,
+      "verifiedNewJobs": 3,
+      "requiredSourcesChecked": 2,
+      "requiredSourcesTotal": 60,
+      "sourcesChecked": [
+        "Indeed",
+        "LinkedIn"
+      ],
+      "indeedConnector": {
+        "status": "success",
+        "queriesSucceeded": 30,
+        "entriesRead": 183,
+        "queryLog": [
+          {
+            "query": "addetta vendita",
+            "location": "Montevarchi",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "supermercato GDO",
+            "location": "Montevarchi",
+            "status": "success",
+            "entriesRead": 4
+          },
+          {
+            "query": "gastronomia banco",
+            "location": "Montevarchi",
+            "status": "success",
+            "entriesRead": 0
+          },
+          {
+            "query": "barista",
+            "location": "Montevarchi",
+            "status": "success",
+            "entriesRead": 4
+          },
+          {
+            "query": "ristorazione",
+            "location": "Montevarchi",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "addetto mensa distribuzione pasti",
+            "location": "Montevarchi",
+            "status": "success",
+            "entriesRead": 0
+          },
+          {
+            "query": "confezionamento",
+            "location": "Montevarchi",
+            "status": "success",
+            "entriesRead": 2
+          },
+          {
+            "query": "pelletteria produzione",
+            "location": "Montevarchi",
+            "status": "success",
+            "entriesRead": 1
+          },
+          {
+            "query": "magazziniere",
+            "location": "Montevarchi",
+            "status": "success",
+            "entriesRead": 4
+          },
+          {
+            "query": "servizi operativi",
+            "location": "Montevarchi",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "addetta vendita",
+            "location": "Firenze",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "supermercato GDO",
+            "location": "Firenze",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "gastronomia banco",
+            "location": "Firenze",
+            "status": "success",
+            "entriesRead": 5
+          },
+          {
+            "query": "barista",
+            "location": "Firenze",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "ristorazione",
+            "location": "Firenze",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "addetto mensa distribuzione pasti",
+            "location": "Firenze",
+            "status": "success",
+            "entriesRead": 3
+          },
+          {
+            "query": "confezionamento",
+            "location": "Firenze",
+            "status": "success",
+            "entriesRead": 5
+          },
+          {
+            "query": "pelletteria produzione",
+            "location": "Firenze",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "magazziniere",
+            "location": "Firenze",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "servizi operativi",
+            "location": "Firenze",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "addetta vendita",
+            "location": "Arezzo",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "supermercato GDO",
+            "location": "Arezzo",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "gastronomia banco",
+            "location": "Arezzo",
+            "status": "success",
+            "entriesRead": 1
+          },
+          {
+            "query": "barista",
+            "location": "Arezzo",
+            "status": "success",
+            "entriesRead": 6
+          },
+          {
+            "query": "ristorazione",
+            "location": "Arezzo",
+            "status": "success",
+            "entriesRead": 10
+          },
+          {
+            "query": "addetto mensa distribuzione pasti",
+            "location": "Arezzo",
+            "status": "success",
+            "entriesRead": 0
+          },
+          {
+            "query": "confezionamento",
+            "location": "Arezzo",
+            "status": "success",
+            "entriesRead": 2
+          },
+          {
+            "query": "pelletteria produzione",
+            "location": "Arezzo",
+            "status": "success",
+            "entriesRead": 4
+          },
+          {
+            "query": "magazziniere",
+            "location": "Arezzo",
+            "status": "success",
+            "entriesRead": 2
+          },
+          {
+            "query": "servizi operativi",
+            "location": "Arezzo",
+            "status": "success",
+            "entriesRead": 10
+          }
+        ]
+      },
+      "notes": "Intervento manuale fuori slot. Verifica delle pagine individuali selezionate. Copertura parziale."
     }
   }
 }
