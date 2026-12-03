@@ -8715,11 +8715,44 @@
       "09:30": {
         "scheduledFor": "2026-12-03T09:30:00+01:00",
         "startedAt": "2026-12-03T08:33:34.469Z",
-        "heartbeatAt": "2026-12-03T08:33:34.469Z",
+        "heartbeatAt": "2026-12-03T08:35:23.287Z",
         "status": "running",
         "newJobs": null,
         "requiredSourcesTotal": 10,
-        "delaySeconds": 214
+        "delaySeconds": 214,
+        "indeedConnector": {
+          "status": "rate_limited",
+          "queryLog": [
+            {
+              "query": "addetto vendita",
+              "location": "Firenze",
+              "count": 0,
+              "total": null,
+              "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 58 seconds."
+            }
+          ],
+          "queriesSucceeded": 0,
+          "entriesRead": 0,
+          "publicDetails": [
+            "https://it.indeed.com/viewjob?jk=044934d5d3b48807",
+            "https://it.indeed.com/viewjob?jk=4d95fb110d9aa78c",
+            "https://it.indeed.com/viewjob?jk=2ceec081c559ea45",
+            "https://it.indeed.com/viewjob?jk=750bb9e1a332a9ae",
+            "https://it.indeed.com/viewjob?jk=86de6f2717c54fe7",
+            "https://it.indeed.com/viewjob?jk=d8ee9d6ab1b218c4",
+            "https://it.indeed.com/viewjob?jk=6fa3e7f1fce1d86e",
+            "https://it.indeed.com/viewjob?jk=18a9ba0c051b80ca"
+          ]
+        },
+        "linkedinProbe": {
+          "status": "partial",
+          "method": "Ricerche per mansione e area, consultazione di annunci LinkedIn Jobs",
+          "urls": [
+            "https://it.linkedin.com/jobs/view/bartender-ostello-bello-firenze-at-ostello-bello-4489371843",
+            "https://it.linkedin.com/jobs/view/raw-material-manager-pelletteria-at-consea-group-4495032216",
+            "https://it.linkedin.com/jobs/view/addetto-a-alle-vendite-categoria-protetta-part-time-at-action-4496924773"
+          ]
+        }
       }
     },
     "history": {
