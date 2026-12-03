@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:18:27.032Z",
+  "generatedAt": "2026-12-03T12:35:46.148845+01:00",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -10047,7 +10047,8 @@
             }
           ],
           "pagination": "Aperta pagina 2 di Bucine su Randstad; altre pagine non esaurite."
-        }
+        },
+        "employerRecoveryKey": "2026-12-03/09:30"
       }
     },
     "history": {
@@ -14054,10 +14055,34 @@
       },
       "2026-12-03/09:30": {
         "startedAt": "2026-12-03T12:34:28.240391+01:00",
-        "status": "running",
+        "status": "partial",
         "newJobs": null,
-        "sourcesChecked": [],
-        "errors": {}
+        "sourcesChecked": [
+          "Randstad Italia",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia"
+        ],
+        "errors": {
+          "LinkedIn Jobs": "HTTP Error 404: Not Found; HTTP Error 429: Too Many Requests",
+          "Gi Group": "The read operation timed out; The read operation timed out",
+          "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+          "Openjobmetis": "HTTP Error 404: Not Found; HTTP Error 404: Not Found",
+          "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+        },
+        "entriesRead": {
+          "Randstad Italia": 4,
+          "Adecco Italia": 3,
+          "Manpower Italia": 4,
+          "Synergie Italia": 2
+        },
+        "completedAt": "2026-12-03T12:35:46.148845+01:00",
+        "verifiedNewJobs": 0,
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 4,
+        "activeJobs": 265,
+        "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale."
       }
     }
   }
