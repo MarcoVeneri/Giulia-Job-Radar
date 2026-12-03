@@ -10192,7 +10192,7 @@
       "15:30": {
         "scheduledFor": "2026-12-03T15:30:00+01:00",
         "startedAt": "2026-12-03T14:29:50.605597Z",
-        "heartbeatAt": "2026-12-03T15:18:13.650Z",
+        "heartbeatAt": "2026-12-03T15:19:07.514Z",
         "status": "running",
         "newJobs": 6,
         "requiredSourcesTotal": 10,
@@ -10946,7 +10946,150 @@
           "status": "running",
           "scheduledFor": "2026-12-03T15:30:00+01:00",
           "startedAt": "2026-12-03T15:18:13.650Z",
-          "heartbeatAt": "2026-12-03T15:18:13.650Z"
+          "heartbeatAt": "2026-12-03T15:19:07.514Z",
+          "indeed": {
+            "country": "IT",
+            "location": "Arezzo",
+            "radius": 0,
+            "queries": [
+              {
+                "q": "addetto vendita",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "q": "commessa",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "q": "cassiere",
+                "returned": 1,
+                "error": null
+              },
+              {
+                "q": "supermercato",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "q": "GDO",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "q": "alimentari",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "q": "surgelati",
+                "returned": 2,
+                "error": null
+              },
+              {
+                "q": "banco gastronomia",
+                "returned": 1,
+                "error": null
+              },
+              {
+                "q": "barista",
+                "returned": 5,
+                "error": null
+              },
+              {
+                "q": "banconista",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "q": "ristorazione",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "q": "addetto mensa",
+                "returned": 0,
+                "error": null
+              },
+              {
+                "q": "porzionamento pasti",
+                "returned": 0,
+                "error": null
+              },
+              {
+                "q": "distribuzione pasti",
+                "returned": 4,
+                "error": null
+              },
+              {
+                "q": "confezionamento",
+                "returned": 1,
+                "error": null
+              },
+              {
+                "q": "pelletteria",
+                "returned": 1,
+                "error": null
+              },
+              {
+                "q": "operaio produzione",
+                "returned": 6,
+                "error": null
+              },
+              {
+                "q": "magazziniere",
+                "returned": 3,
+                "error": null
+              },
+              {
+                "q": "ricevimento merci",
+                "returned": 1,
+                "error": null
+              },
+              {
+                "q": "smistamento merci",
+                "returned": 0,
+                "error": null
+              },
+              {
+                "q": "servizi operativi",
+                "returned": 10,
+                "error": null
+              }
+            ],
+            "pagination": "prima pagina, nessun cursore esposto"
+          },
+          "linkedin": {
+            "queries": [
+              "site:it.linkedin.com/jobs/view \"Montevarchi\" (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\")",
+              "site:it.linkedin.com/jobs/view \"Reggello\" (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\")",
+              "site:it.linkedin.com/jobs/view \"San Giovanni Valdarno\" (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\")",
+              "site:it.linkedin.com/jobs/view \"Figline e Incisa Valdarno\" (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\")",
+              "site:it.linkedin.com/jobs/view \"Cavriglia\" (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\")",
+              "site:it.linkedin.com/jobs/view \"Laterina Pergine Valdarno\" (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\")",
+              "site:it.linkedin.com/jobs/view \"Rignano sull’Arno\" (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\")",
+              "site:it.linkedin.com/jobs/view \"Loro Ciuffenna\" (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\")",
+              "site:it.linkedin.com/jobs/view \"Terranuova Bracciolini\" (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\")",
+              "site:it.linkedin.com/jobs/view \"Castelfranco Piandiscò\" (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\")",
+              "site:it.linkedin.com/jobs/view \"Bucine\" (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\")"
+            ],
+            "results": 30,
+            "pages": [
+              {
+                "url": "https://it.linkedin.com/jobs/view/commessa-o-ft-terranuova-bracciolini-at-nkd-group-4403423574",
+                "lines": 3
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/commesso-at-dvf-srl-4493883946",
+                "lines": 323
+              },
+              {
+                "url": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=magazziniere&location=Firenze&start=25",
+                "lines": 3
+              }
+            ]
+          }
         }
       }
     },
