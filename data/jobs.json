@@ -1,7 +1,30 @@
 {
-  "generatedAt": "2026-12-03T08:36:33.029Z",
+  "generatedAt": "2026-12-03T09:18:27.032Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "indeed-667437c096bf768d",
+      "date": "2026-12-01",
+      "title": "Addetto/a ai servizi generali di stabilimento",
+      "company": "Marconi Srl",
+      "location": "Arezzo",
+      "category": "Servizi",
+      "contract": "Tempo pieno",
+      "salary": "1.700–1.800 € al mese",
+      "summary": "Pulizia e riordino di reparti, attrezzature e spazi esterni. Preferibile esperienza industriale. L’azienda considera residenti ad Arezzo o nelle zone limitrofe. Mensa aziendale.",
+      "score": 8,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=667437c096bf768d",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=667437c096bf768d",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Riscontro su connettore Indeed IT e scheda individuale aperta il 3 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-03T09:18:27.032Z",
+      "firstSeenRun": "09:30"
+    },
     {
       "id": "openjobmetis-143331",
       "date": "2026-12-03",
@@ -8831,9 +8854,9 @@
       "09:30": {
         "scheduledFor": "2026-12-03T09:30:00+01:00",
         "startedAt": "2026-12-03T08:33:34.469Z",
-        "heartbeatAt": "2026-12-03T08:36:33.029Z",
+        "heartbeatAt": "2026-12-03T09:18:27.032Z",
         "status": "partial",
-        "newJobs": 5,
+        "newJobs": 6,
         "requiredSourcesTotal": 10,
         "delaySeconds": 214,
         "indeedConnector": {
@@ -8865,6 +8888,166 @@
             "count": 0,
             "total": null,
             "error": "McpServerError: Rate limit exceeded for account on toolset chatgpt. Try again in 8 seconds."
+          },
+          "recovery": {
+            "status": "partial",
+            "method": "Indeed API IT",
+            "queryLog": [
+              {
+                "query": "addetto vendita",
+                "location": "Montevarchi",
+                "entriesRead": 10,
+                "total": 21,
+                "error": null
+              },
+              {
+                "query": "commessa",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 10,
+                "total": 20,
+                "error": null
+              },
+              {
+                "query": "cassiere",
+                "location": "Firenze",
+                "entriesRead": 8,
+                "total": 11,
+                "error": null
+              },
+              {
+                "query": "supermercato",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "total": 27,
+                "error": null
+              },
+              {
+                "query": "GDO",
+                "location": "Reggello",
+                "entriesRead": 9,
+                "total": 12,
+                "error": null
+              },
+              {
+                "query": "alimentari",
+                "location": "San Giovanni Valdarno",
+                "entriesRead": 10,
+                "total": 21,
+                "error": null
+              },
+              {
+                "query": "surgelati",
+                "location": "Terranuova Bracciolini",
+                "entriesRead": 1,
+                "total": 1,
+                "error": null
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Bucine",
+                "entriesRead": 1,
+                "total": 1,
+                "error": null
+              },
+              {
+                "query": "barista",
+                "location": "Rignano sull'Arno",
+                "entriesRead": 10,
+                "total": 37,
+                "error": null
+              },
+              {
+                "query": "banconista",
+                "location": "Cavriglia",
+                "entriesRead": 10,
+                "total": 13,
+                "error": null
+              },
+              {
+                "query": "ristorazione",
+                "location": "Loro Ciuffenna",
+                "entriesRead": 10,
+                "total": 109,
+                "error": null
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Castelfranco Piandiscò",
+                "entriesRead": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Laterina Pergine Valdarno",
+                "entriesRead": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Montevarchi",
+                "entriesRead": 2,
+                "total": 4,
+                "error": null
+              },
+              {
+                "query": "confezionamento",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 1,
+                "total": 8,
+                "error": null
+              },
+              {
+                "query": "pelletteria",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "total": 74,
+                "error": null
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "total": 30,
+                "error": null
+              },
+              {
+                "query": "magazziniere",
+                "location": "Reggello",
+                "entriesRead": 4,
+                "total": 10,
+                "error": null
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "San Giovanni Valdarno",
+                "entriesRead": 1,
+                "total": 2,
+                "error": null
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Terranuova Bracciolini",
+                "entriesRead": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Bucine",
+                "entriesRead": 10,
+                "total": 55,
+                "error": null
+              }
+            ],
+            "queriesSucceeded": 21,
+            "entriesRead": 127,
+            "pagination": "Prima pagina del connettore. Risultati non unici.",
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=26e9623eb2e5915a",
+              "https://it.indeed.com/viewjob?jk=667437c096bf768d"
+            ]
           }
         },
         "linkedinProbe": {
@@ -8874,18 +9057,27 @@
             "https://it.linkedin.com/jobs/view/bartender-ostello-bello-firenze-at-ostello-bello-4489371843",
             "https://it.linkedin.com/jobs/view/raw-material-manager-pelletteria-at-consea-group-4495032216",
             "https://it.linkedin.com/jobs/view/addetto-a-alle-vendite-categoria-protetta-part-time-at-action-4496924773"
-          ]
+          ],
+          "recovery": {
+            "status": "partial",
+            "urls": [
+              "https://it.linkedin.com/jobs/view/coordinatore-magazzino-at-transarno-logistica-srl-4477142756",
+              "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076"
+            ],
+            "notes": "Ruolo di coordinamento e scheda storica senza conferma recente di apertura."
+          }
         },
-        "completedAt": "2026-12-03T08:36:33.029Z",
-        "verifiedNewJobs": 5,
+        "completedAt": "2026-12-03T09:18:27.032Z",
+        "verifiedNewJobs": 6,
         "newJobIds": [
           "indeed-d8ee9d6ab1b218c4",
           "indeed-044934d5d3b48807",
           "adecco-4864-6386",
           "adecco-0301-4104",
-          "openjobmetis-143331"
+          "openjobmetis-143331",
+          "indeed-667437c096bf768d"
         ],
-        "activeJobs": 264,
+        "activeJobs": 265,
         "sourceChecks": [
           {
             "name": "LinkedIn Jobs",
@@ -9528,16 +9720,333 @@
         ],
         "sourcesUnavailable": [],
         "requiredSourcesChecked": 10,
-        "notes": "Tutti i portali consultati con schede individuali. Indeed: connettore limitato anche al secondo tentativo, schede pubbliche consultate. Paginazione e copertura parziali. Archiviata la posizione AR-304581 per scadenza.",
+        "notes": "Tutti i portali consultati con schede individuali. Indeed: connettore limitato anche al secondo tentativo, schede pubbliche consultate. Paginazione e copertura parziali. Archiviata la posizione AR-304581 per scadenza. Recuperata la ricerca sul connettore Indeed con tutte le 21 parole chiave; esclusa l’offerta di banco macelleria perché il punto vendita è da assegnare. Paginazione parziale.",
         "recovery": {
           "scheduledFor": "2026-12-03T10:15:00+01:00",
           "startedAt": "2026-12-03T09:16:31.303Z",
-          "heartbeatAt": "2026-12-03T09:16:31.303Z",
-          "status": "running",
+          "heartbeatAt": "2026-12-03T09:18:27.032Z",
+          "status": "partial",
           "targets": [
             "Indeed API",
             "Paginazione e schede individuali non ancora lette"
-          ]
+          ],
+          "completedAt": "2026-12-03T09:18:27.032Z",
+          "delaySeconds": 91,
+          "newJobs": 1,
+          "verifiedNewJobs": 1,
+          "newJobIds": [
+            "indeed-667437c096bf768d"
+          ],
+          "indeed": {
+            "status": "partial",
+            "method": "Indeed API IT",
+            "queryLog": [
+              {
+                "query": "addetto vendita",
+                "location": "Montevarchi",
+                "entriesRead": 10,
+                "total": 21,
+                "error": null
+              },
+              {
+                "query": "commessa",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 10,
+                "total": 20,
+                "error": null
+              },
+              {
+                "query": "cassiere",
+                "location": "Firenze",
+                "entriesRead": 8,
+                "total": 11,
+                "error": null
+              },
+              {
+                "query": "supermercato",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "total": 27,
+                "error": null
+              },
+              {
+                "query": "GDO",
+                "location": "Reggello",
+                "entriesRead": 9,
+                "total": 12,
+                "error": null
+              },
+              {
+                "query": "alimentari",
+                "location": "San Giovanni Valdarno",
+                "entriesRead": 10,
+                "total": 21,
+                "error": null
+              },
+              {
+                "query": "surgelati",
+                "location": "Terranuova Bracciolini",
+                "entriesRead": 1,
+                "total": 1,
+                "error": null
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Bucine",
+                "entriesRead": 1,
+                "total": 1,
+                "error": null
+              },
+              {
+                "query": "barista",
+                "location": "Rignano sull'Arno",
+                "entriesRead": 10,
+                "total": 37,
+                "error": null
+              },
+              {
+                "query": "banconista",
+                "location": "Cavriglia",
+                "entriesRead": 10,
+                "total": 13,
+                "error": null
+              },
+              {
+                "query": "ristorazione",
+                "location": "Loro Ciuffenna",
+                "entriesRead": 10,
+                "total": 109,
+                "error": null
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Castelfranco Piandiscò",
+                "entriesRead": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Laterina Pergine Valdarno",
+                "entriesRead": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Montevarchi",
+                "entriesRead": 2,
+                "total": 4,
+                "error": null
+              },
+              {
+                "query": "confezionamento",
+                "location": "Figline e Incisa Valdarno",
+                "entriesRead": 1,
+                "total": 8,
+                "error": null
+              },
+              {
+                "query": "pelletteria",
+                "location": "Firenze",
+                "entriesRead": 10,
+                "total": 74,
+                "error": null
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Arezzo",
+                "entriesRead": 10,
+                "total": 30,
+                "error": null
+              },
+              {
+                "query": "magazziniere",
+                "location": "Reggello",
+                "entriesRead": 4,
+                "total": 10,
+                "error": null
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "San Giovanni Valdarno",
+                "entriesRead": 1,
+                "total": 2,
+                "error": null
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Terranuova Bracciolini",
+                "entriesRead": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Bucine",
+                "entriesRead": 10,
+                "total": 55,
+                "error": null
+              }
+            ],
+            "queriesSucceeded": 21,
+            "entriesRead": 127,
+            "pagination": "Prima pagina del connettore. Risultati non unici.",
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=26e9623eb2e5915a",
+              "https://it.indeed.com/viewjob?jk=667437c096bf768d"
+            ]
+          },
+          "linkedin": {
+            "status": "partial",
+            "urls": [
+              "https://it.linkedin.com/jobs/view/coordinatore-magazzino-at-transarno-logistica-srl-4477142756",
+              "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076"
+            ],
+            "notes": "Ruolo di coordinamento e scheda storica senza conferma recente di apertura."
+          },
+          "sourceChecks": [
+            {
+              "query": "site:it.indeed.com/viewjob \"Fattoria di Rimaggio\" \"Banco Macelleria\" Pergine",
+              "pages": [
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=26e9623eb2e5915a",
+                  "opened": true
+                },
+                {
+                  "url": "https://it.indeed.com/q-azienda-agricola-lavoro-offerte-lavoro.html?vjk=ee9c709a63d14fbb",
+                  "opened": true
+                }
+              ]
+            },
+            {
+              "query": "site:it.indeed.com/viewjob \"servizi generali di stabilimento\" marconi Arezzo",
+              "pages": [
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=667437c096bf768d",
+                  "opened": true
+                },
+                {
+                  "url": "https://it.indeed.com/q-fabbrica-l-arezzo%2C-toscana-offerte-lavoro.html",
+                  "opened": true
+                }
+              ]
+            },
+            {
+              "query": "site:it.linkedin.com/jobs/view mensa OR distribuzione pasti OR magazzino Rignano OR Terranuova Bracciolini dicembre 2026",
+              "pages": [
+                {
+                  "url": "https://it.linkedin.com/jobs/view/coordinatore-magazzino-at-transarno-logistica-srl-4477142756",
+                  "opened": true
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076",
+                  "opened": true
+                }
+              ]
+            },
+            {
+              "query": "site:randstad.it/offerte-lavoro Montevarchi logistica page-2 OR Bucine page-2",
+              "pages": [
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-bucine/",
+                  "opened": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/q-addetto-ufficio-gare/re-toscana/ci-bucine/",
+                  "opened": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-bucine/page-2/",
+                  "opened": true
+                }
+              ]
+            },
+            {
+              "query": "site:gigroup.it/offerte-lavoro-dettaglio confezionamento Cavriglia dicembre",
+              "pages": [
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro/addetto-al-confezionamento-jo/",
+                  "opened": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/mantova-addetto-a-al-confezionamento-e-imballaggio/1408327/",
+                  "opened": true
+                }
+              ]
+            },
+            {
+              "query": "site:adecco.com/it-it/cerca-lavoro produzione Castelfranco Piandiscò Loro Ciuffenna dicembre 2026",
+              "pages": [
+                {
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-manutenzione-estintori-castelfranco-piandisco-arezzo/6a647a1e-523b-436f-a48e-0930f147a65d",
+                  "opened": true
+                }
+              ]
+            },
+            {
+              "query": "site:manpower.it/it/annuncio-lavoro confezionamento Bucine alimentare dicembre 2026",
+              "pages": [
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/food-e-beverage/produzione/addettoa-al-confezionamento-e-camera-bianca/1070311",
+                  "opened": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/operai-e-operaie-produzione-alimentare-su-turni/1071485",
+                  "opened": true
+                }
+              ]
+            },
+            {
+              "query": "site:synergie-italia.it/candidato/offerte-di-lavoro magazzino Reggello dicembre 2026",
+              "pages": [
+                {
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/magazziniere-carrellista-reggiolo-364736",
+                  "opened": true
+                }
+              ]
+            },
+            {
+              "query": "site:openjobmetis.it/it/candidati/offerte-di-lavoro confezionamento Rignano sull'Arno dicembre 2026",
+              "pages": [
+                {
+                  "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro",
+                  "opened": true
+                },
+                {
+                  "url": "https://www.openjobmetis.it/it/candidati",
+                  "opened": true
+                }
+              ]
+            },
+            {
+              "query": "site:michaelpage.it/job-detail magazzino Firenze Arezzo logistica dicembre 2026",
+              "pages": [
+                {
+                  "url": "https://www.michaelpage.it/job-detail/addetto-magazzino-e-logistica-ctr-determinato/ref/jn-122026-7158006",
+                  "opened": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/jobs/firenze",
+                  "opened": true
+                }
+              ]
+            },
+            {
+              "query": "site:lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml dettaglio offerta dicembre 2026 gastronomia confezionamento Figline Valdarno",
+              "pages": [
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml",
+                  "opened": true
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5fa91999fc9f563dbfd5c177",
+                  "opened": true
+                }
+              ]
+            }
+          ],
+          "pagination": "Aperta pagina 2 di Bucine su Randstad; altre pagine non esaurite."
         }
       }
     },
