@@ -9528,7 +9528,17 @@
         ],
         "sourcesUnavailable": [],
         "requiredSourcesChecked": 10,
-        "notes": "Tutti i portali consultati con schede individuali. Indeed: connettore limitato anche al secondo tentativo, schede pubbliche consultate. Paginazione e copertura parziali. Archiviata la posizione AR-304581 per scadenza."
+        "notes": "Tutti i portali consultati con schede individuali. Indeed: connettore limitato anche al secondo tentativo, schede pubbliche consultate. Paginazione e copertura parziali. Archiviata la posizione AR-304581 per scadenza.",
+        "recovery": {
+          "scheduledFor": "2026-12-03T10:15:00+01:00",
+          "startedAt": "2026-12-03T09:16:31.303Z",
+          "heartbeatAt": "2026-12-03T09:16:31.303Z",
+          "status": "running",
+          "targets": [
+            "Indeed API",
+            "Paginazione e schede individuali non ancora lette"
+          ]
+        }
       }
     },
     "history": {
