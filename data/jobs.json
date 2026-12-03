@@ -10049,6 +10049,15 @@
           "pagination": "Aperta pagina 2 di Bucine su Randstad; altre pagine non esaurite."
         },
         "employerRecoveryKey": "2026-12-03/09:30"
+      },
+      "15:30": {
+        "scheduledFor": "2026-12-03T15:30:00+01:00",
+        "startedAt": "2026-12-03T14:31:02Z",
+        "heartbeatAt": "2026-12-03T14:31:42.796Z",
+        "status": "running",
+        "newJobs": null,
+        "requiredSourcesTotal": 10,
+        "delaySeconds": 62
       }
     },
     "history": {
