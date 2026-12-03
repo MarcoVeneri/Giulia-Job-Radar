@@ -10053,11 +10053,170 @@
       "15:30": {
         "scheduledFor": "2026-12-03T15:30:00+01:00",
         "startedAt": "2026-12-03T14:31:02Z",
-        "heartbeatAt": "2026-12-03T14:31:42.796Z",
+        "heartbeatAt": "2026-12-03T14:32:55.451Z",
         "status": "running",
         "newJobs": null,
         "requiredSourcesTotal": 10,
-        "delaySeconds": 62
+        "delaySeconds": 62,
+        "indeedConnector": {
+          "country": "IT",
+          "location": "Firenze",
+          "radius": 0,
+          "queries": [
+            {
+              "query": "addetto vendita",
+              "returned": 10,
+              "error": null
+            },
+            {
+              "query": "commessa",
+              "returned": 10,
+              "error": null
+            },
+            {
+              "query": "cassiere",
+              "returned": 5,
+              "error": null
+            },
+            {
+              "query": "supermercato",
+              "returned": 10,
+              "error": null
+            },
+            {
+              "query": "GDO",
+              "returned": 10,
+              "error": null
+            },
+            {
+              "query": "alimentari",
+              "returned": 10,
+              "error": null
+            },
+            {
+              "query": "surgelati",
+              "returned": 1,
+              "error": null
+            },
+            {
+              "query": "banco gastronomia",
+              "returned": 3,
+              "error": null
+            },
+            {
+              "query": "barista",
+              "returned": 10,
+              "error": null
+            },
+            {
+              "query": "banconista",
+              "returned": 10,
+              "error": null
+            },
+            {
+              "query": "ristorazione",
+              "returned": 10,
+              "error": null
+            },
+            {
+              "query": "addetto mensa",
+              "returned": 1,
+              "error": null
+            },
+            {
+              "query": "porzionamento pasti",
+              "returned": 0,
+              "error": null
+            },
+            {
+              "query": "distribuzione pasti",
+              "returned": 7,
+              "error": null
+            },
+            {
+              "query": "confezionamento",
+              "returned": 4,
+              "error": null
+            },
+            {
+              "query": "pelletteria",
+              "returned": 6,
+              "error": null
+            },
+            {
+              "query": "operaio produzione",
+              "returned": 8,
+              "error": null
+            },
+            {
+              "query": "magazziniere",
+              "returned": 10,
+              "error": null
+            },
+            {
+              "query": "ricevimento merci",
+              "returned": 2,
+              "error": null
+            },
+            {
+              "query": "smistamento merci",
+              "returned": 0,
+              "error": null
+            },
+            {
+              "query": "servizi operativi",
+              "returned": 10,
+              "error": null
+            }
+          ],
+          "pagination": "Prima pagina del connettore, senza cursore esposto"
+        },
+        "linkedinProbe": {
+          "queries": [
+            "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze)",
+            "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Arezzo)",
+            "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi)",
+            "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno)",
+            "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze)",
+            "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Arezzo)",
+            "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi)",
+            "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno)",
+            "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze)",
+            "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Arezzo)",
+            "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi)",
+            "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno)",
+            "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze)",
+            "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Arezzo)",
+            "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi)",
+            "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno)"
+          ],
+          "pages": [
+            {
+              "url": "https://it.linkedin.com/jobs/view/commesso-at-dvf-srl-4493883946",
+              "read": false
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-a-gdo-supermercato-at-synergie-outsourcing-4479217593",
+              "read": true
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/barista-at-caff%C3%A8-elite-4483003064",
+              "read": true
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/commis-di-sala-at-il-borro-toscana-4487684696",
+              "read": true
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/arezzo-ar-operai-e-settore-pelletteria-at-elasio-agenzia-per-il-lavoro-4481747629",
+              "read": true
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-a-al-magazzino-pelletteria-at-gi-group-4484397121",
+              "read": true
+            }
+          ]
+        }
       }
     },
     "history": {
