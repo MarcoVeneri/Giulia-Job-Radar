@@ -10192,8 +10192,8 @@
       "15:30": {
         "scheduledFor": "2026-12-03T15:30:00+01:00",
         "startedAt": "2026-12-03T14:29:50.605597Z",
-        "heartbeatAt": "2026-12-03T14:36:19.367Z",
-        "status": "partial",
+        "heartbeatAt": "2026-12-03T15:18:13.650Z",
+        "status": "running",
         "newJobs": 6,
         "requiredSourcesTotal": 10,
         "delaySeconds": 0,
@@ -10926,7 +10926,28 @@
             "published": 0
           }
         ],
-        "notes": "Tutte le fonti con almeno una scheda individuale esaminata. Paginazione non integrale. Connettore Indeed IT interrogato per Firenze, ricerche web estese agli altri comuni. Esclusi Calenzano, Osmannoro e sedi generiche. Il collegamento LinkedIn Elasio restituisce 404 alla verifica diretta. La lettura diretta Manpower ha restituito 403; scheda individuale con scadenza verificata via ricerca web."
+        "notes": "Tutte le fonti con almeno una scheda individuale esaminata. Paginazione non integrale. Connettore Indeed IT interrogato per Firenze, ricerche web estese agli altri comuni. Esclusi Calenzano, Osmannoro e sedi generiche. Il collegamento LinkedIn Elasio restituisce 404 alla verifica diretta. La lettura diretta Manpower ha restituito 403; scheda individuale con scadenza verificata via ricerca web.",
+        "recoveryHistory": [
+          {
+            "status": "partial",
+            "completedAt": "2026-12-03T14:36:19.367Z",
+            "heartbeatAt": "2026-12-03T14:36:19.367Z",
+            "newJobIds": [
+              "indeed-104fd04e2f4eb9b0",
+              "indeed-8d35738208230bc3",
+              "indeed-99721b7d8e38554f",
+              "linkedin-4487684696",
+              "manpower-1013921",
+              "indeed-0c9a512dd1838f87"
+            ]
+          }
+        ],
+        "recovery": {
+          "status": "running",
+          "scheduledFor": "2026-12-03T15:30:00+01:00",
+          "startedAt": "2026-12-03T15:18:13.650Z",
+          "heartbeatAt": "2026-12-03T15:18:13.650Z"
+        }
       }
     },
     "history": {
