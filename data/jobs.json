@@ -1,7 +1,76 @@
 {
-  "generatedAt": "2026-12-04T08:34:01.101Z",
+  "generatedAt": "2026-12-04T09:19:28.836Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "manpower-1072179",
+      "date": "2026-12-03",
+      "title": "Magazziniere mulettista – settore alimentare",
+      "company": "Manpower",
+      "location": "Figline e Incisa Valdarno",
+      "category": "Magazzino",
+      "contract": "Somministrazione con possibilità di proroga",
+      "salary": "24.000 € lordi annui su 14 mensilità",
+      "summary": "Carico e scarico, stoccaggio e movimentazione tra produzione e celle frigorifere. Lunedì–venerdì 08:00–17:00. Richiesti esperienza in magazzino e patentino del muletto valido.",
+      "score": 7,
+      "source": "Manpower Italia",
+      "url": "https://www.manpower.it/it/annuncio-lavoro/trasporti-e-logistica/logistica/magazziniere-mulettista/1072179",
+      "originalUrl": "https://www.manpower.it/it/annuncio-lavoro/trasporti-e-logistica/logistica/magazziniere-mulettista/1072179",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale verificata il 4 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-04T09:19:28.836Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "indeed-86918898363510d3",
+      "date": "2026-11-27",
+      "title": "Barista banconista – turno mattutino",
+      "company": "Il Ghiottone Bar Bistrot",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "contract": "Part-time",
+      "salary": "500–850 € al mese",
+      "summary": "Servizio al banco dalle 06:30 alle 10:00, sei giorni a settimana con domenica libera. Un anno di esperienza è preferenziale.",
+      "score": 9,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=86918898363510d3",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=86918898363510d3",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale verificata il 4 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-04T09:19:28.836Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "linkedin-4494028047",
+      "date": "2026-11-23",
+      "title": "Addetto/a alla cassa – mensa universitaria Sant’Apollonia",
+      "company": "CIRFOOD",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "contract": "Tempo determinato part-time, con possibilità di proroga",
+      "salary": "12.274 € lordi annui",
+      "summary": "Cassa, chiusure fiscali, supporto in cucina e riordino. 21 ore su sei giorni, sabato o domenica alternati. Graditi esperienza e HACCP.",
+      "score": 9,
+      "source": "LinkedIn Jobs",
+      "url": "https://it.linkedin.com/jobs/view/addetto-a-alla-cassa-at-cirfood-4494028047",
+      "originalUrl": "https://it.linkedin.com/jobs/view/addetto-a-alla-cassa-at-cirfood-4494028047",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale verificata il 4 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-04T09:19:28.836Z",
+      "firstSeenRun": "09:30"
+    },
     {
       "id": "gigroup-1407861",
       "date": "2026-12-04",
@@ -9269,13 +9338,13 @@
     "date": "2026-12-04",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-04T08:30:00Z",
         "startedAt": "2026-12-04T08:29:29.784921Z",
-        "heartbeatAt": "2026-12-04T09:17:37.379Z",
+        "heartbeatAt": "2026-12-04T09:19:28.836Z",
         "delaySeconds": 0,
         "requiredSourcesTotal": 10,
-        "newJobs": 7,
+        "newJobs": 10,
         "indeedConnector": {
           "country": "IT",
           "location": "Montevarchi",
@@ -9470,8 +9539,8 @@
           ],
           "individualPages": 5
         },
-        "completedAt": "2026-12-04T08:34:01.101Z",
-        "verifiedNewJobs": 7,
+        "completedAt": "2026-12-04T09:19:28.836Z",
+        "verifiedNewJobs": 10,
         "newJobIds": [
           "indeed-f1434f68038a5624",
           "manpower-1018857",
@@ -9479,9 +9548,12 @@
           "manpower-951560",
           "manpower-949940",
           "indeed-b4bf39a5f3d0849d",
-          "gigroup-1407861"
+          "gigroup-1407861",
+          "linkedin-4494028047",
+          "indeed-86918898363510d3",
+          "manpower-1072179"
         ],
-        "activeJobs": 283,
+        "activeJobs": 286,
         "sourcesAttempted": [
           "LinkedIn Jobs",
           "Randstad Italia",
@@ -9579,7 +9651,7 @@
               "url": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=barista&location=Firenze&start=25",
               "result": "Internal Error ()\n【turn696549701view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=barista&location=Firenze&start=25\",\"lineno\":null}); \nURL https://it.linkedin.com/jobs-guest/j"
             },
-            "published": 0
+            "published": 1
           },
           {
             "name": "Randstad Italia",
@@ -9754,7 +9826,7 @@
               "url": "https://it.indeed.com/jobs?q=barista&l=Montevarchi&start=10",
               "result": "Internal Error ()\n【turn816641881view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://it.indeed.com/jobs?q=barista&l=Montevarchi&start=10\",\"lineno\":null}); \nURL https://it.indeed.com/jobs?l=Montevarchi&q=barista&start=10 is not accessible via this to"
             },
-            "published": 2
+            "published": 3
           },
           {
             "name": "Adecco Italia",
@@ -9862,7 +9934,7 @@
               "url": "https://www.manpower.it/it/trova-lavoro?location=Firenze&page=2",
               "result": "Internal Error ()\n【turn324155396view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.manpower.it/it/trova-lavoro?location=Firenze&page=2\",\"lineno\":null}); \nURL https://www.manpower.it/it/trova-lavoro?location=Firenze&page=2 is not accessible via"
             },
-            "published": 4
+            "published": 5
           },
           {
             "name": "Synergie Italia",
@@ -10059,7 +10131,7 @@
             "published": 0
           }
         ],
-        "notes": "Tutte le fonti con schede individuali consultate. Connettore Indeed IT limitato dopo ripetuti tentativi, consultazione alternativa delle schede pubbliche. Paginazione parziale. Esclusi gli indici e le sedi generiche. La scheda LinkedIn Dolce è risultata 404 e Adecco hotel 5 stelle 410 alla verifica diretta.",
+        "notes": "Tutte le fonti con schede individuali consultate. Connettore Indeed IT limitato dopo ripetuti tentativi, consultazione alternativa delle schede pubbliche. Paginazione parziale. Esclusi gli indici e le sedi generiche. La scheda LinkedIn Dolce è risultata 404 e Adecco hotel 5 stelle 410 alla verifica diretta. Recupero delle pagine successive e delle schede individuali registrato. Connettore Indeed ancora limitato.",
         "recoveryHistory": [
           {
             "status": "partial",
@@ -10077,10 +10149,10 @@
           }
         ],
         "recovery": {
-          "status": "running",
+          "status": "partial",
           "startedAt": "2026-12-04T09:16:13.243Z",
           "scheduledFor": "2026-12-04T08:30:00Z",
-          "heartbeatAt": "2026-12-04T09:17:37.379Z",
+          "heartbeatAt": "2026-12-04T09:19:28.836Z",
           "indeed": {
             "country": "IT",
             "location": "Montevarchi",
@@ -10216,7 +10288,12 @@
             "publicDetailUrls": [
               "https://it.indeed.com/viewjob?jk=35110b76405b59ff",
               "https://it.indeed.com/viewjob?jk=86918898363510d3"
-            ]
+            ],
+            "lastRetry": {
+              "query": "barista",
+              "additionalAttempts": 2,
+              "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 51 seconds."
+            }
           },
           "linkedin": {
             "offset": 25,
@@ -10231,7 +10308,304 @@
               "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
               "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
             ]
-          }
+          },
+          "completedAt": "2026-12-04T09:19:28.836Z",
+          "delaySeconds": 2773,
+          "sourceChecks": [
+            {
+              "name": "LinkedIn Jobs",
+              "queries": [
+                "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+              ],
+              "resultsReturned": 12,
+              "distinctLinks": 12,
+              "pages": [
+                {
+                  "url": "https://it.linkedin.com/jobs/view/commessa-o-ft-terranuova-bracciolini-at-nkd-group-4403423574",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/addetto-a-lavorazioni-valigeria-at-i-s-srl-4468991500",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/addetto-addetta-magazzino-con-muletto-at-ali-lavoro-4491838349",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=barista&location=Firenze&start=25",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/operatori-di-confezionamento-farmaceutico-at-fareva-4487163606",
+                  "result": "scheda individuale consultata"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/addetto-a-alla-cassa-at-cirfood-4494028047",
+                  "result": "scheda individuale da offset 25"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/crew-member-smashie-opportunit%C3%A0-a-firenze-novoli-at-cigierre-compagnia-generale-ristorazione-spa-4491822331",
+                  "result": "scheda individuale da offset 25"
+                }
+              ],
+              "pagination": "Verifica supplementare, paginazione non esaurita."
+            },
+            {
+              "name": "Randstad Italia",
+              "queries": [
+                "site:randstad.it/offerte-lavoro (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:randstad.it/offerte-lavoro (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:randstad.it/offerte-lavoro (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:randstad.it/offerte-lavoro (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+              ],
+              "resultsReturned": 11,
+              "distinctLinks": 11,
+              "pages": [
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/page-3/",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-alle-vendite-gdo-mfnb-arezzo-ar_arezzo_c6ab2275-e50b-4367-bab2-8dd7eb37cd34/",
+                  "result": "scheda individuale consultata"
+                }
+              ],
+              "pagination": "Verifica supplementare, paginazione non esaurita."
+            },
+            {
+              "name": "Gi Group",
+              "queries": [
+                "site:gigroup.it/offerte-lavoro-dettaglio (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:gigroup.it/offerte-lavoro-dettaglio (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:gigroup.it/offerte-lavoro-dettaglio (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:gigroup.it/offerte-lavoro-dettaglio (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+              ],
+              "resultsReturned": 12,
+              "distinctLinks": 12,
+              "pages": [
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro/toscana-re/firenze-pr/firenze-ci/?npage=3",
+                  "result": "indice consultato"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/reggello-firenze-addetti-e-confezionamento-farmaceutico/1400397/",
+                  "result": "scheda individuale consultata"
+                }
+              ],
+              "pagination": "Verifica supplementare, paginazione non esaurita."
+            },
+            {
+              "name": "Indeed Italia",
+              "queries": [
+                "site:it.indeed.com/viewjob (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:it.indeed.com/viewjob (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:it.indeed.com/viewjob (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:it.indeed.com/viewjob (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+              ],
+              "resultsReturned": 12,
+              "distinctLinks": 12,
+              "pages": [
+                {
+                  "url": "https://it.indeed.com/jobs?q=barista&l=Montevarchi&start=10",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://it.indeed.com/q-addetti-vendita-l-arezzo%2C-toscana-offerte-lavoro.html",
+                  "result": "pagina reindirizzata"
+                },
+                {
+                  "url": "https://it.indeed.com/q-barista-caffetteria-l-reggello%2C-toscana-offerte-lavoro.html",
+                  "result": "pagina reindirizzata"
+                },
+                {
+                  "url": "https://it.indeed.com/q-magazziniere-l-arezzo-toscana-jobs.html",
+                  "result": "indice consultato"
+                },
+                {
+                  "url": null,
+                  "result": "errore apertura dalla lista"
+                },
+                {
+                  "url": null,
+                  "result": "errore apertura dalla lista"
+                },
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=35110b76405b59ff",
+                  "result": "scheda individuale consultata"
+                },
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=86918898363510d3",
+                  "result": "scheda individuale consultata"
+                },
+                {
+                  "url": null,
+                  "result": "errore apertura dalla lista"
+                },
+                {
+                  "url": null,
+                  "result": "errore apertura dalla lista"
+                }
+              ],
+              "pagination": "Verifica supplementare, paginazione non esaurita."
+            },
+            {
+              "name": "Adecco Italia",
+              "queries": [
+                "site:adecco.com/it-it/cerca-lavoro (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:adecco.com/it-it/cerca-lavoro (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:adecco.com/it-it/cerca-lavoro (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:adecco.com/it-it/cerca-lavoro (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+              ],
+              "resultsReturned": 2,
+              "distinctLinks": 2,
+              "pages": [
+                {
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-orario-full-time-montevarchi-arezzo/bd5ce275-ffa2-448c-b9af-71befc9daa02",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro/operatori-trici-lg-terranuova-bracciolini-arezzo/0301-4069",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro?location=Firenze&page=2",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro/montatore-meccanico-junior-m-f-figline-e-incisa-valdarno-firenze/0301-4103",
+                  "result": "scheda individuale consultata"
+                }
+              ],
+              "pagination": "Verifica supplementare, paginazione non esaurita."
+            },
+            {
+              "name": "Manpower Italia",
+              "queries": [
+                "site:manpower.it/it/annuncio-lavoro (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:manpower.it/it/annuncio-lavoro (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:manpower.it/it/annuncio-lavoro (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:manpower.it/it/annuncio-lavoro (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+              ],
+              "resultsReturned": 12,
+              "distinctLinks": 12,
+              "pages": [
+                {
+                  "url": "https://www.manpower.it/it/trova-lavoro?location=Firenze&page=2",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/trasporti-e-logistica/logistica/magazziniere-mulettista/1072179",
+                  "result": "scheda individuale consultata"
+                }
+              ],
+              "pagination": "Verifica supplementare, paginazione non esaurita."
+            },
+            {
+              "name": "Synergie Italia",
+              "queries": [
+                "site:synergie-italia.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:synergie-italia.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:synergie-italia.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:synergie-italia.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+              ],
+              "resultsReturned": 10,
+              "distinctLinks": 10,
+              "pages": [
+                {
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/offerte-di-lavoro-a-firenze?page=2",
+                  "result": "indice consultato"
+                }
+              ],
+              "pagination": "Verifica supplementare, paginazione non esaurita."
+            },
+            {
+              "name": "Openjobmetis",
+              "queries": [
+                "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:openjobmetis.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+              ],
+              "resultsReturned": 12,
+              "distinctLinks": 12,
+              "pages": [
+                {
+                  "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/operaioa-pelletteria-preparazionetaglio-136111",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-mulettista-142717",
+                  "result": "errore di apertura"
+                },
+                {
+                  "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro?page=2",
+                  "result": "indice consultato"
+                },
+                {
+                  "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/macchinista-pelletteria-142654",
+                  "result": "scheda individuale consultata"
+                }
+              ],
+              "pagination": "Verifica supplementare, paginazione non esaurita."
+            },
+            {
+              "name": "Michael Page Italia",
+              "queries": [
+                "site:michaelpage.it/job-detail (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:michaelpage.it/job-detail (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:michaelpage.it/job-detail (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:michaelpage.it/job-detail (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+              ],
+              "resultsReturned": 12,
+              "distinctLinks": 12,
+              "pages": [
+                {
+                  "url": "https://www.michaelpage.it/jobs/toscana?page=2",
+                  "result": "errore di apertura"
+                }
+              ],
+              "pagination": "Verifica supplementare, paginazione non esaurita."
+            },
+            {
+              "name": "Lavoro per Te Toscana",
+              "queries": [
+                "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:lavoro.regione.toscana.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+                "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+              ],
+              "resultsReturned": 9,
+              "distinctLinks": 9,
+              "pages": [
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6a043049b43a6728fa7eb2e6",
+                  "result": "indice consultato"
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6173c0612be992974b42035b",
+                  "result": "indice consultato"
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=61614bdbfc9f5662477eb35d",
+                  "result": "indice consultato"
+                }
+              ],
+              "pagination": "Verifica supplementare, paginazione non esaurita."
+            }
+          ],
+          "newJobIds": [
+            "linkedin-4494028047",
+            "indeed-86918898363510d3",
+            "manpower-1072179"
+          ],
+          "newJobs": 3,
+          "verifiedNewJobs": 3,
+          "activeJobs": 286,
+          "notes": "Indeed IT: ulteriori tentativi limitati, schede pubbliche recuperate dalle liste. LinkedIn: 10 risultati al secondo blocco, due schede lette. Annuncio FAREVA a Reggello compatibile con posizione già presente, escluso dal conteggio. Le risposte contenenti solo indici sono escluse dalla verifica."
         }
       }
     },
