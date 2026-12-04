@@ -9110,10 +9110,202 @@
         "status": "running",
         "scheduledFor": "2026-12-04T08:30:00Z",
         "startedAt": "2026-12-04T08:29:29.784921Z",
-        "heartbeatAt": "2026-12-04T08:30:20.850Z",
+        "heartbeatAt": "2026-12-04T08:31:06.790Z",
         "delaySeconds": 0,
         "requiredSourcesTotal": 10,
-        "newJobs": null
+        "newJobs": null,
+        "indeedConnector": {
+          "country": "IT",
+          "location": "Montevarchi",
+          "radius": 10,
+          "queries": [
+            {
+              "query": "addetto vendita",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "commessa",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "cassiere",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "supermercato",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "GDO",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "alimentari",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "surgelati",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "banco gastronomia",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "barista",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "banconista",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "ristorazione",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "addetto mensa",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "porzionamento pasti",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "distribuzione pasti",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "confezionamento",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "pelletteria",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "operaio produzione",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "magazziniere",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "ricevimento merci",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "smistamento merci",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            },
+            {
+              "query": "servizi operativi",
+              "attempts": 2,
+              "error": "rate limit",
+              "returned": null
+            }
+          ],
+          "status": "rate_limited"
+        },
+        "linkedinProbe": {
+          "queries": [
+            "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\") dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\") dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\") dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\") dicembre 2026"
+          ],
+          "pages": [
+            {
+              "url": "https://it.linkedin.com/jobs/view/aiuto-commessa-at-la-via-del-t%C3%A8-4467985960",
+              "read": true
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/commessa-o-ft-terranuova-bracciolini-at-nkd-group-4403423574",
+              "read": false
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/bartender-ostello-bello-firenze-at-ostello-bello-4489371843",
+              "read": true
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/opportunit%C3%A0-professionali-addetta-addetto-servizi-mensa-ristorazione-collettiva-firenze-galluzzo-11-26-13997-at-camst-group-4489256504",
+              "read": true
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/barista-at-la-m%C3%A9nag%C3%A8re-4492441212",
+              "read": true
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-a-lavorazioni-valigeria-at-i-s-srl-4468991500",
+              "read": false
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-confezionamento-at-dolce-societ%C3%A0-cooperativa-4222686012",
+              "read": true
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-addetta-magazzino-con-muletto-at-ali-lavoro-4491838349",
+              "read": false
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076",
+              "read": true
+            }
+          ]
+        }
       }
     },
     "history": {
