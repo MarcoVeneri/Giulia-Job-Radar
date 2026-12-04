@@ -10607,6 +10607,15 @@
           "activeJobs": 286,
           "notes": "Indeed IT: ulteriori tentativi limitati, schede pubbliche recuperate dalle liste. LinkedIn: 10 risultati al secondo blocco, due schede lette. Annuncio FAREVA a Reggello compatibile con posizione già presente, escluso dal conteggio. Le risposte contenenti solo indici sono escluse dalla verifica."
         }
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-04T14:30:00Z",
+        "startedAt": "2026-12-04T14:32:43.845857Z",
+        "heartbeatAt": "2026-12-04T14:33:40.779Z",
+        "delaySeconds": 164,
+        "requiredSourcesTotal": 10,
+        "newJobs": null
       }
     },
     "history": {
