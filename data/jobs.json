@@ -9269,10 +9269,10 @@
     "date": "2026-12-04",
     "runs": {
       "09:30": {
-        "status": "partial",
+        "status": "running",
         "scheduledFor": "2026-12-04T08:30:00Z",
         "startedAt": "2026-12-04T08:29:29.784921Z",
-        "heartbeatAt": "2026-12-04T08:34:01.101Z",
+        "heartbeatAt": "2026-12-04T09:16:13.243Z",
         "delaySeconds": 0,
         "requiredSourcesTotal": 10,
         "newJobs": 7,
@@ -10059,7 +10059,29 @@
             "published": 0
           }
         ],
-        "notes": "Tutte le fonti con schede individuali consultate. Connettore Indeed IT limitato dopo ripetuti tentativi, consultazione alternativa delle schede pubbliche. Paginazione parziale. Esclusi gli indici e le sedi generiche. La scheda LinkedIn Dolce è risultata 404 e Adecco hotel 5 stelle 410 alla verifica diretta."
+        "notes": "Tutte le fonti con schede individuali consultate. Connettore Indeed IT limitato dopo ripetuti tentativi, consultazione alternativa delle schede pubbliche. Paginazione parziale. Esclusi gli indici e le sedi generiche. La scheda LinkedIn Dolce è risultata 404 e Adecco hotel 5 stelle 410 alla verifica diretta.",
+        "recoveryHistory": [
+          {
+            "status": "partial",
+            "heartbeatAt": "2026-12-04T08:34:01.101Z",
+            "completedAt": "2026-12-04T08:34:01.101Z",
+            "newJobIds": [
+              "indeed-f1434f68038a5624",
+              "manpower-1018857",
+              "manpower-945781",
+              "manpower-951560",
+              "manpower-949940",
+              "indeed-b4bf39a5f3d0849d",
+              "gigroup-1407861"
+            ]
+          }
+        ],
+        "recovery": {
+          "status": "running",
+          "startedAt": "2026-12-04T09:16:13.243Z",
+          "scheduledFor": "2026-12-04T08:30:00Z",
+          "heartbeatAt": "2026-12-04T09:16:13.243Z"
+        }
       }
     },
     "history": {
