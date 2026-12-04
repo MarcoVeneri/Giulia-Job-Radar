@@ -10819,7 +10819,7 @@
         "status": "running",
         "scheduledFor": "2026-12-04T14:30:00Z",
         "startedAt": "2026-12-04T14:32:43.845857Z",
-        "heartbeatAt": "2026-12-04T15:13:15.957Z",
+        "heartbeatAt": "2026-12-04T15:14:30.069Z",
         "delaySeconds": 164,
         "requiredSourcesTotal": 10,
         "newJobs": 9,
@@ -11566,7 +11566,137 @@
           "status": "running",
           "scheduledFor": "2026-12-04T14:30:00Z",
           "startedAt": "2026-12-04T15:13:15.957Z",
-          "heartbeatAt": "2026-12-04T15:13:15.957Z"
+          "heartbeatAt": "2026-12-04T15:14:30.069Z",
+          "indeed": {
+            "country": "IT",
+            "location": "Figline e Incisa Valdarno",
+            "radius": 8,
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "query": "commessa",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "query": "cassiere",
+                "returned": 0,
+                "error": null
+              },
+              {
+                "query": "supermercato",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "query": "GDO",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "query": "alimentari",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "query": "surgelati",
+                "returned": 1,
+                "error": null
+              },
+              {
+                "query": "banco gastronomia",
+                "returned": 1,
+                "error": null
+              },
+              {
+                "query": "barista",
+                "returned": 7,
+                "error": null
+              },
+              {
+                "query": "banconista",
+                "returned": 5,
+                "error": null
+              },
+              {
+                "query": "ristorazione",
+                "returned": 10,
+                "error": null
+              },
+              {
+                "query": "addetto mensa",
+                "returned": 0,
+                "error": null
+              },
+              {
+                "query": "porzionamento pasti",
+                "returned": 0,
+                "error": null
+              },
+              {
+                "query": "distribuzione pasti",
+                "returned": 4,
+                "error": null
+              },
+              {
+                "query": "confezionamento",
+                "returned": 0,
+                "error": null
+              },
+              {
+                "query": "pelletteria",
+                "returned": 2,
+                "error": null
+              },
+              {
+                "query": "operaio produzione",
+                "returned": 9,
+                "error": null
+              },
+              {
+                "query": "magazziniere",
+                "returned": 3,
+                "error": null
+              },
+              {
+                "query": "ricevimento merci",
+                "returned": 1,
+                "error": null
+              },
+              {
+                "query": "smistamento merci",
+                "returned": 0,
+                "error": null
+              },
+              {
+                "query": "servizi operativi",
+                "returned": 10,
+                "error": null
+              }
+            ],
+            "pagination": "prima pagina senza cursore esposto",
+            "individualUrls": [
+              "https://it.indeed.com/viewjob?jk=7c7ae703b6fa0be1",
+              "https://it.indeed.com/viewjob?jk=88dd1a05ad0e4d2e",
+              "https://it.indeed.com/viewjob?jk=2da9d2b417f99135",
+              "https://it.indeed.com/viewjob?jk=204affd9bc46e4b2"
+            ]
+          },
+          "linkedin": {
+            "queries": [
+              "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Montevarchi OR Reggello OR Rignano OR \"Figline e Incisa Valdarno\") dicembre",
+              "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\") dicembre",
+              "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR \"Castelfranco Piandiscò\") dicembre",
+              "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Arezzo OR Firenze) dicembre"
+            ],
+            "returned": 14,
+            "offset25": "HTTP 429 in due tentativi diretti",
+            "verifiedUrl": "https://it.linkedin.com/jobs/view/1-promoter-per-cofanetti-regalo-montevarchi-14%2B19%2B20%2B24-12-at-hostess-it-4495833984"
+          }
         }
       }
     },
