@@ -9272,7 +9272,7 @@
         "status": "running",
         "scheduledFor": "2026-12-04T08:30:00Z",
         "startedAt": "2026-12-04T08:29:29.784921Z",
-        "heartbeatAt": "2026-12-04T09:16:13.243Z",
+        "heartbeatAt": "2026-12-04T09:17:37.379Z",
         "delaySeconds": 0,
         "requiredSourcesTotal": 10,
         "newJobs": 7,
@@ -10080,7 +10080,158 @@
           "status": "running",
           "startedAt": "2026-12-04T09:16:13.243Z",
           "scheduledFor": "2026-12-04T08:30:00Z",
-          "heartbeatAt": "2026-12-04T09:16:13.243Z"
+          "heartbeatAt": "2026-12-04T09:17:37.379Z",
+          "indeed": {
+            "country": "IT",
+            "location": "Montevarchi",
+            "radius": 10,
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "commessa",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "cassiere",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 45 seconds.",
+                "returned": null
+              },
+              {
+                "query": "supermercato",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 45 seconds.",
+                "returned": null
+              },
+              {
+                "query": "GDO",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "alimentari",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 44 seconds.",
+                "returned": null
+              },
+              {
+                "query": "surgelati",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 45 seconds.",
+                "returned": null
+              },
+              {
+                "query": "banco gastronomia",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 45 seconds.",
+                "returned": null
+              },
+              {
+                "query": "barista",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "banconista",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 45 seconds.",
+                "returned": null
+              },
+              {
+                "query": "ristorazione",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "addetto mensa",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 45 seconds.",
+                "returned": null
+              },
+              {
+                "query": "porzionamento pasti",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 45 seconds.",
+                "returned": null
+              },
+              {
+                "query": "distribuzione pasti",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "confezionamento",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "pelletteria",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "operaio produzione",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "magazziniere",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "ricevimento merci",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 45 seconds.",
+                "returned": null
+              },
+              {
+                "query": "smistamento merci",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              },
+              {
+                "query": "servizi operativi",
+                "attempts": 2,
+                "error": "McpServerError: Rate limit exceeded for account … on toolset chatgpt. Try again in 46 seconds.",
+                "returned": null
+              }
+            ],
+            "publicDetailUrls": [
+              "https://it.indeed.com/viewjob?jk=35110b76405b59ff",
+              "https://it.indeed.com/viewjob?jk=86918898363510d3"
+            ]
+          },
+          "linkedin": {
+            "offset": 25,
+            "returned": 10,
+            "read": [
+              "https://it.linkedin.com/jobs/view/addetto-a-alla-cassa-at-cirfood-4494028047",
+              "https://it.linkedin.com/jobs/view/crew-member-smashie-opportunit%C3%A0-a-firenze-novoli-at-cigierre-compagnia-generale-ristorazione-spa-4491822331"
+            ],
+            "queries": [
+              "site:it.linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+              "site:it.linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+              "site:it.linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana",
+              "site:it.linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Montevarchi\" OR \"San Giovanni Valdarno\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Arezzo) dicembre 2026 nuove offerte ultima settimana"
+            ]
+          }
         }
       }
     },
