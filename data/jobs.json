@@ -12246,10 +12246,154 @@
         "status": "running",
         "scheduledFor": "2026-12-05T15:30:00+01:00",
         "startedAt": "2026-12-05T14:32:00.143Z",
-        "heartbeatAt": "2026-12-05T14:32:00.143Z",
+        "heartbeatAt": "2026-12-05T14:33:11.168Z",
         "delaySeconds": 120,
         "requiredSourcesTotal": 10,
-        "newJobs": null
+        "newJobs": null,
+        "indeedConnector": {
+          "country": "IT",
+          "location": "Montevarchi",
+          "radiusMiles": 5,
+          "queries": [
+            {
+              "query": "addetto vendita",
+              "returned": 10,
+              "totalAvailable": 14
+            },
+            {
+              "query": "commessa",
+              "returned": 5,
+              "totalAvailable": 7
+            },
+            {
+              "query": "cassiere",
+              "returned": 0,
+              "totalAvailable": 0
+            },
+            {
+              "query": "supermercato",
+              "returned": 7,
+              "totalAvailable": 10
+            },
+            {
+              "query": "GDO",
+              "returned": 8,
+              "totalAvailable": 10
+            },
+            {
+              "query": "alimentari",
+              "returned": 10,
+              "totalAvailable": 13
+            },
+            {
+              "query": "surgelati",
+              "returned": 1,
+              "totalAvailable": 1
+            },
+            {
+              "query": "banco gastronomia",
+              "returned": 1,
+              "totalAvailable": 1
+            },
+            {
+              "query": "barista",
+              "returned": 5,
+              "totalAvailable": 8
+            },
+            {
+              "query": "banconista",
+              "returned": 6,
+              "totalAvailable": 8
+            },
+            {
+              "query": "ristorazione",
+              "returned": 10,
+              "totalAvailable": 83
+            },
+            {
+              "query": "addetto mensa",
+              "returned": 0,
+              "totalAvailable": 0
+            },
+            {
+              "query": "porzionamento pasti",
+              "returned": 0,
+              "totalAvailable": 0
+            },
+            {
+              "query": "distribuzione pasti",
+              "returned": 1,
+              "totalAvailable": 2
+            },
+            {
+              "query": "confezionamento",
+              "returned": 0,
+              "totalAvailable": 0
+            },
+            {
+              "query": "pelletteria",
+              "returned": 0,
+              "totalAvailable": 0
+            },
+            {
+              "query": "operaio produzione",
+              "returned": 7,
+              "totalAvailable": 20
+            },
+            {
+              "query": "magazziniere",
+              "returned": 2,
+              "totalAvailable": 5
+            },
+            {
+              "query": "ricevimento merci",
+              "returned": 1,
+              "totalAvailable": 2
+            },
+            {
+              "query": "smistamento merci",
+              "returned": 0,
+              "totalAvailable": 0
+            },
+            {
+              "query": "servizi operativi",
+              "returned": 10,
+              "totalAvailable": 49
+            }
+          ],
+          "pagination": "Il connettore restituisce al massimo 10 schede per query e non espone offset."
+        },
+        "linkedinProbe": {
+          "queries": [
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) lavoro dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") lavoro dicembre 2026"
+          ],
+          "returnedLinks": 31,
+          "pages": [
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetto-addetta-gastronomia-at-ali-lavoro-4488314555",
+              "result": "Internal Error ()"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/addetti-e-vendita-personale-punto-vendita-di-figline-e-incisa-valdarno-fi-at-eurospin-4493842734",
+              "result": "ADDETTI/E VENDITA - Personale Punto Vendita di FIGLINE E INCISA VALDARNO (FI) presso Eurospin — Figline e Incisa Valdarno | LinkedIn Lavoro (https://it.linkedin.com/jobs/view/addetti-e-vendita-personale-punto-vendita-di-figline-e-incisa-valdarno-fi-at-eurospin-4493842734)"
+            },
+            {
+              "url": "https://it.linkedin.com/jobs/view/%F0%9F%A7%80-formaggioteca-terroir-firenze-ricerca-addetto-a-al-servizio-in-sala-e-alla-vendita-di-formaggi-e-vini-at-formaggioteca-terroir-4481459941",
+              "result": "Offerte di lavoro per Responsabile Ufficio Acquisti qui: Italia ( (Posizioni aperte (1,000+))) | LinkedIn (https://it.linkedin.com/jobs/view/%F0%9F%A7%80-formaggioteca-terroir-firenze-ricerca-addetto-a-al-servizio-in-sala-e-alla-vendita-di-formaggi-e-vini-at-formaggioteca-terroir-4481459941 ; rewritten summary of https://it.linkedin.com/jobs/responsabile-ufficio-acquisti-offerte-di-lavoro)"
+            }
+          ]
+        }
       }
     },
     "history": {
