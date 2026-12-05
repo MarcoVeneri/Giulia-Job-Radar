@@ -1,7 +1,168 @@
 {
-  "generatedAt": "2026-12-05T08:34:30.024Z",
+  "generatedAt": "2026-12-05T09:18:16.483Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "indeed-6595652c13c24f9c",
+      "date": "2026-11-20",
+      "title": "Addetto/a alla logistica di negozio",
+      "company": "Bricocenter Italia",
+      "location": "Firenze (Talenti)",
+      "category": "Magazzino",
+      "contract": "Tempo determinato di 4 mesi, part-time 24 ore",
+      "salary": "Da 13.944 € lordi annui",
+      "summary": "Ricevimento e smistamento merci, rifornimento e inventari. Richiesta esperienza operativa. Patentino del muletto preferenziale.",
+      "score": 9.4,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=6595652c13c24f9c",
+      "originalUrl": "https://lavoraconnoi.bricocenter.it/jobs/8777305-addetta-o-alla-logistica",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale e sede verificate il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T09:18:16.483Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "indeed-21b92bebe4727a19",
+      "date": "2026-12-01",
+      "title": "Magazziniere consegnatario",
+      "company": "Horeca Express Srl",
+      "location": "Firenze",
+      "category": "Magazzino",
+      "contract": "Tempo determinato, 9 ore settimanali",
+      "salary": "350–400 € al mese",
+      "summary": "Consegne in bici cargo o a piedi e organizzazione del magazzino. Lunedì, mercoledì e venerdì dalle 09 alle 12.",
+      "score": 9,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=21b92bebe4727a19",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=21b92bebe4727a19",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale e sede verificate il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T09:18:16.483Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "randstad-0acfa032-6494-4359-a6a9-af9e4bb82ba2",
+      "date": "2026-11-30",
+      "title": "Addetto/a allo stiro in produzione tessile",
+      "company": "Azienda tessile tramite Randstad",
+      "location": "Arezzo (Quarata)",
+      "category": "Produzione",
+      "contract": "Somministrazione, tempo pieno",
+      "salary": "21.000–26.000 € lordi annui",
+      "summary": "Stiro e controllo della finitura di capi e tessuti. Richiesta manualità con il ferro. Esperienza di settore preferibile.",
+      "score": 8,
+      "source": "Randstad Italia",
+      "url": "https://www.randstad.it/offerte-lavoro/addetto-allo-stiro-mfnb_arezzo_0acfa032-6494-4359-a6a9-af9e4bb82ba2/",
+      "originalUrl": "https://www.randstad.it/offerte-lavoro/addetto-allo-stiro-mfnb_arezzo_0acfa032-6494-4359-a6a9-af9e4bb82ba2/",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale e sede verificate il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T09:18:16.483Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "manpower-1049176",
+      "date": "2026-10-01",
+      "title": "Addetto/a al taglio automatico pelle",
+      "company": "Azienda di pelletteria tramite Manpower",
+      "location": "Terranuova Bracciolini",
+      "category": "Produzione",
+      "contract": "Tempo indeterminato, su due turni",
+      "salary": "25.000–30.000 € lordi annui",
+      "summary": "Taglio e controllo qualità dei pellami. Richiesti almeno due anni di esperienza e conoscenza dei macchinari automatici.",
+      "score": 6,
+      "source": "Manpower Italia",
+      "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-al-taglio-automatico-pelle/1049176",
+      "originalUrl": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-al-taglio-automatico-pelle/1049176",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale e sede verificate il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T09:18:16.483Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "manpower-950663",
+      "date": "2026-05-18",
+      "title": "Addetto/a reparto gastronomia – part-time",
+      "company": "Azienda GDO tramite Manpower",
+      "location": "Firenze",
+      "category": "Vendita",
+      "contract": "Somministrazione part-time con possibilità di proroga",
+      "salary": "Non dichiarato",
+      "summary": "Cinque posizioni. Vendita al banco, turni anche nel weekend. Richiesta esperienza in un reparto gastronomia.",
+      "score": 8.8,
+      "source": "Manpower Italia",
+      "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addettoa-alla-gastronomia/950663",
+      "originalUrl": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addettoa-alla-gastronomia/950663",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale e sede verificate il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T09:18:16.483Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "manpower-1037165",
+      "date": "2026-08-31",
+      "title": "Addetti al banco gastronomia GDO – tempo pieno",
+      "company": "Catena di supermercati tramite Manpower",
+      "location": "Firenze",
+      "category": "Vendita",
+      "contract": "Tempo determinato, tempo pieno",
+      "salary": "1.600–2.300 € mensili indicati",
+      "summary": "Due posizioni. Allestimento del banco, servizio clienti e cassa. Richiesta esperienza in gastronomia o vendita e disponibilità nei weekend.",
+      "score": 9,
+      "source": "Manpower Italia",
+      "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addetti-e-addette-banco-gastronomia-gdo-firenze/1037165",
+      "originalUrl": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addetti-e-addette-banco-gastronomia-gdo-firenze/1037165",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale e sede verificate il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T09:18:16.483Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "manpower-1070900",
+      "date": "2026-12-01",
+      "title": "Addetto/a vendita abbigliamento",
+      "company": "Punto vendita tramite Manpower",
+      "location": "Terranuova Bracciolini",
+      "category": "Vendita",
+      "contract": "Somministrazione con possibile proroga",
+      "salary": "RAL indicata fino a 24.000 €",
+      "summary": "Accoglienza, cassa e allestimento. La descrizione specifica 24 ore dal lunedì al sabato, la testata indica tempo pieno. Richiesta breve esperienza col pubblico.",
+      "score": 9,
+      "source": "Manpower Italia",
+      "url": "https://www.manpower.it/it/annuncio-lavoro/retail/sales/addettoa-vendita-settore-abbigliamento/1070900",
+      "originalUrl": "https://www.manpower.it/it/annuncio-lavoro/retail/sales/addettoa-vendita-settore-abbigliamento/1070900",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale e sede verificate il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T09:18:16.483Z",
+      "firstSeenRun": "09:30"
+    },
     {
       "id": "synergie-365268",
       "date": "2026-11-16",
@@ -9683,13 +9844,13 @@
     "date": "2026-12-05",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-05T09:30:00+01:00",
         "startedAt": "2026-12-05T08:30:21.102Z",
-        "heartbeatAt": "2026-12-05T09:16:45.176Z",
+        "heartbeatAt": "2026-12-05T09:18:16.483Z",
         "delaySeconds": 21,
         "requiredSourcesTotal": 10,
-        "newJobs": 2,
+        "newJobs": 9,
         "indeedConnector": {
           "country": "IT",
           "location": "Firenze",
@@ -9845,7 +10006,7 @@
           "individualPages": 2,
           "directHttp": 429
         },
-        "completedAt": "2026-12-05T08:34:30.024Z",
+        "completedAt": "2026-12-05T09:18:16.483Z",
         "requiredSourcesChecked": 10,
         "sourcesAttempted": [
           "LinkedIn Jobs",
@@ -9971,7 +10132,7 @@
               "summary": "Pagina 2 - Offerte di lavoro Arezzo, Toscana | Randstad (https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/page-2/)",
               "renderedLines": 237
             },
-            "published": 1
+            "published": 2
           },
           {
             "name": "Gi Group",
@@ -10163,7 +10324,7 @@
               "summary": "Internal Error ()",
               "renderedLines": 0
             },
-            "published": 0
+            "published": 2
           },
           {
             "name": "Adecco Italia",
@@ -10283,7 +10444,7 @@
               "summary": "Internal Error ()",
               "renderedLines": 0
             },
-            "published": 0
+            "published": 4
           },
           {
             "name": "Synergie Italia",
@@ -10548,11 +10709,18 @@
         ],
         "newJobIds": [
           "randstad-8a92cdea-1236-4940-a697-3f98cae6dc4a",
-          "synergie-365268"
+          "synergie-365268",
+          "manpower-1070900",
+          "manpower-1037165",
+          "manpower-950663",
+          "manpower-1049176",
+          "randstad-0acfa032-6494-4359-a6a9-af9e4bb82ba2",
+          "indeed-21b92bebe4727a19",
+          "indeed-6595652c13c24f9c"
         ],
-        "verifiedNewJobs": 2,
-        "activeJobs": 300,
-        "notes": "Indeed IT: limite di frequenza persistente, verificati annunci sul sito. LinkedIn: scheda Eurospin già presente, accesso diretto HTTP 429. Manpower: due annunci gastronomia con data di fine futura nella copia indicizzata, verifica diretta HTTP 403. Adecco 1519-969 HTTP 410. Annuncio Etjca escluso perché la sede è indicata solo in provincia. Paginazione incompleta.",
+        "verifiedNewJobs": 9,
+        "activeJobs": 307,
+        "notes": "Indeed IT: limite di frequenza persistente, verificati annunci sul sito. LinkedIn: scheda Eurospin già presente, accesso diretto HTTP 429. Manpower: due annunci gastronomia con data di fine futura nella copia indicizzata, verifica diretta HTTP 403. Adecco 1519-969 HTTP 410. Annuncio Etjca escluso perché la sede è indicata solo in provincia. Paginazione incompleta. Recupero con 7 nuove offerte verificate. Dettagli e limiti in recovery.",
         "recoveryHistory": [
           {
             "status": "partial",
@@ -11428,10 +11596,10 @@
           }
         ],
         "recovery": {
-          "status": "running",
+          "status": "partial",
           "startedAt": "2026-12-05T09:15:13.957Z",
           "scheduledFor": "2026-12-05T09:30:00+01:00",
-          "heartbeatAt": "2026-12-05T09:16:45.176Z",
+          "heartbeatAt": "2026-12-05T09:18:16.483Z",
           "indeed": {
             "country": "IT",
             "query": "addetto vendita",
@@ -11460,7 +11628,618 @@
             "pageOpened": true,
             "searchLinks": 12,
             "detailUrl": "https://it.linkedin.com/jobs/view/addetto-a-vendite-firenze-nino-friends-italy-at-nino-and-friends-4480478692"
-          }
+          },
+          "completedAt": "2026-12-05T09:18:16.483Z",
+          "delaySeconds": 2714,
+          "sourceChecks": [
+            {
+              "name": "LinkedIn Jobs",
+              "queries": [
+                "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+                "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+                "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+                "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+              ],
+              "returnedLinks": 12,
+              "distinctLinks": 12,
+              "nativePages": [
+                {
+                  "file": "gr5_0_0.json",
+                  "url": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=barista&location=Firenze&start=25",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 1374,
+                  "hrefs": 20,
+                  "dates": []
+                },
+                {
+                  "file": "gr5_det0.json",
+                  "url": "https://it.linkedin.com/jobs/view/crew-member-smashie-opportunit%C3%A0-a-firenze-novoli-at-cigierre-compagnia-generale-ristorazione-spa-4491822331",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 17225,
+                  "hrefs": 183,
+                  "dates": [
+                    "2026-11-18T08:34:12.000Z",
+                    "2026-12-18T08:58:51.000Z"
+                  ]
+                }
+              ],
+              "detail": [
+                {
+                  "url": "https://it.linkedin.com/jobs/view/addetti-e-al-taglio-pelletteria-at-adecco-4462225707",
+                  "result": "Internal Error ()"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/aiuto-commessa-at-la-via-del-t%C3%A8-4467985960",
+                  "result": "Offerte di lavoro per Responsabile Vendite qui: Italia ( (Posizioni aperte (4,000+))) | LinkedIn (https://it.linkedin.com/jobs/view/aiuto-commessa-at-la-via-del-t%C3%A8-4467985960 ; rewritten summary of https://it.linkedin.com/jobs/responsabile-vendite-offerte-di-lavoro)"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/addetto-a-vendite-firenze-nino-friends-italy-at-nino-and-friends-4480478692",
+                  "result": "ADDETTO/A VENDITE - FIRENZE - Nino & friends ITALY presso Nino and Friends — Firenze | LinkedIn Lavoro (https://it.linkedin.com/jobs/view/addetto-a-vendite-firenze-nino-friends-italy-at-nino-and-friends-4480478692)"
+                }
+              ],
+              "pagination": "Pagina supplementare o dettaglio regionale. Paginazione complessiva non esaustiva."
+            },
+            {
+              "name": "Randstad Italia",
+              "queries": [
+                "site:randstad.it/offerte-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+                "site:randstad.it/offerte-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+                "site:randstad.it/offerte-lavoro (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+                "site:randstad.it/offerte-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+              ],
+              "returnedLinks": 12,
+              "distinctLinks": 12,
+              "nativePages": [
+                {
+                  "file": "gr5_1_0.json",
+                  "url": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/page-3/",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 43628,
+                  "hrefs": 769,
+                  "dates": []
+                },
+                {
+                  "file": "gr5_det1.json",
+                  "url": "https://www.randstad.it/offerte-lavoro/banconista-di-macelleria-mfnb_arezzo_ab52b090-568e-457b-ab1f-43c8c50f1df9/",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 13073,
+                  "hrefs": 165,
+                  "dates": [
+                    "2026-11-30T07:52:20+0000",
+                    "2026-12-11T23:00:00+0000"
+                  ]
+                },
+                {
+                  "file": "gr5_det2.json",
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-allo-stiro-mfnb_arezzo_0acfa032-6494-4359-a6a9-af9e4bb82ba2/",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 11874,
+                  "hrefs": 165,
+                  "dates": [
+                    "2026-11-30T11:36:16+0000",
+                    "2026-12-19T23:00:00+0000"
+                  ]
+                }
+              ],
+              "detail": [],
+              "pagination": "Pagina supplementare o dettaglio regionale. Paginazione complessiva non esaustiva."
+            },
+            {
+              "name": "Gi Group",
+              "queries": [
+                "site:gigroup.it/offerte-lavoro-dettaglio (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+                "site:gigroup.it/offerte-lavoro-dettaglio (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+                "site:gigroup.it/offerte-lavoro-dettaglio (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+                "site:gigroup.it/offerte-lavoro-dettaglio (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+              ],
+              "returnedLinks": 12,
+              "distinctLinks": 12,
+              "nativePages": [
+                {
+                  "file": "gr5_2_0.json",
+                  "url": "https://www.gigroup.it/offerte-lavoro/toscana-re/?npage=6",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 33555,
+                  "hrefs": 457,
+                  "dates": []
+                },
+                {
+                  "file": "gr5_det3.json",
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-hotel-5-facchino-patente-b/1411631/",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 9944,
+                  "hrefs": 173,
+                  "dates": [
+                    "26/11/2026",
+                    "1970-04-01"
+                  ]
+                }
+              ],
+              "detail": [],
+              "pagination": "Pagina supplementare o dettaglio regionale. Paginazione complessiva non esaustiva."
+            },
+            {
+              "name": "Indeed Italia",
+              "queries": [
+                "site:it.indeed.com/viewjob (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+                "site:it.indeed.com/viewjob (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+                "site:it.indeed.com/viewjob (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+                "site:it.indeed.com/viewjob (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+              ],
+              "returnedLinks": 12,
+              "distinctLinks": 12,
+              "nativePages": [
+                {
+                  "file": "gr5_3_0.json",
+                  "url": "https://it.indeed.com/jobs?q=magazziniere&l=Firenze&start=10",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 12001,
+                  "hrefs": 111,
+                  "dates": []
+                },
+                {
+                  "file": "gr5_det4.json",
+                  "url": "https://it.indeed.com/viewjob?jk=22bc3dda89f316d8",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 4165,
+                  "hrefs": 37,
+                  "dates": [
+                    "2026-11-20T19:24:28.158Z",
+                    "2027-04-04T08:16:36.643Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in0.json",
+                  "url": "https://it.indeed.com/viewjob?jk=312112d6b3922910",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 4474,
+                  "hrefs": 38,
+                  "dates": [
+                    "2026-11-28T05:52:05.23Z",
+                    "2027-04-04T08:17:08.167Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in1.json",
+                  "url": "https://it.indeed.com/viewjob?jk=33864ee20ffccf2e",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 3218,
+                  "hrefs": 42,
+                  "dates": [
+                    "2026-11-30T09:55:06.351Z",
+                    "2027-04-04T08:17:08.086Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in10.json",
+                  "url": "https://it.indeed.com/viewjob?jk=c922ac13ab65b887",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 9610,
+                  "hrefs": 38,
+                  "dates": [
+                    "2026-12-01T13:38:12.039Z",
+                    "2027-04-04T08:17:16.616Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in11.json",
+                  "url": "https://it.indeed.com/viewjob?jk=973cc1baffd731c4",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 9614,
+                  "hrefs": 38,
+                  "dates": [
+                    "2026-12-01T19:38:13.999Z",
+                    "2027-04-04T08:17:16.61Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in12.json",
+                  "url": "https://it.indeed.com/viewjob?jk=f7a49a476e81f2e9",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 3798,
+                  "hrefs": 46,
+                  "dates": [
+                    "2026-12-04T10:27:00.253Z",
+                    "2027-04-04T08:17:16.675Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in13.json",
+                  "url": "https://it.indeed.com/viewjob?jk=6e3c8259a9e1ffd6",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 5255,
+                  "hrefs": 44,
+                  "dates": [
+                    "2026-12-03T08:14:36.448Z",
+                    "2027-04-04T08:17:16.703Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in2.json",
+                  "url": "https://it.indeed.com/viewjob?jk=21b92bebe4727a19",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 2776,
+                  "hrefs": 38,
+                  "dates": [
+                    "2026-12-01T20:40:46.167Z",
+                    "2027-04-04T08:17:08.127Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in3.json",
+                  "url": "https://it.indeed.com/viewjob?jk=6150dcad9b05d30e",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 3688,
+                  "hrefs": 47,
+                  "dates": [
+                    "2026-12-01T16:52:29.525Z",
+                    "2027-04-04T08:17:08.171Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in4.json",
+                  "url": "https://it.indeed.com/viewjob?jk=456789abcdef0123",
+                  "error": "HTTP Error 404: Not Found",
+                  "attempts": 2,
+                  "chars": 0,
+                  "hrefs": 0,
+                  "dates": null
+                },
+                {
+                  "file": "gr5_in5.json",
+                  "url": "https://it.indeed.com/viewjob?jk=a3d1f9ae3d84e044",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 5694,
+                  "hrefs": 38,
+                  "dates": [
+                    "2026-12-03T14:12:56.686Z",
+                    "2027-04-04T08:17:12.576Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in6.json",
+                  "url": "https://it.indeed.com/viewjob?jk=05f5577dec67ec6b",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 4071,
+                  "hrefs": 46,
+                  "dates": [
+                    "2026-11-27T15:24:03.489Z",
+                    "2027-04-04T08:17:12.805Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in7.json",
+                  "url": "https://it.indeed.com/viewjob?jk=6c3eadcb29ee805c",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 3606,
+                  "hrefs": 34,
+                  "dates": [
+                    "2026-11-24T10:39:29.532Z",
+                    "2027-04-04T08:17:12.469Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in8.json",
+                  "url": "https://it.indeed.com/viewjob?jk=6595652c13c24f9c",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 5082,
+                  "hrefs": 37,
+                  "dates": [
+                    "2026-11-20T22:56:52.234Z",
+                    "2027-04-04T08:17:12.469Z"
+                  ]
+                },
+                {
+                  "file": "gr5_in9.json",
+                  "url": "https://it.indeed.com/viewjob?jk=d7f8c71fc5d3a215",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 3646,
+                  "hrefs": 40,
+                  "dates": [
+                    "2026-10-01T15:54:17.306Z",
+                    "2027-04-04T08:17:16.641Z"
+                  ]
+                }
+              ],
+              "detail": [
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=22bc3dda89f316d8",
+                  "result": "ADDETTO/A AL TAGLIO PELLAME - Cavriglia, Toscana - Indeed.com (https://it.indeed.com/viewjob?jk=22bc3dda89f316d8)"
+                }
+              ],
+              "pagination": "Pagina supplementare o dettaglio regionale. Paginazione complessiva non esaustiva."
+            },
+            {
+              "name": "Adecco Italia",
+              "queries": [
+                "site:adecco.com/it-it/cerca-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+                "site:adecco.com/it-it/cerca-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+                "site:adecco.com/it-it/cerca-lavoro (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+                "site:adecco.com/it-it/cerca-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+              ],
+              "returnedLinks": 12,
+              "distinctLinks": 12,
+              "nativePages": [
+                {
+                  "file": "gr5_4_0.json",
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro?location=Firenze&page=3",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 1757,
+                  "hrefs": 44,
+                  "dates": []
+                }
+              ],
+              "detail": [
+                {
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro/operatori-trici-lg-terranuova-bracciolini-arezzo/0301-4069",
+                  "result": "Internal Error ()"
+                }
+              ],
+              "pagination": "Pagina supplementare o dettaglio regionale. Paginazione complessiva non esaustiva."
+            },
+            {
+              "name": "Manpower Italia",
+              "queries": [
+                "site:manpower.it/it/annuncio-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+                "site:manpower.it/it/annuncio-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+                "site:manpower.it/it/annuncio-lavoro (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+                "site:manpower.it/it/annuncio-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+              ],
+              "returnedLinks": 12,
+              "distinctLinks": 12,
+              "nativePages": [
+                {
+                  "file": "gr5_5_0.json",
+                  "url": "https://www.manpower.it/it/trova-lavoro?location=Firenze&page=3",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 3733,
+                  "hrefs": 95,
+                  "dates": []
+                },
+                {
+                  "file": "gr5_5_1.json",
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/retail/sales/addettoa-vendita-settore-abbigliamento/1070900",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 4440,
+                  "hrefs": 46,
+                  "dates": [
+                    "20261201T091516",
+                    "20261231T225959Z"
+                  ]
+                },
+                {
+                  "file": "gr5_5_2.json",
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addetti-e-addette-banco-gastronomia-gdo-firenze/1037165",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 4942,
+                  "hrefs": 46,
+                  "dates": [
+                    "20260831T145922",
+                    "20270101T225959Z"
+                  ]
+                },
+                {
+                  "file": "gr5_5_3.json",
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addettoa-alla-gastronomia/950663",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 4236,
+                  "hrefs": 46,
+                  "dates": [
+                    "20260518T213435",
+                    "20270101T225959Z"
+                  ]
+                },
+                {
+                  "file": "gr5_det5.json",
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-al-taglio-automatico-pelle/1049176",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 5374,
+                  "hrefs": 46,
+                  "dates": [
+                    "20261001T090950",
+                    "20270101T225959Z"
+                  ]
+                }
+              ],
+              "detail": [
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-alla-produzione-pelletteria/944156",
+                  "result": "Scaduto Offerte di lavoro per Addetto/a alla Produzione Pelletteria a San Giovanni Valdarno - Manpower Italia (https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-alla-produzione-pelletteria/944156)"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-al-taglio-automatico-pelle/1049176",
+                  "result": "Offerte di lavoro per Addetto/a al Taglio Automatico Pelle a Terranuova Bracciolini - Manpower Italia (https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-al-taglio-automatico-pelle/1049176)"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-alla-preparazione-reparto-riparazioni-pelletteria/1052811",
+                  "result": "Offerte di lavoro per Addetto/a alla Preparazione reparto Riparazioni Pelletteria a Montevarchi - Manpower Italia (https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-alla-preparazione-reparto-riparazioni-pelletteria/1052811)"
+                }
+              ],
+              "pagination": "Pagina supplementare o dettaglio regionale. Paginazione complessiva non esaustiva."
+            },
+            {
+              "name": "Synergie Italia",
+              "queries": [
+                "site:synergie-italia.it/candidato/offerte-di-lavoro/ (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+                "site:synergie-italia.it/candidato/offerte-di-lavoro/ (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+                "site:synergie-italia.it/candidato/offerte-di-lavoro/ (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+                "site:synergie-italia.it/candidato/offerte-di-lavoro/ (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+              ],
+              "returnedLinks": 9,
+              "distinctLinks": 9,
+              "nativePages": [
+                {
+                  "file": "gr5_6_0.json",
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro?page=3",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 2442,
+                  "hrefs": 64,
+                  "dates": []
+                }
+              ],
+              "detail": [],
+              "pagination": "Pagina supplementare o dettaglio regionale. Paginazione complessiva non esaustiva."
+            },
+            {
+              "name": "Openjobmetis",
+              "queries": [
+                "site:openjobmetis.it/it/candidati/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+                "site:openjobmetis.it/it/candidati/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+                "site:openjobmetis.it/it/candidati/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+                "site:openjobmetis.it/it/candidati/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+              ],
+              "returnedLinks": 12,
+              "distinctLinks": 12,
+              "nativePages": [
+                {
+                  "file": "gr5_7_0.json",
+                  "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro?page=3",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 0,
+                  "hrefs": 0,
+                  "dates": []
+                },
+                {
+                  "file": "gr5_det6.json",
+                  "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-confezionamento-alimentare-141373",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 0,
+                  "hrefs": 0,
+                  "dates": []
+                }
+              ],
+              "detail": [
+                {
+                  "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-confezionamento-alimentare-141373",
+                  "result": "Offerte di lavoro | Addetto/a al Confezionamento Alimentare a San Giovanni Valdarno - Openjobmetis (https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-confezionamento-alimentare-141373)"
+                },
+                {
+                  "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addetto-addetta-alla-cucina-industriale-e-al-porzionamento-137585",
+                  "result": "Internal Error ()"
+                },
+                {
+                  "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addetta-addetto-vendite-settore-beauty-135930",
+                  "result": "Internal Error ()"
+                }
+              ],
+              "pagination": "Pagina supplementare o dettaglio regionale. Paginazione complessiva non esaustiva."
+            },
+            {
+              "name": "Michael Page Italia",
+              "queries": [
+                "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+                "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+                "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+                "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+              ],
+              "returnedLinks": 12,
+              "distinctLinks": 12,
+              "nativePages": [
+                {
+                  "file": "gr5_8_0.json",
+                  "url": "https://www.michaelpage.it/jobs/logistics?page=2",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 20418,
+                  "hrefs": 103,
+                  "dates": []
+                }
+              ],
+              "detail": [],
+              "pagination": "Pagina supplementare o dettaglio regionale. Paginazione complessiva non esaustiva."
+            },
+            {
+              "name": "Lavoro per Te Toscana",
+              "queries": [
+                "site:lavoro.regione.toscana.it (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+                "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+                "site:lavoro.regione.toscana.it (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+                "site:lavoro.regione.toscana.it (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+              ],
+              "returnedLinks": 9,
+              "distinctLinks": 9,
+              "nativePages": [
+                {
+                  "file": "gr5_9_0.json",
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306015",
+                  "error": null,
+                  "attempts": 1,
+                  "chars": 4563,
+                  "hrefs": 23,
+                  "dates": []
+                }
+              ],
+              "detail": [],
+              "pagination": "Pagina supplementare o dettaglio regionale. Paginazione complessiva non esaustiva."
+            }
+          ],
+          "sourcesAttempted": [
+            "LinkedIn Jobs",
+            "Randstad Italia",
+            "Gi Group",
+            "Indeed Italia",
+            "Adecco Italia",
+            "Manpower Italia",
+            "Synergie Italia",
+            "Openjobmetis",
+            "Michael Page Italia",
+            "Lavoro per Te Toscana"
+          ],
+          "sourcesChecked": [
+            "LinkedIn Jobs",
+            "Randstad Italia",
+            "Gi Group",
+            "Indeed Italia",
+            "Manpower Italia",
+            "Openjobmetis"
+          ],
+          "sourcesUnavailable": [],
+          "requiredSourcesTotal": 10,
+          "requiredSourcesChecked": 6,
+          "newJobIds": [
+            "manpower-1070900",
+            "manpower-1037165",
+            "manpower-950663",
+            "manpower-1049176",
+            "randstad-0acfa032-6494-4359-a6a9-af9e4bb82ba2",
+            "indeed-21b92bebe4727a19",
+            "indeed-6595652c13c24f9c"
+          ],
+          "newJobs": 7,
+          "verifiedNewJobs": 7,
+          "activeJobs": 307,
+          "notes": "Indeed offset 10: 14 ID, 13 schede, un 404. LinkedIn offset 25: 10 annunci, verificata scheda Smashie già presente. Tre schede Manpower prima bloccate ora leggibili. Quarata confermata dallo stradario del Comune di Arezzo. Esclusi Val di Chiana, pressi di Cavriglia, Valdarno Aretino e comuni fuori area. Per quattro fonti nessuna verifica individuale aggiuntiva confermata."
         }
       }
     },
