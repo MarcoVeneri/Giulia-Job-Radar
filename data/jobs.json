@@ -9686,7 +9686,7 @@
         "status": "running",
         "scheduledFor": "2026-12-05T09:30:00+01:00",
         "startedAt": "2026-12-05T08:30:21.102Z",
-        "heartbeatAt": "2026-12-05T09:15:13.957Z",
+        "heartbeatAt": "2026-12-05T09:16:45.176Z",
         "delaySeconds": 21,
         "requiredSourcesTotal": 10,
         "newJobs": 2,
@@ -11431,7 +11431,36 @@
           "status": "running",
           "startedAt": "2026-12-05T09:15:13.957Z",
           "scheduledFor": "2026-12-05T09:30:00+01:00",
-          "heartbeatAt": "2026-12-05T09:15:13.957Z"
+          "heartbeatAt": "2026-12-05T09:16:45.176Z",
+          "indeed": {
+            "country": "IT",
+            "query": "addetto vendita",
+            "location": "Firenze",
+            "radiusMiles": 5,
+            "connectorAttempts": 2,
+            "connectorError": "HTTP 429",
+            "searchQueries": [
+              "site:it.indeed.com/viewjob (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+              "site:it.indeed.com/viewjob (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+              "site:it.indeed.com/viewjob (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+              "site:it.indeed.com/viewjob (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+            ],
+            "paginationUrl": "https://it.indeed.com/jobs?q=magazziniere&l=Firenze&start=10",
+            "pageOpened": true,
+            "detailUrl": "https://it.indeed.com/viewjob?jk=22bc3dda89f316d8"
+          },
+          "linkedin": {
+            "searchQueries": [
+              "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo OR Montevarchi) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull’Arno\") dicembre 2026",
+              "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (\"San Giovanni Valdarno\" OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") dicembre 2026"
+            ],
+            "paginationUrl": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=barista&location=Firenze&start=25",
+            "pageOpened": true,
+            "searchLinks": 12,
+            "detailUrl": "https://it.linkedin.com/jobs/view/addetto-a-vendite-firenze-nino-friends-italy-at-nino-and-friends-4480478692"
+          }
         }
       }
     },
