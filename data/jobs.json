@@ -12241,6 +12241,15 @@
           "activeJobs": 307,
           "notes": "Indeed offset 10: 14 ID, 13 schede, un 404. LinkedIn offset 25: 10 annunci, verificata scheda Smashie già presente. Tre schede Manpower prima bloccate ora leggibili. Quarata confermata dallo stradario del Comune di Arezzo. Esclusi Val di Chiana, pressi di Cavriglia, Valdarno Aretino e comuni fuori area. Per quattro fonti nessuna verifica individuale aggiuntiva confermata."
         }
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-05T15:30:00+01:00",
+        "startedAt": "2026-12-05T14:32:00.143Z",
+        "heartbeatAt": "2026-12-05T14:32:00.143Z",
+        "delaySeconds": 120,
+        "requiredSourcesTotal": 10,
+        "newJobs": null
       }
     },
     "history": {
