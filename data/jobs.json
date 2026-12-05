@@ -1,7 +1,237 @@
 {
-  "generatedAt": "2026-12-05T14:35:20.454Z",
+  "generatedAt": "2026-12-05T15:21:28.007Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "randstad-a9106bbe-a4e9-483c-be63-0244c47e0351",
+      "date": "2026-12-04",
+      "title": "Addetto/a alla pulimentatura di accessori metallici",
+      "company": "Azienda metalmeccanica tramite Randstad",
+      "location": "Arezzo",
+      "category": "Produzione",
+      "contract": "Somministrazione, tempo pieno",
+      "salary": "21.000–26.000 € lordi annui",
+      "summary": "Sbavatura, lucidatura e controllo visivo dei pezzi. Richiesta esperienza nella finitura di metalli.",
+      "score": 7,
+      "source": "Randstad Italia",
+      "url": "https://www.randstad.it/offerte-lavoro/pulimentatore_arezzo_a9106bbe-a4e9-483c-be63-0244c47e0351/",
+      "originalUrl": "https://www.randstad.it/offerte-lavoro/pulimentatore_arezzo_a9106bbe-a4e9-483c-be63-0244c47e0351/",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T15:21:28.007Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "adecco-7ef23ca2-ff78-448e-8a6e-4efd3f1234b3",
+      "date": "2026-11-18",
+      "title": "Magazziniere/a mulettista – gomma e plastica",
+      "company": "Azienda tramite Adecco",
+      "location": "Terranuova Bracciolini",
+      "category": "Magazzino",
+      "contract": "CCNL Gomma Plastica Industria, livello H",
+      "salary": "Non dichiarato",
+      "summary": "Ricevimento, stoccaggio e preparazione dei materiali per la produzione. Richieste capacità di guida del muletto e lettura dei documenti di trasporto.",
+      "score": 7.5,
+      "source": "Adecco Italia",
+      "url": "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3",
+      "originalUrl": "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T15:21:28.007Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-9086a51baa5934b0",
+      "date": "2026-11-26",
+      "title": "Barista al banco di caffetteria",
+      "company": "Bar Tonarelli Srl",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "contract": "Tempo determinato, turni dal lunedì al sabato",
+      "salary": "Da 1.000 € al mese",
+      "summary": "Servizio al banco. Richiesti quattro anni di esperienza in caffetteria. Turni 05:50–12:30 oppure 11:50–18:30.",
+      "score": 7.5,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=9086a51baa5934b0",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=9086a51baa5934b0",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T15:21:28.007Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-14dca60f791c6789",
+      "date": "2026-11-30",
+      "title": "Addetto/a al magazzino e alle consegne",
+      "company": "Cambielli SpA",
+      "location": "Arezzo",
+      "category": "Magazzino",
+      "contract": "Inquadramento secondo esperienza",
+      "salary": "23.000–26.000 € lordi annui",
+      "summary": "Carico, scarico e consegne ai clienti. Indispensabili patenti B e C, esperienza e conoscenza di Office. Patentino muletto preferenziale.",
+      "score": 6.5,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=14dca60f791c6789",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=14dca60f791c6789",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T15:21:28.007Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-b6905d48caa0d3b1",
+      "date": "2026-11-19",
+      "title": "Addetto/a all’accoglienza in ristorante",
+      "company": "McDonald’s",
+      "location": "Arezzo",
+      "category": "Ristorazione",
+      "contract": "Orari flessibili, formazione prevista",
+      "salary": "1.212–1.600 € lordi mensili equivalenti a tempo pieno, 14 mensilità",
+      "summary": "Accoglienza dei clienti e assistenza nell’uso dei servizi digitali del ristorante Arezzo 155.",
+      "score": 8.8,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=b6905d48caa0d3b1",
+      "originalUrl": "https://careers.mcdonalds.it/it-it/guest-experience-leader/job/P8-411886-1",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T15:21:28.007Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-14a9625ec5049a63",
+      "date": "2026-10-15",
+      "title": "Operai/e di produzione arredi, anche imballaggio",
+      "company": "Marconi Srl",
+      "location": "Arezzo",
+      "category": "Produzione",
+      "contract": "Tempo determinato con prospettiva di stabilizzazione",
+      "salary": "1.600–2.000 € lordi al mese",
+      "summary": "Reparti imballaggio, tappezzeria, verniciatura, falegnameria e CNC. Ammessi profili junior senza esperienza.",
+      "score": 9.1,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=14a9625ec5049a63",
+      "originalUrl": "https://marconi.arca24.careers/job/view-job.php?id=33-operai-di-produzione-arezzo&language=it",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T15:21:28.007Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-e84aaaad4edbf884",
+      "date": "2026-11-20",
+      "title": "Operaio/a di produzione junior",
+      "company": "NIID Srl – Atheljo",
+      "location": "Arezzo",
+      "category": "Produzione",
+      "contract": "Tempo pieno in somministrazione, determinato",
+      "salary": "1.200–1.900 € al mese",
+      "summary": "Assemblaggio, confezionamento e lavorazioni manuali con attrezzi semplici. Formazione iniziale e disponibilità ai turni.",
+      "score": 9.3,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=e84aaaad4edbf884",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=e84aaaad4edbf884",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T15:21:28.007Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-7a5086ce6b752f96",
+      "date": "2026-11-20",
+      "title": "Cuoco/a di ristorante in hotel",
+      "company": "Hotel Le Capanne",
+      "location": "Arezzo",
+      "category": "Ristorazione",
+      "contract": "Turno serale, anche pranzo la domenica e nei festivi",
+      "salary": "1.800–2.000 € al mese",
+      "summary": "Cucina del ristorante interno. Richiesta auto propria.",
+      "score": 9,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=7a5086ce6b752f96",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=7a5086ce6b752f96",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T15:21:28.007Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-47b5a7649b460940",
+      "date": "2026-11-27",
+      "title": "Cameriere/a in pizzeria e pub",
+      "company": "Naboo Snc",
+      "location": "Arezzo (San Clemente)",
+      "category": "Ristorazione",
+      "contract": "Tempo pieno o part-time, anche 2–3 giorni",
+      "salary": "500–2.000 € al mese",
+      "summary": "Servizio in sala dalle 18, dal martedì alla domenica. Accettate candidature anche senza esperienza.",
+      "score": 9.4,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=47b5a7649b460940",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=47b5a7649b460940",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T15:21:28.007Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-cb3d675dfe418845",
+      "date": "2026-12-04",
+      "title": "Commesso/a in negozio di abbigliamento",
+      "company": "Catena di abbigliamento tramite Adecco",
+      "location": "Arezzo",
+      "category": "Vendita",
+      "contract": "Tempo determinato, anche singole giornate",
+      "salary": "9,63 € lordi/ora e buoni pasto",
+      "summary": "Assistenza clienti e riassortimento in centro. Anche senza esperienza, turni da 4, 6 o 8 ore.",
+      "score": 9.2,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=cb3d675dfe418845",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=cb3d675dfe418845",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-05T15:21:28.007Z",
+      "firstSeenRun": "15:30"
+    },
     {
       "id": "indeed-5071cf813f2013af",
       "date": "2026-11-13",
@@ -3704,7 +3934,7 @@
       "category": "Vendita",
       "score": 8.9,
       "source": "Indeed / Profumerie Jolie",
-      "url": "https://it.indeed.com/viewjob?jk=8ca29ed3824ac28f",
+      "url": "https://it.indeed.com/viewjob?jk=55a95236521bbe0f",
       "summary": "Vendita assistita e consulenza personalizzata nel settore profumeria e beauty; richiesta esperienza specifica nella vendita in profumeria.",
       "checks": [
         "Pagina specifica verificata il 20 ottobre 2026",
@@ -3712,12 +3942,14 @@
         "Retribuzione e tempo pieno dichiarati",
         "Richiesti 3 anni di esperienza in profumeria",
         "Annuncio attivo",
-        "Indeed indica esplicitamente «Annuncio di lavoro scaduto» il 20 ottobre 2026"
+        "Indeed indica esplicitamente «Annuncio di lavoro scaduto» il 20 ottobre 2026",
+        "Posizione ripubblicata il 27 novembre e verificata il 5 dicembre. Scheda precedente: https://it.indeed.com/viewjob?jk=8ca29ed3824ac28f"
       ],
       "remote": false,
-      "active": false,
+      "active": true,
       "firstSeenAt": "2026-10-20T08:03:25+02:00",
-      "firstSeenRun": "08:00"
+      "firstSeenRun": "08:00",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=55a95236521bbe0f"
     },
     {
       "id": "hm-arezzo-sales-advisor-744000155310788",
@@ -12290,13 +12522,13 @@
         }
       },
       "15:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-05T15:30:00+01:00",
         "startedAt": "2026-12-05T14:32:00.143Z",
-        "heartbeatAt": "2026-12-05T15:18:59.180Z",
+        "heartbeatAt": "2026-12-05T15:21:28.007Z",
         "delaySeconds": 120,
         "requiredSourcesTotal": 10,
-        "newJobs": 2,
+        "newJobs": 12,
         "indeedConnector": {
           "country": "IT",
           "location": "Montevarchi",
@@ -12448,7 +12680,7 @@
           ],
           "individualPages": 1
         },
-        "completedAt": "2026-12-05T14:35:20.454Z",
+        "completedAt": "2026-12-05T15:21:28.007Z",
         "sourceChecks": [
           {
             "name": "LinkedIn Jobs",
@@ -12771,7 +13003,7 @@
               "links": 749,
               "chars": 28764
             },
-            "published": 0
+            "published": 1
           },
           {
             "name": "Gi Group",
@@ -13476,7 +13708,7 @@
               "links": 99,
               "chars": 13456
             },
-            "published": 2
+            "published": 10
           },
           {
             "name": "Adecco Italia",
@@ -13633,7 +13865,7 @@
               "links": 44,
               "chars": 1757
             },
-            "published": 0
+            "published": 1
           },
           {
             "name": "Manpower Italia",
@@ -14341,11 +14573,21 @@
         "requiredSourcesChecked": 10,
         "newJobIds": [
           "indeed-3a7b404254eea2cf",
-          "indeed-5071cf813f2013af"
+          "indeed-5071cf813f2013af",
+          "indeed-cb3d675dfe418845",
+          "indeed-47b5a7649b460940",
+          "indeed-7a5086ce6b752f96",
+          "indeed-e84aaaad4edbf884",
+          "indeed-14a9625ec5049a63",
+          "indeed-b6905d48caa0d3b1",
+          "indeed-14dca60f791c6789",
+          "indeed-9086a51baa5934b0",
+          "adecco-7ef23ca2-ff78-448e-8a6e-4efd3f1234b3",
+          "randstad-a9106bbe-a4e9-483c-be63-0244c47e0351"
         ],
-        "verifiedNewJobs": 2,
-        "activeJobs": 309,
-        "notes": "Tutte le 21 keyword provate via Indeed IT a Montevarchi. Su LinkedIn accessi diretti limitati da HTTP 429; verificata scheda Eurospin. Diverse schede Openjobmetis prive di contenuto in accesso diretto. Escluse sedi generiche, inglese superiore ad A1 e posizioni già presenti. Retribuzione della posizione Cuoco/a Canu incongruente nella fonte.",
+        "verifiedNewJobs": 12,
+        "activeJobs": 320,
+        "notes": "Tutte le 21 keyword provate via Indeed IT a Montevarchi. Su LinkedIn accessi diretti limitati da HTTP 429; verificata scheda Eurospin. Diverse schede Openjobmetis prive di contenuto in accesso diretto. Escluse sedi generiche, inglese superiore ad A1 e posizioni già presenti. Retribuzione della posizione Cuoco/a Canu incongruente nella fonte. Recupero: 10 nuove e 1 riattivata dopo ripubblicazione.",
         "recoveryHistory": [
           {
             "status": "partial",
@@ -16407,10 +16649,10 @@
           }
         ],
         "recovery": {
-          "status": "running",
+          "status": "partial",
           "scheduledFor": "2026-12-05T15:30:00+01:00",
           "startedAt": "2026-12-05T15:17:34.162Z",
-          "heartbeatAt": "2026-12-05T15:18:59.180Z",
+          "heartbeatAt": "2026-12-05T15:21:28.007Z",
           "indeed": {
             "country": "IT",
             "location": "Arezzo",
@@ -16543,7 +16785,8 @@
                 "error": null
               }
             ],
-            "additionalPage": "https://it.indeed.com/jobs?q=banconista&l=Firenze&start=20"
+            "additionalPage": "https://it.indeed.com/jobs?q=banconista&l=Firenze&start=20",
+            "individualPages": 37
           },
           "linkedin": {
             "queries": [
@@ -16554,8 +16797,1250 @@
             ],
             "returnedLinks": 7,
             "additionalPage": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=gastronomia&location=Firenze&start=50",
-            "offset": 50
-          }
+            "offset": 50,
+            "individualPages": 4
+          },
+          "completedAt": "2026-12-05T15:21:28.007Z",
+          "delaySeconds": 2854,
+          "sourceChecks": [
+            {
+              "name": "LinkedIn Jobs",
+              "queries": [
+                "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte"
+              ],
+              "indexedLinks": 7,
+              "distinctSearchLinks": 7,
+              "pages": [
+                {
+                  "key": "r5detail_page0_2",
+                  "i": 0,
+                  "url": "https://it.linkedin.com/jobs/view/cameriere-a-di-sala-chef-de-rang-reggello-at-il-borro-toscana-4475956573",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-10-08T00:00:00.000Z",
+                    "2026-12-31T22:30:24.000Z"
+                  ],
+                  "links": 179,
+                  "chars": 18233
+                },
+                {
+                  "key": "r5detail_page0_1",
+                  "i": 0,
+                  "url": "https://it.linkedin.com/jobs/view/aiuto-cuoco-a-at-ddv-business-management-4447324024",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-08-05T00:45:13.000Z",
+                    "2027-01-03T23:59:26.000Z"
+                  ],
+                  "links": 183,
+                  "chars": 15156
+                },
+                {
+                  "key": "r5detail_page0_0",
+                  "i": 0,
+                  "url": "https://it.linkedin.com/jobs/view/commis-de-partie-stagione-2027-il-salviatino-cin-it048015a1aebuyj9b-at-il-salviatino-4495025830",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-26T00:00:00.000Z",
+                    "2026-12-26T16:37:08.000Z"
+                  ],
+                  "links": 96,
+                  "chars": 15514
+                },
+                {
+                  "key": "r5detail_web0_4",
+                  "i": 0,
+                  "url": "https://it.linkedin.com/jobs/view/addetto-addetta-gastronomia-at-ali-lavoro-4488314555",
+                  "attempts": 2,
+                  "error": "HTTP Error 404: Not Found",
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                },
+                {
+                  "key": "r5detail_web0_3",
+                  "i": 0,
+                  "url": "https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4496370881",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-30T18:18:22.000Z",
+                    "2026-12-30T18:18:22.000Z"
+                  ],
+                  "links": 182,
+                  "chars": 19428
+                },
+                {
+                  "key": "r5p0_3",
+                  "i": 0,
+                  "url": "https://it.linkedin.com/jobs/view/addetto-addetta-gastronomia-at-ali-lavoro-4488314555",
+                  "attempts": 2,
+                  "error": "HTTP Error 429: Too Many Requests",
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                },
+                {
+                  "key": "r5p0_2",
+                  "i": 0,
+                  "url": "https://it.linkedin.com/jobs/view/assistente-alle-vendite-at-adecco-4488213060",
+                  "attempts": 2,
+                  "error": "HTTP Error 429: Too Many Requests",
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                },
+                {
+                  "key": "r5p0_1",
+                  "i": 0,
+                  "url": "https://it.linkedin.com/jobs/view/%F0%9F%A7%80-formaggioteca-terroir-firenze-ricerca-addetto-a-al-servizio-in-sala-e-alla-vendita-di-formaggi-e-vini-at-formaggioteca-terroir-4481459941",
+                  "attempts": 2,
+                  "error": "HTTP Error 429: Too Many Requests",
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                },
+                {
+                  "key": "r5p0_0",
+                  "i": 0,
+                  "url": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=gastronomia&location=Firenze&start=50",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 20,
+                  "chars": 1475
+                }
+              ],
+              "individualPages": 4,
+              "pagination": "Pagina supplementare e schede individuali registrate negli URL. Copertura non esaustiva."
+            },
+            {
+              "name": "Randstad Italia",
+              "queries": [
+                "site:randstad.it/offerte-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:randstad.it/offerte-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:randstad.it/offerte-lavoro (confezionamento OR pelletteria OR operaio produzione) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:randstad.it/offerte-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte"
+              ],
+              "indexedLinks": 7,
+              "distinctSearchLinks": 7,
+              "pages": [
+                {
+                  "key": "r5detail_page1_2",
+                  "i": 1,
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-alla-ristorazione-mfnb_arezzo_5ae4d80c-1f4a-4e23-a3ba-46e3aeaf9122/",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-27T15:22:09+0000",
+                    "2026-12-12T23:00:00+0000"
+                  ],
+                  "links": 164,
+                  "chars": 12519
+                },
+                {
+                  "key": "r5detail_page1_1",
+                  "i": 1,
+                  "url": "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_arezzo_e07fce72-44ec-43df-ac4a-86a724bd020b/",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-30T07:52:20+0000",
+                    "2026-12-16T23:00:00+0000"
+                  ],
+                  "links": 167,
+                  "chars": 13590
+                },
+                {
+                  "key": "r5detail_page1_0",
+                  "i": 1,
+                  "url": "https://www.randstad.it/offerte-lavoro/pulimentatore_arezzo_a9106bbe-a4e9-483c-be63-0244c47e0351/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-12-04T11:36:12+0000",
+                    "2026-12-19T23:00:00+0000"
+                  ],
+                  "links": 168,
+                  "chars": 13593
+                },
+                {
+                  "key": "r5detail_web1_4",
+                  "i": 1,
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-alla-ristorazione-mfnb_arezzo_5ae4d80c-1f4a-4e23-a3ba-46e3aeaf9122/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-27T15:22:09+0000",
+                    "2026-12-12T23:00:00+0000"
+                  ],
+                  "links": 164,
+                  "chars": 12519
+                },
+                {
+                  "key": "r5detail_web1_0",
+                  "i": 1,
+                  "url": "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_figline-e-incisa-valdarno_be00d337-812e-4f3d-96aa-91f53cd42715/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-11T15:22:13+0000",
+                    "2027-01-01T23:00:00+0000"
+                  ],
+                  "links": 167,
+                  "chars": 14083
+                },
+                {
+                  "key": "r5p1_0",
+                  "i": 1,
+                  "url": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 769,
+                  "chars": 43628
+                }
+              ],
+              "individualPages": 4,
+              "pagination": "Pagina supplementare e schede individuali registrate negli URL. Copertura non esaustiva."
+            },
+            {
+              "name": "Gi Group",
+              "queries": [
+                "site:gigroup.it/offerte-lavoro-dettaglio (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:gigroup.it/offerte-lavoro-dettaglio (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:gigroup.it/offerte-lavoro-dettaglio (confezionamento OR pelletteria OR operaio produzione) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:gigroup.it/offerte-lavoro-dettaglio (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte"
+              ],
+              "indexedLinks": 8,
+              "distinctSearchLinks": 8,
+              "pages": [
+                {
+                  "key": "r5detail_page2_1",
+                  "i": 2,
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetti-e-alle-vendite-categoria-protetta-art-1-l-68-99-firenze/1411147/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "26/11/2026",
+                    "1970-04-01"
+                  ],
+                  "links": 172,
+                  "chars": 13202
+                },
+                {
+                  "key": "r5detail_page2_0",
+                  "i": 2,
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-hotel-5-facchino-patente-b/1411631/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "26/11/2026",
+                    "1970-04-01"
+                  ],
+                  "links": 173,
+                  "chars": 9944
+                },
+                {
+                  "key": "r5detail_web2_3",
+                  "i": 2,
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/reggello-firenze-addetti-e-confezionamento-farmaceutico/1400397/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "06/11/2026",
+                    "2026-09-09"
+                  ],
+                  "links": 174,
+                  "chars": 12317
+                },
+                {
+                  "key": "r5p2_0",
+                  "i": 2,
+                  "url": "https://www.gigroup.it/offerte-lavoro/toscana-re/?npage=6",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 457,
+                  "chars": 33555
+                }
+              ],
+              "individualPages": 3,
+              "pagination": "Pagina supplementare e schede individuali registrate negli URL. Copertura non esaustiva."
+            },
+            {
+              "name": "Indeed Italia",
+              "queries": [
+                "site:it.indeed.com/viewjob (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:it.indeed.com/viewjob (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:it.indeed.com/viewjob (confezionamento OR pelletteria OR operaio produzione) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:it.indeed.com/viewjob (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte"
+              ],
+              "indexedLinks": 7,
+              "distinctSearchLinks": 7,
+              "pages": [
+                {
+                  "key": "r5detail_page3_11",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=b793b544bb4869a9",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-19T03:24:35.021Z",
+                    "2027-04-04T14:19:40.399Z"
+                  ],
+                  "links": 39,
+                  "chars": 3718
+                },
+                {
+                  "key": "r5detail_page3_10",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=86918898363510d3",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-27T10:17:20.904Z",
+                    "2027-04-04T14:19:40.427Z"
+                  ],
+                  "links": 46,
+                  "chars": 2904
+                },
+                {
+                  "key": "r5detail_page3_9",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=e06bbd2a9c05bae1",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-18T20:05:34.701Z",
+                    "2027-04-04T14:19:40.416Z"
+                  ],
+                  "links": 37,
+                  "chars": 2359
+                },
+                {
+                  "key": "r5detail_page3_8",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=607073520c9b084f",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-09T10:12:17.025Z",
+                    "2027-04-04T14:19:40.391Z"
+                  ],
+                  "links": 35,
+                  "chars": 2550
+                },
+                {
+                  "key": "r5detail_page3_7",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=9086a51baa5934b0",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-26T07:05:25.05Z",
+                    "2027-04-04T14:19:40.419Z"
+                  ],
+                  "links": 46,
+                  "chars": 3129
+                },
+                {
+                  "key": "r5detail_page3_6",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=8aceff5d2cf2cb9f",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-12-01T16:56:17.182Z",
+                    "2027-04-04T14:19:36.282Z"
+                  ],
+                  "links": 46,
+                  "chars": 5245
+                },
+                {
+                  "key": "r5detail_page3_5",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=a1b2c3d4e5f67890",
+                  "attempts": 2,
+                  "error": "HTTP Error 404: Not Found",
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                },
+                {
+                  "key": "r5detail_page3_4",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=8719dd6691a844a8",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-05T13:30:53.261Z",
+                    "2027-04-04T14:19:36.372Z"
+                  ],
+                  "links": 39,
+                  "chars": 3191
+                },
+                {
+                  "key": "r5detail_page3_3",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=1cb6c2a4e9e4c8ed",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-16T18:46:41.958Z",
+                    "2027-04-04T14:19:36.406Z"
+                  ],
+                  "links": 38,
+                  "chars": 3873
+                },
+                {
+                  "key": "r5detail_page3_2",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=de96d2b5129838f3",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-18T11:18:13.795Z",
+                    "2027-04-04T14:19:36.386Z"
+                  ],
+                  "links": 46,
+                  "chars": 3564
+                },
+                {
+                  "key": "r5detail_page3_1",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=f9cbad923eea94a2",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-24T20:21:58.581Z",
+                    "2027-04-04T14:19:36.382Z"
+                  ],
+                  "links": 40,
+                  "chars": 3416
+                },
+                {
+                  "key": "r5detail_page3_0",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=95bcd71f63120430",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-13T17:38:29.567Z",
+                    "2027-04-04T14:19:36.379Z"
+                  ],
+                  "links": 38,
+                  "chars": 3431
+                },
+                {
+                  "key": "r5detail_web3_6",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=31ab441e5dc66c2f",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [],
+                  "links": 39,
+                  "chars": 3693
+                },
+                {
+                  "key": "r5detail_in45",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=a0afcef6e524dcac",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-10-06T09:39:21.523Z",
+                    "2027-04-04T14:19:28.39Z"
+                  ],
+                  "links": 36,
+                  "chars": 6835
+                },
+                {
+                  "key": "r5detail_in44",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=14dca60f791c6789",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-30T17:18:38.46Z",
+                    "2027-04-04T14:19:28.524Z"
+                  ],
+                  "links": 27,
+                  "chars": 2890
+                },
+                {
+                  "key": "r5detail_in43",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=0c9a512dd1838f87",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2025-12-04T16:07:32.35Z",
+                    "2027-04-04T14:19:28.513Z"
+                  ],
+                  "links": 40,
+                  "chars": 3531
+                },
+                {
+                  "key": "r5detail_in37",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=667437c096bf768d",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-12-01T11:30:03.146Z",
+                    "2027-04-04T14:19:28.523Z"
+                  ],
+                  "links": 37,
+                  "chars": 4280
+                },
+                {
+                  "key": "r5detail_in33",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=a2e69c4bdd8c27cd",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-27T08:36:05.004Z",
+                    "2027-04-04T14:19:28.385Z"
+                  ],
+                  "links": 36,
+                  "chars": 4397
+                },
+                {
+                  "key": "r5detail_in32",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=14a9625ec5049a63",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-10-15T21:13:41.598Z",
+                    "2027-04-04T14:19:28.357Z"
+                  ],
+                  "links": 37,
+                  "chars": 3228
+                },
+                {
+                  "key": "r5detail_in31",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=e84aaaad4edbf884",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-20T16:27:09.722Z",
+                    "2027-04-04T14:19:28.473Z"
+                  ],
+                  "links": 38,
+                  "chars": 4515
+                },
+                {
+                  "key": "r5detail_in30",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=7a5086ce6b752f96",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-20T10:31:12.153Z",
+                    "2027-04-04T14:19:28.447Z"
+                  ],
+                  "links": 38,
+                  "chars": 2477
+                },
+                {
+                  "key": "r5detail_in26",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=47b5a7649b460940",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-27T15:24:12.768Z",
+                    "2027-04-04T14:19:28.46Z"
+                  ],
+                  "links": 38,
+                  "chars": 2521
+                },
+                {
+                  "key": "r5detail_in25",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=b6905d48caa0d3b1",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-19T19:40:33.573Z",
+                    "2027-04-04T14:19:28.407Z"
+                  ],
+                  "links": 38,
+                  "chars": 5324
+                },
+                {
+                  "key": "r5detail_in24",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=7c2b05017211e9c0",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-04-10T12:43:27.757Z",
+                    "2027-04-04T14:19:28.446Z"
+                  ],
+                  "links": 33,
+                  "chars": 4832
+                },
+                {
+                  "key": "r5detail_in23",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=fb2df2a81acd82ab",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-04-10T12:44:22.579Z",
+                    "2027-04-04T14:19:28.477Z"
+                  ],
+                  "links": 33,
+                  "chars": 4825
+                },
+                {
+                  "key": "r5detail_in22",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=61c2f78d3a30663b",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-27T11:57:03.956Z",
+                    "2027-04-04T14:19:18.31Z"
+                  ],
+                  "links": 38,
+                  "chars": 4481
+                },
+                {
+                  "key": "r5detail_in20",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=85f70fcb6630abba",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-24T17:24:01.395Z",
+                    "2027-04-04T14:19:18.387Z"
+                  ],
+                  "links": 38,
+                  "chars": 5391
+                },
+                {
+                  "key": "r5detail_in17",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=621d80827787c8fd",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-04-10T12:39:31.448Z",
+                    "2027-04-04T14:19:18.396Z"
+                  ],
+                  "links": 33,
+                  "chars": 4774
+                },
+                {
+                  "key": "r5detail_in15",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=fe8874997153f807",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-04-10T13:14:15.486Z",
+                    "2027-04-04T14:19:18.378Z"
+                  ],
+                  "links": 33,
+                  "chars": 4429
+                },
+                {
+                  "key": "r5detail_in13",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=e9e2e08a37f3d565",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-04-10T12:41:40.256Z",
+                    "2027-04-04T14:19:18.329Z"
+                  ],
+                  "links": 33,
+                  "chars": 4871
+                },
+                {
+                  "key": "r5detail_in12",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=6f621bdb40d9ca09",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-02-28T05:06:52.322Z",
+                    "2027-04-04T14:19:18.4Z"
+                  ],
+                  "links": 33,
+                  "chars": 5224
+                },
+                {
+                  "key": "r5detail_in10",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=32dda0a755c4b2ed",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-23T09:29:40.985Z",
+                    "2027-04-04T14:19:18.297Z"
+                  ],
+                  "links": 38,
+                  "chars": 3192
+                },
+                {
+                  "key": "r5detail_in8",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=b3162eab0752e8f9",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-02-28T21:36:31.741Z",
+                    "2027-04-04T14:19:18.386Z"
+                  ],
+                  "links": 33,
+                  "chars": 4794
+                },
+                {
+                  "key": "r5detail_in6",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=a5a769bcf04befa2",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-05-11T21:12:59.158Z",
+                    "2027-04-04T14:19:18.414Z"
+                  ],
+                  "links": 40,
+                  "chars": 4121
+                },
+                {
+                  "key": "r5detail_in5",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=cb3d675dfe418845",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-12-04T20:01:44.39Z",
+                    "2027-04-04T14:19:18.293Z"
+                  ],
+                  "links": 39,
+                  "chars": 4178
+                },
+                {
+                  "key": "r5detail_in4",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=7ed69df5936950fe",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-12-02T20:01:42.237Z",
+                    "2027-04-04T14:19:18.279Z"
+                  ],
+                  "links": 40,
+                  "chars": 3764
+                },
+                {
+                  "key": "r5detail_in1",
+                  "i": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=55a95236521bbe0f",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-27T12:57:50.692Z",
+                    "2027-04-04T14:19:18.352Z"
+                  ],
+                  "links": 38,
+                  "chars": 4661
+                },
+                {
+                  "key": "r5p3_0",
+                  "i": 3,
+                  "url": "https://it.indeed.com/jobs?q=banconista&l=Firenze&start=20",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [],
+                  "links": 98,
+                  "chars": 10686
+                }
+              ],
+              "individualPages": 37,
+              "pagination": "Pagina supplementare e schede individuali registrate negli URL. Copertura non esaustiva."
+            },
+            {
+              "name": "Adecco Italia",
+              "queries": [
+                "site:adecco.com/it-it/cerca-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:adecco.com/it-it/cerca-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:adecco.com/it-it/cerca-lavoro (confezionamento OR pelletteria OR operaio produzione) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:adecco.com/it-it/cerca-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte"
+              ],
+              "indexedLinks": 6,
+              "distinctSearchLinks": 6,
+              "pages": [
+                {
+                  "key": "r5detail_web4_2",
+                  "i": 4,
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-18T16:37:13Z",
+                    "2026-12-31T23:59:59Z "
+                  ],
+                  "links": 45,
+                  "chars": 4213
+                },
+                {
+                  "key": "r5p4_0",
+                  "i": 4,
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro?location=Firenze&page=3",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 44,
+                  "chars": 1757
+                }
+              ],
+              "individualPages": 1,
+              "pagination": "Pagina supplementare e schede individuali registrate negli URL. Copertura non esaustiva."
+            },
+            {
+              "name": "Manpower Italia",
+              "queries": [
+                "site:manpower.it/it/annuncio-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:manpower.it/it/annuncio-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:manpower.it/it/annuncio-lavoro (confezionamento OR pelletteria OR operaio produzione) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:manpower.it/it/annuncio-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte"
+              ],
+              "indexedLinks": 6,
+              "distinctSearchLinks": 6,
+              "pages": [
+                {
+                  "key": "r5detail_web5_4",
+                  "i": 5,
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/food-e-beverage/produzione/addettie-al-confezionamento-alimentare/945781",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "20260518T194545",
+                    "20270401T215959Z"
+                  ],
+                  "links": 46,
+                  "chars": 4328
+                },
+                {
+                  "key": "r5p5_0",
+                  "i": 5,
+                  "url": "https://www.manpower.it/it/trova-lavoro?location=Firenze&page=3",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 95,
+                  "chars": 3751
+                }
+              ],
+              "individualPages": 1,
+              "pagination": "Pagina supplementare e schede individuali registrate negli URL. Copertura non esaustiva."
+            },
+            {
+              "name": "Synergie Italia",
+              "queries": [
+                "site:synergie-italia.it/candidato/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:synergie-italia.it/candidato/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:synergie-italia.it/candidato/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:synergie-italia.it/candidato/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte"
+              ],
+              "indexedLinks": 6,
+              "distinctSearchLinks": 6,
+              "pages": [
+                {
+                  "key": "r5detail_web6_0",
+                  "i": 6,
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-part-time-firenze-sud-364559",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-12",
+                    "2026-12-12T23:59"
+                  ],
+                  "links": 64,
+                  "chars": 4380
+                },
+                {
+                  "key": "r5p6_0",
+                  "i": 6,
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro?page=3",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 64,
+                  "chars": 2442
+                }
+              ],
+              "individualPages": 1,
+              "pagination": "Pagina supplementare e schede individuali registrate negli URL. Copertura non esaustiva."
+            },
+            {
+              "name": "Openjobmetis",
+              "queries": [
+                "site:openjobmetis.it/it/candidati/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:openjobmetis.it/it/candidati/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:openjobmetis.it/it/candidati/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:openjobmetis.it/it/candidati/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte"
+              ],
+              "indexedLinks": 7,
+              "distinctSearchLinks": 7,
+              "pages": [
+                {
+                  "key": "r5detail_web7_5",
+                  "i": 7,
+                  "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettie-alla-produzione-controllo-qualita-e-logistica-categorie-protette-l6899-143526",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                },
+                {
+                  "key": "r5detail_web7_4",
+                  "i": 7,
+                  "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettao-alla-smaltatura-e-controllo-qualita-settore-minuterie-metalliche-per-la-moda-143484",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                },
+                {
+                  "key": "r5detail_web7_3",
+                  "i": 7,
+                  "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-addettoa-al-controllo-merce-in-ingresso-138586",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 83
+                },
+                {
+                  "key": "r5p7_3",
+                  "i": 7,
+                  "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-vendite-firenze-centro-143446",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                },
+                {
+                  "key": "r5p7_2",
+                  "i": 7,
+                  "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-vendite-firenze-centro-134998",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                },
+                {
+                  "key": "r5p7_1",
+                  "i": 7,
+                  "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alle-vendite-settore-moda-lusso-142473",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                },
+                {
+                  "key": "r5p7_0",
+                  "i": 7,
+                  "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro?page=3",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 0,
+                  "chars": 0
+                }
+              ],
+              "individualPages": 0,
+              "pagination": "Pagina supplementare e schede individuali registrate negli URL. Copertura non esaustiva."
+            },
+            {
+              "name": "Michael Page Italia",
+              "queries": [
+                "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte"
+              ],
+              "indexedLinks": 8,
+              "distinctSearchLinks": 8,
+              "pages": [
+                {
+                  "key": "r5detail_web8_1",
+                  "i": 8,
+                  "url": "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139?ng-jn=job-detail&ng-src=other-users-applied&trk=public_post_comment-text",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [
+                    "2026-11-25"
+                  ],
+                  "links": 88,
+                  "chars": 10139
+                },
+                {
+                  "key": "r5p8_0",
+                  "i": 8,
+                  "url": "https://www.michaelpage.it/jobs/logistics?page=2",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "dates": [],
+                  "links": 103,
+                  "chars": 20384
+                }
+              ],
+              "individualPages": 1,
+              "pagination": "Pagina supplementare e schede individuali registrate negli URL. Copertura non esaustiva."
+            },
+            {
+              "name": "Lavoro per Te Toscana",
+              "queries": [
+                "site:lavoro.regione.toscana.it (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:lavoro.regione.toscana.it (confezionamento OR pelletteria OR operaio produzione) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte",
+                "site:lavoro.regione.toscana.it (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") 5 dicembre nuove offerte"
+              ],
+              "indexedLinks": 6,
+              "distinctSearchLinks": 6,
+              "pages": [
+                {
+                  "key": "r5detail_web9_1",
+                  "i": 9,
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI304625",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [],
+                  "links": 23,
+                  "chars": 4477
+                },
+                {
+                  "key": "r5p9_0",
+                  "i": 9,
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306129",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "dates": [],
+                  "links": 23,
+                  "chars": 4535
+                }
+              ],
+              "individualPages": 2,
+              "pagination": "Pagina supplementare e schede individuali registrate negli URL. Copertura non esaustiva."
+            }
+          ],
+          "sourcesAttempted": [
+            "LinkedIn Jobs",
+            "Randstad Italia",
+            "Gi Group",
+            "Indeed Italia",
+            "Adecco Italia",
+            "Manpower Italia",
+            "Synergie Italia",
+            "Openjobmetis",
+            "Michael Page Italia",
+            "Lavoro per Te Toscana"
+          ],
+          "sourcesChecked": [
+            "LinkedIn Jobs",
+            "Randstad Italia",
+            "Gi Group",
+            "Indeed Italia",
+            "Adecco Italia",
+            "Manpower Italia",
+            "Synergie Italia",
+            "Michael Page Italia",
+            "Lavoro per Te Toscana"
+          ],
+          "sourcesUnavailable": [
+            "Openjobmetis"
+          ],
+          "requiredSourcesTotal": 10,
+          "requiredSourcesChecked": 9,
+          "newJobIds": [
+            "indeed-cb3d675dfe418845",
+            "indeed-47b5a7649b460940",
+            "indeed-7a5086ce6b752f96",
+            "indeed-e84aaaad4edbf884",
+            "indeed-14a9625ec5049a63",
+            "indeed-b6905d48caa0d3b1",
+            "indeed-14dca60f791c6789",
+            "indeed-9086a51baa5934b0",
+            "adecco-7ef23ca2-ff78-448e-8a6e-4efd3f1234b3",
+            "randstad-a9106bbe-a4e9-483c-be63-0244c47e0351"
+          ],
+          "newJobs": 10,
+          "verifiedNewJobs": 10,
+          "activeJobs": 320,
+          "reactivatedJobIds": [
+            "profumerie-jolie-arezzo-sales-assistant-8ca29ed3824ac28f"
+          ],
+          "notes": "Indeed offset 20 e connettore IT ad Arezzo; LinkedIn offset 50. Accesso Openjobmetis con pagine vuote o blocco Incapsula. Esclusi annunci a Badia al Pino, Poggibonsi, Capraia e Limite, con sede multipla fuori area o con inglese avanzato. Paginazione non esaurita."
         }
       }
     },
