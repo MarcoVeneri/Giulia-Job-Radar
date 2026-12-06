@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:53:09.064149+01:00",
+  "generatedAt": "2026-12-06T23:22:59.575031+01:00",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -10295,6 +10295,41 @@
           ]
         },
         "employerRecoveryKey": "2026-12-06/09:30"
+      },
+      "15:30": {
+        "startedAt": "2026-12-06T23:22:14.997086+01:00",
+        "status": "partial",
+        "newJobs": null,
+        "sourcesChecked": [
+          "LinkedIn Jobs",
+          "Randstad Italia",
+          "Gi Group",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia"
+        ],
+        "errors": {
+          "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+          "Openjobmetis": "HTTP Error 404: Not Found; HTTP Error 404: Not Found",
+          "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+        },
+        "entriesRead": {
+          "LinkedIn Jobs": 1,
+          "Randstad Italia": 4,
+          "Gi Group": 1,
+          "Adecco Italia": 3,
+          "Manpower Italia": 4,
+          "Synergie Italia": 4
+        },
+        "completedAt": "2026-12-06T23:22:59.575031+01:00",
+        "verifiedNewJobs": 0,
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 6,
+        "activeJobs": 320,
+        "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale.",
+        "scheduledFor": "2026-12-06T15:30:00+01:00",
+        "previousAttempt": null
       }
     },
     "history": {
@@ -27392,10 +27427,36 @@
       },
       "2026-12-06/15:30": {
         "startedAt": "2026-12-06T23:22:14.997086+01:00",
-        "status": "running",
+        "status": "partial",
         "newJobs": null,
-        "sourcesChecked": [],
-        "errors": {}
+        "sourcesChecked": [
+          "LinkedIn Jobs",
+          "Randstad Italia",
+          "Gi Group",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia"
+        ],
+        "errors": {
+          "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+          "Openjobmetis": "HTTP Error 404: Not Found; HTTP Error 404: Not Found",
+          "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+        },
+        "entriesRead": {
+          "LinkedIn Jobs": 1,
+          "Randstad Italia": 4,
+          "Gi Group": 1,
+          "Adecco Italia": 3,
+          "Manpower Italia": 4,
+          "Synergie Italia": 4
+        },
+        "completedAt": "2026-12-06T23:22:59.575031+01:00",
+        "verifiedNewJobs": 0,
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 6,
+        "activeJobs": 320,
+        "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale."
       }
     }
   }
