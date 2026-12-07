@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:22:59.575031+01:00",
+  "generatedAt": "2026-12-07T23:51:24.925081+01:00",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -10120,215 +10120,39 @@
     }
   ],
   "audit": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "runs": {
       "09:30": {
-        "status": "running",
-        "scheduledFor": "2026-12-06T09:30:00+01:00",
-        "startedAt": "2026-12-06T08:30:17.113Z",
-        "heartbeatAt": "2026-12-06T08:31:27.221Z",
-        "delaySeconds": 17,
-        "requiredSourcesTotal": 10,
-        "newJobs": null,
-        "indeedConnector": {
-          "country": "IT",
-          "location": "Firenze",
-          "radiusMiles": 3,
-          "queries": [
-            {
-              "query": "addetto vendita",
-              "resultsReturned": 10,
-              "totalAvailable": 123,
-              "error": null
-            },
-            {
-              "query": "commessa",
-              "resultsReturned": 10,
-              "totalAvailable": 107,
-              "error": null
-            },
-            {
-              "query": "cassiere",
-              "resultsReturned": 5,
-              "totalAvailable": 8,
-              "error": null
-            },
-            {
-              "query": "supermercato",
-              "resultsReturned": 10,
-              "totalAvailable": 41,
-              "error": null
-            },
-            {
-              "query": "GDO",
-              "resultsReturned": 10,
-              "totalAvailable": 41,
-              "error": null
-            },
-            {
-              "query": "alimentari",
-              "resultsReturned": 10,
-              "totalAvailable": 58,
-              "error": null
-            },
-            {
-              "query": "surgelati",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "banco gastronomia",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "barista",
-              "resultsReturned": 10,
-              "totalAvailable": 43,
-              "error": null
-            },
-            {
-              "query": "banconista",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "ristorazione",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "addetto mensa",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "porzionamento pasti",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "distribuzione pasti",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "confezionamento",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "pelletteria",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "operaio produzione",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "magazziniere",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "ricevimento merci",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "smistamento merci",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            },
-            {
-              "query": "servizi operativi",
-              "resultsReturned": null,
-              "totalAvailable": null,
-              "error": "rate_limit_exceeded"
-            }
-          ]
-        },
-        "linkedinProbe": {
-          "queries": [
-            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) offerte dicembre 2026",
-            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") offerte dicembre 2026"
-          ],
-          "returnedLinks": 35,
-          "pages": [
-            {
-              "url": "https://it.linkedin.com/jobs/view/addetti-e-vendita-personale-punto-vendita-di-figline-e-incisa-valdarno-fi-at-eurospin-4493842734",
-              "result": "ADDETTI/E VENDITA - Personale Punto Vendita di FIGLINE E INCISA VALDARNO (FI) presso Eurospin — Figline e Incisa Valdarno | LinkedIn Lavoro (https://it.linkedin.com/jobs/view/addetti-e-vendita-personale-punto-vendita-di-figline-e-incisa-valdarno-fi-at-eurospin-4493842734)"
-            },
-            {
-              "url": "https://it.linkedin.com/jobs/view/assistente-alle-vendite-at-adecco-4488213060",
-              "result": "Assistente alle vendite presso Adecco — Firenze | LinkedIn Lavoro (https://it.linkedin.com/jobs/view/assistente-alle-vendite-at-adecco-4488213060)"
-            },
-            {
-              "url": "https://it.linkedin.com/jobs/view/addetto-addetta-gastronomia-at-ali-lavoro-4488314555",
-              "result": "Internal Error ()"
-            }
-          ]
-        },
-        "employerRecoveryKey": "2026-12-06/09:30"
-      },
-      "15:30": {
-        "startedAt": "2026-12-06T23:22:14.997086+01:00",
+        "startedAt": "2026-12-07T23:50:44.930498+01:00",
         "status": "partial",
         "newJobs": null,
         "sourcesChecked": [
-          "LinkedIn Jobs",
           "Randstad Italia",
-          "Gi Group",
           "Adecco Italia",
           "Manpower Italia",
           "Synergie Italia"
         ],
         "errors": {
+          "LinkedIn Jobs": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests",
+          "Gi Group": "Nessuna scheda individuale verificata; usare la ricerca principale",
           "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
-          "Openjobmetis": "HTTP Error 404: Not Found; HTTP Error 404: Not Found",
+          "Openjobmetis": "Nessuna scheda individuale verificata; usare la ricerca principale",
           "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
           "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
         },
         "entriesRead": {
-          "LinkedIn Jobs": 1,
           "Randstad Italia": 4,
-          "Gi Group": 1,
           "Adecco Italia": 3,
           "Manpower Italia": 4,
           "Synergie Italia": 4
         },
-        "completedAt": "2026-12-06T23:22:59.575031+01:00",
+        "completedAt": "2026-12-07T23:51:24.925081+01:00",
         "verifiedNewJobs": 0,
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 6,
+        "requiredSourcesChecked": 4,
         "activeJobs": 320,
         "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale.",
-        "scheduledFor": "2026-12-06T15:30:00+01:00",
+        "scheduledFor": "2026-12-07T09:30:00+01:00",
         "previousAttempt": null
       }
     },
@@ -26910,6 +26734,217 @@
           },
           "employerRecoveryKey": "2026-12-05/15:30"
         }
+      },
+      "2026-12-06": {
+        "09:30": {
+          "status": "running",
+          "scheduledFor": "2026-12-06T09:30:00+01:00",
+          "startedAt": "2026-12-06T08:30:17.113Z",
+          "heartbeatAt": "2026-12-06T08:31:27.221Z",
+          "delaySeconds": 17,
+          "requiredSourcesTotal": 10,
+          "newJobs": null,
+          "indeedConnector": {
+            "country": "IT",
+            "location": "Firenze",
+            "radiusMiles": 3,
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "resultsReturned": 10,
+                "totalAvailable": 123,
+                "error": null
+              },
+              {
+                "query": "commessa",
+                "resultsReturned": 10,
+                "totalAvailable": 107,
+                "error": null
+              },
+              {
+                "query": "cassiere",
+                "resultsReturned": 5,
+                "totalAvailable": 8,
+                "error": null
+              },
+              {
+                "query": "supermercato",
+                "resultsReturned": 10,
+                "totalAvailable": 41,
+                "error": null
+              },
+              {
+                "query": "GDO",
+                "resultsReturned": 10,
+                "totalAvailable": 41,
+                "error": null
+              },
+              {
+                "query": "alimentari",
+                "resultsReturned": 10,
+                "totalAvailable": 58,
+                "error": null
+              },
+              {
+                "query": "surgelati",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "banco gastronomia",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "barista",
+                "resultsReturned": 10,
+                "totalAvailable": 43,
+                "error": null
+              },
+              {
+                "query": "banconista",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "ristorazione",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "addetto mensa",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "porzionamento pasti",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "distribuzione pasti",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "confezionamento",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "pelletteria",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "operaio produzione",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "magazziniere",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "ricevimento merci",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "smistamento merci",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              },
+              {
+                "query": "servizi operativi",
+                "resultsReturned": null,
+                "totalAvailable": null,
+                "error": "rate_limit_exceeded"
+              }
+            ]
+          },
+          "linkedinProbe": {
+            "queries": [
+              "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Figline e Incisa Valdarno\" OR Reggello OR Rignano OR \"San Giovanni Valdarno\" OR Montevarchi) offerte dicembre 2026",
+              "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (\"Terranuova Bracciolini\" OR Cavriglia OR Bucine OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\") offerte dicembre 2026"
+            ],
+            "returnedLinks": 35,
+            "pages": [
+              {
+                "url": "https://it.linkedin.com/jobs/view/addetti-e-vendita-personale-punto-vendita-di-figline-e-incisa-valdarno-fi-at-eurospin-4493842734",
+                "result": "ADDETTI/E VENDITA - Personale Punto Vendita di FIGLINE E INCISA VALDARNO (FI) presso Eurospin — Figline e Incisa Valdarno | LinkedIn Lavoro (https://it.linkedin.com/jobs/view/addetti-e-vendita-personale-punto-vendita-di-figline-e-incisa-valdarno-fi-at-eurospin-4493842734)"
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/assistente-alle-vendite-at-adecco-4488213060",
+                "result": "Assistente alle vendite presso Adecco — Firenze | LinkedIn Lavoro (https://it.linkedin.com/jobs/view/assistente-alle-vendite-at-adecco-4488213060)"
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/addetto-addetta-gastronomia-at-ali-lavoro-4488314555",
+                "result": "Internal Error ()"
+              }
+            ]
+          },
+          "employerRecoveryKey": "2026-12-06/09:30"
+        },
+        "15:30": {
+          "startedAt": "2026-12-06T23:22:14.997086+01:00",
+          "status": "partial",
+          "newJobs": null,
+          "sourcesChecked": [
+            "LinkedIn Jobs",
+            "Randstad Italia",
+            "Gi Group",
+            "Adecco Italia",
+            "Manpower Italia",
+            "Synergie Italia"
+          ],
+          "errors": {
+            "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+            "Openjobmetis": "HTTP Error 404: Not Found; HTTP Error 404: Not Found",
+            "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+            "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+          },
+          "entriesRead": {
+            "LinkedIn Jobs": 1,
+            "Randstad Italia": 4,
+            "Gi Group": 1,
+            "Adecco Italia": 3,
+            "Manpower Italia": 4,
+            "Synergie Italia": 4
+          },
+          "completedAt": "2026-12-06T23:22:59.575031+01:00",
+          "verifiedNewJobs": 0,
+          "requiredSourcesTotal": 10,
+          "requiredSourcesChecked": 6,
+          "activeJobs": 320,
+          "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale.",
+          "scheduledFor": "2026-12-06T15:30:00+01:00",
+          "previousAttempt": null
+        }
       }
     },
     "manualRecovery": {
@@ -27460,10 +27495,34 @@
       },
       "2026-12-07/09:30": {
         "startedAt": "2026-12-07T23:50:44.930498+01:00",
-        "status": "running",
+        "status": "partial",
         "newJobs": null,
-        "sourcesChecked": [],
-        "errors": {}
+        "sourcesChecked": [
+          "Randstad Italia",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia"
+        ],
+        "errors": {
+          "LinkedIn Jobs": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests",
+          "Gi Group": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+          "Openjobmetis": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+        },
+        "entriesRead": {
+          "Randstad Italia": 4,
+          "Adecco Italia": 3,
+          "Manpower Italia": 4,
+          "Synergie Italia": 4
+        },
+        "completedAt": "2026-12-07T23:51:24.925081+01:00",
+        "verifiedNewJobs": 0,
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 4,
+        "activeJobs": 320,
+        "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale."
       }
     }
   }
