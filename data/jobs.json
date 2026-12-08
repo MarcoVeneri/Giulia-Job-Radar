@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:22:52.422042+01:00",
+  "generatedAt": "2026-12-08T22:22:48.746077+01:00",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -10120,72 +10120,40 @@
     }
   ],
   "audit": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "runs": {
       "09:30": {
-        "startedAt": "2026-12-07T23:50:44.930498+01:00",
+        "startedAt": "2026-12-08T22:21:51.876664+01:00",
         "status": "partial",
         "newJobs": null,
         "sourcesChecked": [
+          "LinkedIn Jobs",
           "Randstad Italia",
           "Adecco Italia",
           "Manpower Italia",
           "Synergie Italia"
         ],
         "errors": {
-          "LinkedIn Jobs": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests",
           "Gi Group": "Nessuna scheda individuale verificata; usare la ricerca principale",
           "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
-          "Openjobmetis": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Openjobmetis": "HTTP Error 404: Not Found; HTTP Error 404: Not Found",
           "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
           "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
         },
         "entriesRead": {
+          "LinkedIn Jobs": 1,
           "Randstad Italia": 4,
           "Adecco Italia": 3,
           "Manpower Italia": 4,
           "Synergie Italia": 4
         },
-        "completedAt": "2026-12-07T23:51:24.925081+01:00",
+        "completedAt": "2026-12-08T22:22:48.746077+01:00",
         "verifiedNewJobs": 0,
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 4,
+        "requiredSourcesChecked": 5,
         "activeJobs": 320,
         "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale.",
-        "scheduledFor": "2026-12-07T09:30:00+01:00",
-        "previousAttempt": null
-      },
-      "15:30": {
-        "startedAt": "2026-12-08T05:21:59.937961+01:00",
-        "status": "partial",
-        "newJobs": null,
-        "sourcesChecked": [
-          "Randstad Italia",
-          "Adecco Italia",
-          "Manpower Italia",
-          "Synergie Italia"
-        ],
-        "errors": {
-          "LinkedIn Jobs": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests",
-          "Gi Group": "Nessuna scheda individuale verificata; usare la ricerca principale",
-          "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
-          "Openjobmetis": "Nessuna scheda individuale verificata; usare la ricerca principale",
-          "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
-          "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
-        },
-        "entriesRead": {
-          "Randstad Italia": 4,
-          "Adecco Italia": 2,
-          "Manpower Italia": 4,
-          "Synergie Italia": 4
-        },
-        "completedAt": "2026-12-08T05:22:52.422042+01:00",
-        "verifiedNewJobs": 0,
-        "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 4,
-        "activeJobs": 320,
-        "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale.",
-        "scheduledFor": "2026-12-07T15:30:00+01:00",
+        "scheduledFor": "2026-12-08T09:30:00+01:00",
         "previousAttempt": null
       }
     },
@@ -26978,6 +26946,74 @@
           "scheduledFor": "2026-12-06T15:30:00+01:00",
           "previousAttempt": null
         }
+      },
+      "2026-12-07": {
+        "09:30": {
+          "startedAt": "2026-12-07T23:50:44.930498+01:00",
+          "status": "partial",
+          "newJobs": null,
+          "sourcesChecked": [
+            "Randstad Italia",
+            "Adecco Italia",
+            "Manpower Italia",
+            "Synergie Italia"
+          ],
+          "errors": {
+            "LinkedIn Jobs": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests",
+            "Gi Group": "Nessuna scheda individuale verificata; usare la ricerca principale",
+            "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+            "Openjobmetis": "Nessuna scheda individuale verificata; usare la ricerca principale",
+            "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+            "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+          },
+          "entriesRead": {
+            "Randstad Italia": 4,
+            "Adecco Italia": 3,
+            "Manpower Italia": 4,
+            "Synergie Italia": 4
+          },
+          "completedAt": "2026-12-07T23:51:24.925081+01:00",
+          "verifiedNewJobs": 0,
+          "requiredSourcesTotal": 10,
+          "requiredSourcesChecked": 4,
+          "activeJobs": 320,
+          "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale.",
+          "scheduledFor": "2026-12-07T09:30:00+01:00",
+          "previousAttempt": null
+        },
+        "15:30": {
+          "startedAt": "2026-12-08T05:21:59.937961+01:00",
+          "status": "partial",
+          "newJobs": null,
+          "sourcesChecked": [
+            "Randstad Italia",
+            "Adecco Italia",
+            "Manpower Italia",
+            "Synergie Italia"
+          ],
+          "errors": {
+            "LinkedIn Jobs": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests",
+            "Gi Group": "Nessuna scheda individuale verificata; usare la ricerca principale",
+            "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+            "Openjobmetis": "Nessuna scheda individuale verificata; usare la ricerca principale",
+            "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+            "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+          },
+          "entriesRead": {
+            "Randstad Italia": 4,
+            "Adecco Italia": 2,
+            "Manpower Italia": 4,
+            "Synergie Italia": 4
+          },
+          "completedAt": "2026-12-08T05:22:52.422042+01:00",
+          "verifiedNewJobs": 0,
+          "requiredSourcesTotal": 10,
+          "requiredSourcesChecked": 4,
+          "activeJobs": 320,
+          "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale.",
+          "scheduledFor": "2026-12-07T15:30:00+01:00",
+          "previousAttempt": null
+        }
       }
     },
     "manualRecovery": {
@@ -27590,10 +27626,35 @@
       },
       "2026-12-08/09:30": {
         "startedAt": "2026-12-08T22:21:51.876664+01:00",
-        "status": "running",
+        "status": "partial",
         "newJobs": null,
-        "sourcesChecked": [],
-        "errors": {}
+        "sourcesChecked": [
+          "LinkedIn Jobs",
+          "Randstad Italia",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia"
+        ],
+        "errors": {
+          "Gi Group": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+          "Openjobmetis": "HTTP Error 404: Not Found; HTTP Error 404: Not Found",
+          "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+        },
+        "entriesRead": {
+          "LinkedIn Jobs": 1,
+          "Randstad Italia": 4,
+          "Adecco Italia": 3,
+          "Manpower Italia": 4,
+          "Synergie Italia": 4
+        },
+        "completedAt": "2026-12-08T22:22:48.746077+01:00",
+        "verifiedNewJobs": 0,
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 5,
+        "activeJobs": 320,
+        "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale."
       }
     }
   }
