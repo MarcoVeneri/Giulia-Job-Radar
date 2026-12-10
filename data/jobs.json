@@ -1,7 +1,145 @@
 {
-  "generatedAt": "2026-12-10T14:37:05.931Z",
+  "generatedAt": "2026-12-10T15:22:05.519Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "openjobmetis-144143",
+      "date": "2026-12-10",
+      "title": "Addetto/a magazzino e confezionamento – Levane",
+      "company": "Azienda alimentare tramite Openjobmetis",
+      "location": "Montevarchi (Levane)",
+      "category": "Magazzino",
+      "contract": "Somministrazione a tempo determinato, tempo pieno",
+      "salary": "22.000–25.000 € lordi annui",
+      "summary": "Movimentazione merce, preparazione spedizioni e confezionamento automatico. Dal lunedì al venerdì. Richiesti esperienza e patentino del muletto valido.",
+      "score": 8,
+      "source": "Openjobmetis",
+      "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-magazzino-144143",
+      "originalUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-magazzino-144143",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda verificata. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-10T15:22:05.519Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "randstad-8b53d301-a61d-4ac2-bf74-0bb1d3a22c07",
+      "date": "2026-11-02",
+      "title": "Addetto/a alla sterilizzazione di strumenti ospedalieri",
+      "company": "Struttura sanitaria tramite Randstad Healthcare",
+      "location": "Arezzo",
+      "category": "Servizi",
+      "contract": "Tempo determinato, part-time 30 ore",
+      "salary": "18.000–22.000 € lordi annui indicati",
+      "summary": "Sanificazione e sterilizzazione degli strumenti. Esperienza non richiesta. Turni fra le 7 e le 22, con reperibilità notturna.",
+      "score": 8,
+      "source": "Randstad Italia",
+      "url": "https://www.randstad.it/offerte-lavoro/addetto-alla-sterilizzazione-fmnb_arezzo_8b53d301-a61d-4ac2-bf74-0bb1d3a22c07/",
+      "originalUrl": "https://www.randstad.it/offerte-lavoro/addetto-alla-sterilizzazione-fmnb_arezzo_8b53d301-a61d-4ac2-bf74-0bb1d3a22c07/",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale verificata il 10 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-10T15:22:05.519Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-c443df91df1bec83",
+      "date": "2026-07-21",
+      "title": "Cameriere/a di sala – 1950 American Diner",
+      "company": "1950 American Diner",
+      "location": "Figline e Incisa Valdarno",
+      "category": "Ristorazione",
+      "contract": "Part-time",
+      "salary": "700–1.500 €/mese",
+      "summary": "Servizio in sala e contatto con la clientela. Richiesti mezzo proprio, disponibilità nei weekend e conoscenza di una lingua straniera. Livello linguistico non specificato.",
+      "score": 7,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=c443df91df1bec83",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=c443df91df1bec83",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale verificata il 10 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-10T15:22:05.519Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-965bf258ea459b56",
+      "date": "2026-12-09",
+      "title": "Addetto/a alle pulizie di negozio – Alfiero Bianchi",
+      "company": "Appia service srl",
+      "location": "Figline e Incisa Valdarno",
+      "category": "Servizi",
+      "contract": "Non indicato",
+      "salary": "Da verificare: intervallo pubblicato 1–100 €/mese",
+      "summary": "Pulizie in un negozio di abbigliamento al parco commerciale Alfiero Bianchi, a Lagaccioni. Richiesta esperienza.",
+      "score": 8,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=965bf258ea459b56",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=965bf258ea459b56",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale verificata il 10 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-10T15:22:05.519Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-4600d62796956340",
+      "date": "2026-12-08",
+      "title": "Addetto/a alla lavorazione di accessori in pelle",
+      "company": "Atheljo",
+      "location": "Figline e Incisa Valdarno",
+      "category": "Produzione",
+      "contract": "Tempo pieno, tempo determinato",
+      "salary": "1.000–1.200 €/mese",
+      "summary": "Fasciatura, masticiatura e assemblaggio di accessori in pelle. Richieste buona manualità, precisione e familiarità con tessuti e pellami.",
+      "score": 9,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=4600d62796956340",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=4600d62796956340",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale verificata il 10 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-10T15:22:05.519Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-2726e899ab82c099",
+      "date": "2026-11-19",
+      "title": "Lavapiatti e supporto alla cucina",
+      "company": "Osteria Vinicolo",
+      "location": "Figline e Incisa Valdarno",
+      "category": "Ristorazione",
+      "contract": "Contratto regolare, orario non indicato",
+      "salary": "Fino a 1.300 €/mese",
+      "summary": "Lavaggio di stoviglie e pentole, riordino della cucina e supporto alla squadra. Esperienza gradita, anche al primo impiego.",
+      "score": 9,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=2726e899ab82c099",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=2726e899ab82c099",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda individuale verificata il 10 dicembre 2026."
+      ],
+      "firstSeenAt": "2026-12-10T15:22:05.519Z",
+      "firstSeenRun": "15:30"
+    },
     {
       "id": "indeed-32dda0a755c4b2ed",
       "date": "2026-11-23",
@@ -14552,10 +14690,10 @@
       "15:30": {
         "scheduledFor": "2026-12-10T15:30:00+01:00",
         "startedAt": "2026-12-10T14:33:08.283Z",
-        "heartbeatAt": "2026-12-10T15:20:21.372Z",
-        "status": "running",
+        "heartbeatAt": "2026-12-10T15:22:05.519Z",
+        "status": "partial",
         "delaySeconds": 188,
-        "newJobs": 10,
+        "newJobs": 16,
         "requiredSourcesTotal": 10,
         "indeedConnector": {
           "location": "Arezzo",
@@ -14824,7 +14962,9 @@
                 "total": 42,
                 "error": null
               }
-            ]
+            ],
+            "verifiedIndividualPages": 19,
+            "published": 4
           }
         },
         "linkedinProbe": {
@@ -14867,10 +15007,11 @@
           ],
           "recovery": {
             "page": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=addetto%20mensa&location=Firenze&start=75",
-            "status": "verifica paginazione in corso"
+            "individualPages": 6,
+            "published": 0
           }
         },
-        "completedAt": "2026-12-10T14:37:05.931Z",
+        "completedAt": "2026-12-10T15:22:05.519Z",
         "sourceChecks": [
           {
             "name": "LinkedIn Jobs",
@@ -14891,7 +15032,7 @@
             ],
             "resultsReturned": 35,
             "distinctSearchLinks": 35,
-            "individualPages": 8,
+            "individualPages": 14,
             "individualUrls": [
               "https://it.linkedin.com/jobs/view/sales-assistant-motoabbigliamento-firenze-categoria-protetta-art-18-comma-2-l-68-99-at-motoabbigliamento-4468058319",
               "https://it.linkedin.com/jobs/view/addetto-addetta-al-montaggio-meccanico-settore-packaging-at-archimede-agenzia-per-il-lavoro-filiale-di-udine-4496517616",
@@ -14900,7 +15041,13 @@
               "https://it.linkedin.com/jobs/view/operatore-operatrice-macchinista-per-linee-di-produzione-integratori-alimentari-dispositivi-medici-e-confezionamento-at-aboca-4380473845",
               "https://it.linkedin.com/jobs/view/stockroom-assistants-ft-pt-firenze-campi-bisenzio-at-mango-4461762991",
               "https://it.linkedin.com/jobs/view/magazziniere-at-castelfalfi-4496322564",
-              "https://it.linkedin.com/jobs/view/addetto-a-vendite-firenze-nino-friends-italy-at-nino-and-friends-4480478692"
+              "https://it.linkedin.com/jobs/view/addetto-a-vendite-firenze-nino-friends-italy-at-nino-and-friends-4480478692",
+              "https://it.linkedin.com/jobs/view/tecnico-manutentore-elettromeccanico-at-beumer-group-4486516023",
+              "https://it.linkedin.com/jobs/view/impiegata-back-office-at-birindelli-co-s-r-l-gruppo-gmg-spa-4449424276",
+              "https://it.linkedin.com/jobs/view/addetto-a-ristorazione-self-service-at-asmana-wellness-world-firenze-4133025987",
+              "https://it.linkedin.com/jobs/view/global-head-of-it-at-abb-e-mobility-4484137931",
+              "https://it.linkedin.com/jobs/view/barbieri-per-i-paesi-nordici-at-eutalents-4429613261",
+              "https://it.linkedin.com/jobs/view/senior-sap-functional-analyst-finance-accounts-cash-treasury-at-abb-e-mobility-4429028879"
             ],
             "pages": [
               {
@@ -15176,7 +15323,97 @@
               "HTTP Error 404: Not Found",
               "HTTP Error 429: Too Many Requests"
             ],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=addetto%20mensa&location=Firenze&start=75",
+              "resolvedUrl": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=addetto%20mensa&location=Firenze&start=75",
+              "pageAttempts": 1,
+              "error": null,
+              "additionalLinks": 10,
+              "limit": 30,
+              "details": [
+                {
+                  "url": "https://it.linkedin.com/jobs/view/tecnico-manutentore-elettromeccanico-at-beumer-group-4486516023",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-25"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/impiegata-back-office-at-birindelli-co-s-r-l-gruppo-gmg-spa-4449424276",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-08-05"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/addetto-a-ristorazione-self-service-at-asmana-wellness-world-firenze-4133025987",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2025-01-23"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/operatore-officine-interne-at-marchesini-group-4492498445",
+                  "attempts": 2,
+                  "error": "HTTP Error 429: Too Many Requests",
+                  "individual": false,
+                  "closed": false,
+                  "date": ""
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/recruiting-day-personale-di-sala-bar-e-cucina-%E2%80%93-angel-roofbar-dining-at-angel-roofbar-dining-4496117804",
+                  "attempts": 2,
+                  "error": "HTTP Error 429: Too Many Requests",
+                  "individual": false,
+                  "closed": false,
+                  "date": ""
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/infastructure-sales-manager-italy-at-imerys-4438201353",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "date": ""
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/executive-director-custodi-public-affairs-strategy-partnerships-at-our-common-home-4473372887",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": false,
+                  "closed": false,
+                  "date": ""
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/global-head-of-it-at-abb-e-mobility-4484137931",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-19"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/barbieri-per-i-paesi-nordici-at-eutalents-4429613261",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-06-19"
+                },
+                {
+                  "url": "https://it.linkedin.com/jobs/view/senior-sap-functional-analyst-finance-accounts-cash-treasury-at-abb-e-mobility-4429028879",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-19"
+                }
+              ]
+            }
           },
           {
             "name": "Randstad Italia",
@@ -15197,7 +15434,7 @@
             ],
             "resultsReturned": 34,
             "distinctSearchLinks": 34,
-            "individualPages": 17,
+            "individualPages": 35,
             "individualUrls": [
               "https://www.randstad.it/offerte-lavoro/cuoco-mfnb_arezzo_4fc285a3-cc54-4c57-8f53-8b510f420a9a/",
               "https://www.randstad.it/offerte-lavoro/autista-magazziniere-mfnb_arezzo_4d6be4db-0ff3-479e-84cf-466b639ef407/",
@@ -15215,7 +15452,25 @@
               "https://www.randstad.it/offerte-lavoro/operaio-di-produzione-settore-chimicolegge-6899invalidita-civile-mfnb_firenze_21dc3c58-d256-4784-b34d-0c94e223df8a/",
               "https://www.randstad.it/offerte-lavoro/macchinista-di-produzione-pelletteria-borse_scandicci_48f98cab-fdcf-4a48-8f07-f1d1e7c199de/",
               "https://www.randstad.it/offerte-lavoro/addetto-alla-ristorazione-mfnb_arezzo_5ae4d80c-1f4a-4e23-a3ba-46e3aeaf9122/",
-              "https://www.randstad.it/offerte-lavoro/operaio-agricolo-mfnb_arezzo_727f9a13-fc25-4c1f-9188-9586c90bf9c3/"
+              "https://www.randstad.it/offerte-lavoro/operaio-agricolo-mfnb_arezzo_727f9a13-fc25-4c1f-9188-9586c90bf9c3/",
+              "https://www.randstad.it/offerte-lavoro/addetti-trazione-elettrica-fmnb_arezzo_01f42395-cd4b-4a16-8444-c4bef0b62f1c/",
+              "https://www.randstad.it/offerte-lavoro/tecnico-di-radiologia_arezzo_2ff8f45a-0229-4706-8208-81a91ca306d0/",
+              "https://www.randstad.it/offerte-lavoro/addetto-pulizie-industriali-valdarno_arezzo_408362e0-2347-4b3c-98b2-3e41f59ee38f/",
+              "https://www.randstad.it/offerte-lavoro/addetto-pulizie-lucignano-arezzo_arezzo_e4ea34b2-5a49-4bba-928f-0c5446df5b75/",
+              "https://www.randstad.it/offerte-lavoro/addetto-alle-vendite-gdo-mfnb-arezzo-ar_arezzo_c6ab2275-e50b-4367-bab2-8dd7eb37cd34/",
+              "https://www.randstad.it/offerte-lavoro/operaio-macelleria-mfnb_arezzo_2e9facc5-c6ee-4887-9881-4108d6fdcaa2/",
+              "https://www.randstad.it/offerte-lavoro/receptionist-legge-6899-art-1-invalidita-civile-mfnb_arezzo_4a432290-eb63-41b4-8844-9e720206c338/",
+              "https://www.randstad.it/offerte-lavoro/addetto-alla-sterilizzazione-fmnb_arezzo_8b53d301-a61d-4ac2-bf74-0bb1d3a22c07/",
+              "https://www.randstad.it/offerte-lavoro/giuntista-di-fibra-ottica-trasfertista_arezzo_3703f3d0-f962-4f26-92ab-56ab4abbdaeb/",
+              "https://www.randstad.it/offerte-lavoro/addetto-al-magazzino-con-uso-muletto_arezzo_050a1f77-4ef1-4ed2-bf6d-06f35cb2d906/",
+              "https://www.randstad.it/offerte-lavoro/operaio-generico-alimentare-mfnb_castiglion-fiorentino_322e928c-ea71-4ad4-8df5-b98fd45809b8/",
+              "https://www.randstad.it/offerte-lavoro/operatore-cnc-mfnb_subbiano_cafb3692-4092-45c5-ab17-04f42c77b8a9/",
+              "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_subbiano_f0254b4f-0bb3-43ed-85f5-b8dcf38fe45f/",
+              "https://www.randstad.it/offerte-lavoro/operaio-metalmeccanico-fmnb_subbiano_c55906f7-f699-41f3-80f8-321355f68fbc/",
+              "https://www.randstad.it/offerte-lavoro/payroll-specialist-amministrazione-del-personale_subbiano_1e59947c-52f0-427d-9b1c-9cd1fbfa2de1/",
+              "https://www.randstad.it/offerte-lavoro/ingegnere-gestionale-area-pianificazione-della-produzione-fmnb_subbiano_fda2a297-82d1-4662-b29d-010ed4908c96/",
+              "https://www.randstad.it/offerte-lavoro/disegnatore-elettrotecnico-fmnb_subbiano_73a6695b-2fb9-4a40-9b02-deea05d20755/",
+              "https://www.randstad.it/offerte-lavoro/operatore-pluriservizio-mfnb_civitella-in-val-di-chiana_8ce99625-600d-4455-85cd-b29b2b6783ae/"
             ],
             "pages": [
               {
@@ -15422,7 +15677,161 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo dieci risultati ciascuno. Consultazione della pagina aggiuntiva e fino a otto ulteriori schede per portale dove disponibili.",
             "errors": [],
-            "published": 0
+            "published": 1,
+            "recovery": {
+              "page": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/page-4/",
+              "resolvedUrl": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/",
+              "pageAttempts": 1,
+              "error": null,
+              "additionalLinks": 18,
+              "limit": 30,
+              "details": [
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetti-trazione-elettrica-fmnb_arezzo_01f42395-cd4b-4a16-8444-c4bef0b62f1c/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-10"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/tecnico-di-radiologia_arezzo_2ff8f45a-0229-4706-8208-81a91ca306d0/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-24"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-pulizie-industriali-valdarno_arezzo_408362e0-2347-4b3c-98b2-3e41f59ee38f/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-19"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-pulizie-lucignano-arezzo_arezzo_e4ea34b2-5a49-4bba-928f-0c5446df5b75/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-17"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-alle-vendite-gdo-mfnb-arezzo-ar_arezzo_c6ab2275-e50b-4367-bab2-8dd7eb37cd34/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-06"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/operaio-macelleria-mfnb_arezzo_2e9facc5-c6ee-4887-9881-4108d6fdcaa2/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-03"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/receptionist-legge-6899-art-1-invalidita-civile-mfnb_arezzo_4a432290-eb63-41b4-8844-9e720206c338/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-03"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-alla-sterilizzazione-fmnb_arezzo_8b53d301-a61d-4ac2-bf74-0bb1d3a22c07/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-02"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/giuntista-di-fibra-ottica-trasfertista_arezzo_3703f3d0-f962-4f26-92ab-56ab4abbdaeb/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-10-16"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-al-magazzino-con-uso-muletto_arezzo_050a1f77-4ef1-4ed2-bf6d-06f35cb2d906/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-10-06"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/operaio-generico-alimentare-mfnb_castiglion-fiorentino_322e928c-ea71-4ad4-8df5-b98fd45809b8/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-01"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/operatore-cnc-mfnb_subbiano_cafb3692-4092-45c5-ab17-04f42c77b8a9/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-20"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_subbiano_f0254b4f-0bb3-43ed-85f5-b8dcf38fe45f/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-20"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/operaio-metalmeccanico-fmnb_subbiano_c55906f7-f699-41f3-80f8-321355f68fbc/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-09"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/payroll-specialist-amministrazione-del-personale_subbiano_1e59947c-52f0-427d-9b1c-9cd1fbfa2de1/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-02"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/ingegnere-gestionale-area-pianificazione-della-produzione-fmnb_subbiano_fda2a297-82d1-4662-b29d-010ed4908c96/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-10-22"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/disegnatore-elettrotecnico-fmnb_subbiano_73a6695b-2fb9-4a40-9b02-deea05d20755/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-10-21"
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/operatore-pluriservizio-mfnb_civitella-in-val-di-chiana_8ce99625-600d-4455-85cd-b29b2b6783ae/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-27"
+                }
+              ]
+            }
           },
           {
             "name": "Gi Group",
@@ -15443,7 +15852,7 @@
             ],
             "resultsReturned": 37,
             "distinctSearchLinks": 36,
-            "individualPages": 14,
+            "individualPages": 26,
             "individualUrls": [
               "https://www.gigroup.it/offerte-lavoro-dettaglio/padova-impiegato-a-booking/1418391/",
               "https://www.gigroup.it/offerte-lavoro-dettaglio/pero-milano-manutentore-grandi-veicoli/1418393/",
@@ -15458,7 +15867,19 @@
               "https://www.gigroup.it/offerte-lavoro-dettaglio/scandicci-firenze-addetto-a-alla-rifinitura-pelletteria/1403955/",
               "https://www.gigroup.it/offerte-lavoro-dettaglio/scandicci-firenze-addetto-a-allo-sviluppo-prodotto-pelletteria/1414221/",
               "https://www.gigroup.it/offerte-lavoro-dettaglio/sansepolcro-arezzo-addetto-addetta-alle-vendite/1410067/",
-              "https://www.gigroup.it/offerte-lavoro-dettaglio/foiano-della-chiana-arezzo-addetto-a-al-banco-gastronomia-referente-di-reparto/1402775/"
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/foiano-della-chiana-arezzo-addetto-a-al-banco-gastronomia-referente-di-reparto/1402775/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/rivignano-teor-udine-disegnatore-cad-ufficio-tecnico/1418389/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/mantova-operaio-a-generico-a/1418387/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/villa-basilica-lucca-manutentore-meccanico-operaio-di-linea/1418383/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/turate-como-autista-magazziniere/1418381/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-welcomist-firenze/1418379/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/cosio-valtellino-sondrio-operaio-a-alimentare/1418375/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/alessandria-hrbp_alessandria/1418373/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/rosa-vicenza-addetto-a-tornio-cnc/1418371/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/rosa-vicenza-addetto-a-tornio-cnc/1418369/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/dello-brescia-operatore-lavorazioni-meccaniche/1418367/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/pioltello-milano-allievi-responsabili-gdo/1418365/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/isola-vicentina-vicenza-addetto-a-alla-manutenzione-elettromeccanica/1418363/"
             ],
             "pages": [
               {
@@ -15731,7 +16152,113 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo dieci risultati ciascuno. Consultazione della pagina aggiuntiva e fino a otto ulteriori schede per portale dove disponibili.",
             "errors": [],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.gigroup.it/offerte-lavoro/toscana/?page=4",
+              "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/",
+              "pageAttempts": 1,
+              "error": null,
+              "additionalLinks": 12,
+              "limit": 30,
+              "details": [
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/rivignano-teor-udine-disegnatore-cad-ufficio-tecnico/1418389/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/mantova-operaio-a-generico-a/1418387/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/villa-basilica-lucca-manutentore-meccanico-operaio-di-linea/1418383/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/turate-como-autista-magazziniere/1418381/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-welcomist-firenze/1418379/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/cosio-valtellino-sondrio-operaio-a-alimentare/1418375/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/alessandria-hrbp_alessandria/1418373/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/rosa-vicenza-addetto-a-tornio-cnc/1418371/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/rosa-vicenza-addetto-a-tornio-cnc/1418369/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/dello-brescia-operatore-lavorazioni-meccaniche/1418367/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/pioltello-milano-allievi-responsabili-gdo/1418365/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/isola-vicentina-vicenza-addetto-a-alla-manutenzione-elettromeccanica/1418363/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "10/12/2026"
+                }
+              ]
+            }
           },
           {
             "name": "Indeed Italia",
@@ -15752,7 +16279,7 @@
             ],
             "resultsReturned": 37,
             "distinctSearchLinks": 37,
-            "individualPages": 70,
+            "individualPages": 88,
             "individualUrls": [
               "https://it.indeed.com/viewjob?jk=e56d9f557e1776e1",
               "https://it.indeed.com/viewjob?jk=418f4be21c19a271",
@@ -15823,7 +16350,25 @@
               "https://it.indeed.com/viewjob?jk=7f5e333b0bb55b15",
               "https://it.indeed.com/viewjob?jk=0c9a512dd1838f87",
               "https://it.indeed.com/viewjob?jk=9ba61e2adb2fbb09",
-              "https://it.indeed.com/viewjob?jk=e525e22e183d41ce"
+              "https://it.indeed.com/viewjob?jk=e525e22e183d41ce",
+              "https://it.indeed.com/viewjob?jk=895c50f1bb6a139c",
+              "https://it.indeed.com/viewjob?jk=33864ee20ffccf2e",
+              "https://it.indeed.com/viewjob?jk=4600d62796956340",
+              "https://it.indeed.com/viewjob?jk=fc34dee8db8c9db1",
+              "https://it.indeed.com/viewjob?jk=113e18668b9ffefb",
+              "https://it.indeed.com/viewjob?jk=f1434f68038a5624",
+              "https://it.indeed.com/viewjob?jk=5f91fd810f52b761",
+              "https://it.indeed.com/viewjob?jk=c443df91df1bec83",
+              "https://it.indeed.com/viewjob?jk=a66e8d54b69412f7",
+              "https://it.indeed.com/viewjob?jk=2726e899ab82c099",
+              "https://it.indeed.com/viewjob?jk=1ff14f688a544b8a",
+              "https://it.indeed.com/viewjob?jk=097977fb1951bba4",
+              "https://it.indeed.com/viewjob?jk=965bf258ea459b56",
+              "https://it.indeed.com/viewjob?jk=563f1a5ae8a3d1b8",
+              "https://it.indeed.com/viewjob?jk=40ff5e3332135772",
+              "https://it.indeed.com/viewjob?jk=4bff130ab7d472c6",
+              "https://it.indeed.com/viewjob?jk=1a7383d5b45ecaea",
+              "https://it.indeed.com/viewjob?jk=60e1e5c9db1a1db7"
             ],
             "pages": [
               {
@@ -16637,7 +17182,196 @@
             "errors": [
               "HTTP Error 404: Not Found"
             ],
-            "published": 10
+            "published": 14,
+            "recovery": {
+              "page": "https://it.indeed.com/jobs?q=addetto+mensa&l=Firenze&start=30",
+              "resolvedUrl": "https://it.indeed.com/jobs?q=addetto+mensa&l=Firenze&start=30",
+              "pageAttempts": 1,
+              "error": null,
+              "additionalLinks": 1,
+              "limit": 30,
+              "details": [
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=f1e2d3c4b5a67890",
+                  "attempts": 2,
+                  "error": "HTTP Error 404: Not Found",
+                  "individual": false,
+                  "closed": false,
+                  "date": ""
+                },
+                {
+                  "n": 30,
+                  "url": "https://it.indeed.com/viewjob?jk=895c50f1bb6a139c",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-09"
+                },
+                {
+                  "n": 31,
+                  "url": "https://it.indeed.com/viewjob?jk=418f4be21c19a271",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-11"
+                },
+                {
+                  "n": 38,
+                  "url": "https://it.indeed.com/viewjob?jk=33864ee20ffccf2e",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-30"
+                },
+                {
+                  "n": 37,
+                  "url": "https://it.indeed.com/viewjob?jk=4600d62796956340",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-08"
+                },
+                {
+                  "n": 44,
+                  "url": "https://it.indeed.com/viewjob?jk=fc34dee8db8c9db1",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-08-21"
+                },
+                {
+                  "n": 29,
+                  "url": "https://it.indeed.com/viewjob?jk=113e18668b9ffefb",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-11"
+                },
+                {
+                  "n": 20,
+                  "url": "https://it.indeed.com/viewjob?jk=f1434f68038a5624",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-03"
+                },
+                {
+                  "n": 11,
+                  "url": "https://it.indeed.com/viewjob?jk=5f91fd810f52b761",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-07-22"
+                },
+                {
+                  "n": 26,
+                  "url": "https://it.indeed.com/viewjob?jk=c443df91df1bec83",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-07-21"
+                },
+                {
+                  "n": 12,
+                  "url": "https://it.indeed.com/viewjob?jk=a66e8d54b69412f7",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-10"
+                },
+                {
+                  "n": 28,
+                  "url": "https://it.indeed.com/viewjob?jk=2726e899ab82c099",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-19"
+                },
+                {
+                  "n": 27,
+                  "url": "https://it.indeed.com/viewjob?jk=1ff14f688a544b8a",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-11"
+                },
+                {
+                  "n": 2,
+                  "url": "https://it.indeed.com/viewjob?jk=097977fb1951bba4",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-06-26"
+                },
+                {
+                  "n": 10,
+                  "url": "https://it.indeed.com/viewjob?jk=965bf258ea459b56",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-09"
+                },
+                {
+                  "n": 7,
+                  "url": "https://it.indeed.com/viewjob?jk=563f1a5ae8a3d1b8",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-02-27"
+                },
+                {
+                  "n": 0,
+                  "url": "https://it.indeed.com/viewjob?jk=40ff5e3332135772",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-10-14"
+                },
+                {
+                  "n": 1,
+                  "url": "https://it.indeed.com/viewjob?jk=4bff130ab7d472c6",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-26"
+                },
+                {
+                  "n": 4,
+                  "url": "https://it.indeed.com/viewjob?jk=1a7383d5b45ecaea",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-02"
+                },
+                {
+                  "n": 3,
+                  "url": "https://it.indeed.com/viewjob?jk=60e1e5c9db1a1db7",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-02-19"
+                }
+              ]
+            }
           },
           {
             "name": "Adecco Italia",
@@ -16658,7 +17392,7 @@
             ],
             "resultsReturned": 24,
             "distinctSearchLinks": 24,
-            "individualPages": 7,
+            "individualPages": 8,
             "individualUrls": [
               "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-settore-gdo-reparti-ortofrutta-e-gastronomia-scandicci-firenze/1519-973",
               "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-campi-bisenzio-firenze/1870-1107",
@@ -16666,7 +17400,8 @@
               "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-di-produzione-settore-gomma-plastica-calenzano-firenze/0322-4567",
               "https://www.adecco.com/it-it/cerca-lavoro/magazzinier-carrellista-campi-bisenzio-firenze/1519-968",
               "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-resi-settore-pelletteria-abbigliamento_-montevarchi-montevarchi-arezzo/50132724-509b-4c98-a9c0-a5ff9529f61e",
-              "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendite-pt-24-h-arezzo-arezzo-arezzo/1870-1081"
+              "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendite-pt-24-h-arezzo-arezzo-arezzo/1870-1081",
+              "https://www.adecco.com/it-it/cerca-lavoro/operai-e-di-produzione-e-magazzino-settore-moda_-montevarchi-montevarchi-arezzo/1519-970"
             ],
             "pages": [
               {
@@ -16820,7 +17555,29 @@
             "errors": [
               "HTTP Error 410: Gone"
             ],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.adecco.com/it-it/cerca-lavoro?location=Firenze&page=4",
+              "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro?location=Firenze&page=4",
+              "pageAttempts": 1,
+              "error": null,
+              "additionalLinks": 0,
+              "limit": 30,
+              "details": [
+                {
+                  "url": "https://www.adecco.com/it-it/cerca-lavoro/operai-e-di-produzione-e-magazzino-settore-moda_-montevarchi-montevarchi-arezzo/1519-970",
+                  "individual": true,
+                  "method": "scheda portale"
+                }
+              ],
+              "fallback": {
+                "query": "site:adecco.com/it-it/cerca-lavoro (gastronomia OR mensa OR magazzino OR confezionamento) (\"Figline e Incisa Valdarno\" OR \"Montevarchi\" OR \"Reggello\") dicembre 2026",
+                "results": 2,
+                "opened": [
+                  "https://www.adecco.com/it-it/cerca-lavoro/operai-e-di-produzione-e-magazzino-settore-moda_-montevarchi-montevarchi-arezzo/1519-970"
+                ]
+              }
+            }
           },
           {
             "name": "Manpower Italia",
@@ -16841,7 +17598,7 @@
             ],
             "resultsReturned": 38,
             "distinctSearchLinks": 36,
-            "individualPages": 25,
+            "individualPages": 35,
             "individualUrls": [
               "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/progettista-meccanico/1073581",
               "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoalmontaggioelettromeccanicomf/1073587",
@@ -16867,7 +17624,17 @@
               "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addettoa-alla-gastronomia/950663",
               "https://www.manpower.it/it/annuncio-lavoro/trasporti-e-logistica/logistica/magazziniere-mulettista/1072179",
               "https://www.manpower.it/it/annuncio-lavoro/horeca/ospitalita-e-turismo/baristaparttimeadsarnoovestfireggellofi/949928",
-              "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addettie-reparto-gdo/1067916"
+              "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addettie-reparto-gdo/1067916",
+              "https://www.manpower.it/it/annuncio-lavoro/chimico-farmaceutico/produzione/chimico/1073653",
+              "https://www.manpower.it/it/annuncio-lavoro/chimico-farmaceutico/contabilita/junior-industrial-controller/1073651",
+              "https://www.manpower.it/it/annuncio-lavoro/manifattura/engineering/operaio-a-su-turni/1068383",
+              "https://www.manpower.it/it/annuncio-lavoro/consulenza-e-servizi/pulizie/addettoa-pulizie-weekend-varese/1064511",
+              "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/lifescience/operatorioperatriciaddettiallassemblaggiosettorebiomedicale/1073643",
+              "https://www.manpower.it/it/annuncio-lavoro/engineering/logistica/addetto-assemblaggio/1028595",
+              "https://www.manpower.it/it/annuncio-lavoro/automotive/customer-care/consulente-vendite-auto/1073640",
+              "https://www.manpower.it/it/annuncio-lavoro/turismo-e-spettacolo/ospitalita-e-turismo/opportinuitastagionale2027addettoaallaristorazione/1073635",
+              "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/operaio-montatore-e-assemblatore-meccanico/1067140",
+              "https://www.manpower.it/it/annuncio-lavoro/banking-e-insurance/amministrazione/client-services-specialist/1061026"
             ],
             "pages": [
               {
@@ -17129,7 +17896,97 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo dieci risultati ciascuno. Consultazione della pagina aggiuntiva e fino a otto ulteriori schede per portale dove disponibili.",
             "errors": [],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.manpower.it/it/trova-lavoro?locations=Firenze&page=4",
+              "resolvedUrl": "https://www.manpower.it/it/trova-lavoro?locations=Firenze&page=4",
+              "pageAttempts": 1,
+              "error": null,
+              "additionalLinks": 10,
+              "limit": 30,
+              "details": [
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/chimico-farmaceutico/produzione/chimico/1073653",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "20261210T1"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/chimico-farmaceutico/contabilita/junior-industrial-controller/1073651",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "20261210T1"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/manifattura/engineering/operaio-a-su-turni/1068383",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "20261210T1"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/consulenza-e-servizi/pulizie/addettoa-pulizie-weekend-varese/1064511",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "20261210T1"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/lifescience/operatorioperatriciaddettiallassemblaggiosettorebiomedicale/1073643",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "20261210T1"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/logistica/addetto-assemblaggio/1028595",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "20261210T1"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/automotive/customer-care/consulente-vendite-auto/1073640",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "20261210T1"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/turismo-e-spettacolo/ospitalita-e-turismo/opportinuitastagionale2027addettoaallaristorazione/1073635",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "20261210T1"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/operaio-montatore-e-assemblatore-meccanico/1067140",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "20261210T1"
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/banking-e-insurance/amministrazione/client-services-specialist/1061026",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "20261210T1"
+                }
+              ]
+            }
           },
           {
             "name": "Synergie Italia",
@@ -17220,7 +18077,21 @@
             "errors": [
               "HTTP Error 404: Not Found"
             ],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.synergie-italia.it/candidato/offerte-di-lavoro?start=30",
+              "resolvedUrl": "https://www.synergie-italia.it/candidato/offerte-di-lavoro?start=30",
+              "pageAttempts": 1,
+              "error": null,
+              "additionalLinks": 0,
+              "limit": 30,
+              "details": [],
+              "fallback": {
+                "query": "site:synergie-italia.it/candidato/offerte-di-lavoro (gastronomia OR mensa OR magazzino OR confezionamento) (\"Figline e Incisa Valdarno\" OR \"Montevarchi\" OR \"Reggello\") dicembre 2026",
+                "results": 3,
+                "opened": []
+              }
+            }
           },
           {
             "name": "Openjobmetis",
@@ -17241,9 +18112,11 @@
             ],
             "resultsReturned": 28,
             "distinctSearchLinks": 28,
-            "individualPages": 1,
+            "individualPages": 3,
             "individualUrls": [
-              "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-vendite-firenze-centro-143446"
+              "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-vendite-firenze-centro-143446",
+              "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-magazzino-144143",
+              "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alla-preparazione-di-impasti-e-gastronomia-junior-139070"
             ],
             "pages": [
               {
@@ -17428,7 +18301,38 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo dieci risultati ciascuno. Consultazione della pagina aggiuntiva e fino a otto ulteriori schede per portale dove disponibili.",
             "errors": [],
-            "published": 0
+            "published": 1,
+            "recovery": {
+              "page": "https://openjobmetis.it/it/candidati/offerte-di-lavoro?page=3",
+              "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro?page=3",
+              "pageAttempts": 1,
+              "error": null,
+              "additionalLinks": 0,
+              "limit": 30,
+              "details": [
+                {
+                  "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-magazzino-144143",
+                  "individual": true,
+                  "method": "scheda portale"
+                },
+                {
+                  "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alla-preparazione-di-impasti-e-gastronomia-junior-139070",
+                  "individual": true,
+                  "method": "scheda portale"
+                }
+              ],
+              "fallback": {
+                "query": "site:openjobmetis.it/it/candidati/offerte-di-lavoro (gastronomia OR mensa OR magazzino OR confezionamento) (\"Figline e Incisa Valdarno\" OR \"Montevarchi\" OR \"Reggello\") dicembre 2026",
+                "results": 7,
+                "opened": [
+                  "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-magazzino-144143",
+                  "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-banco-bar-e-gastronomia-part-time-136017",
+                  "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-mulettista-140269",
+                  "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alla-preparazione-di-impasti-e-gastronomia-junior-139070",
+                  "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-mulettista-142717"
+                ]
+              }
+            }
           },
           {
             "name": "Michael Page Italia",
@@ -17449,7 +18353,7 @@
             ],
             "resultsReturned": 22,
             "distinctSearchLinks": 22,
-            "individualPages": 10,
+            "individualPages": 40,
             "individualUrls": [
               "https://www.michaelpage.it/job-detail/operativo-import-mare-con-inglese-legnano/ref/jn-112026-7146283",
               "https://www.michaelpage.it/job-detail/operativo-export-aereo-milano-citt%C3%A0/ref/jn-102026-7133763",
@@ -17460,7 +18364,37 @@
               "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-092026-7108056",
               "https://www.michaelpage.it/job-detail/operativo-terra-internazionale-novara/ref/jn-102026-7133884",
               "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139?%3Fjaj=solr-similar-jobs&aplitrak_email=QW50b25pb0NhdmFsbGFyby43MDM4NS41NDAzQHBhZ2VpdC5hcGxpdHJhay5jb20&ng-jn=job-detail&ng-src=other-users-applied",
-              "https://www.michaelpage.it/job-detail/data-analyst/ref/jn-112026-7150694?jaj=solr-similar-jobs&land=external&ng-jn=job-detail&ng-src=other-users-applied"
+              "https://www.michaelpage.it/job-detail/data-analyst/ref/jn-112026-7150694?jaj=solr-similar-jobs&land=external&ng-jn=job-detail&ng-src=other-users-applied",
+              "https://www.michaelpage.it/job-detail/operativo-import-export-dogana-milano/ref/jn-112026-7142911",
+              "https://www.michaelpage.it/job-detail/operativo-export-mare-novate-milanese/ref/jn-112026-7151197",
+              "https://www.michaelpage.it/job-detail/operativo-import-mare-malpensa/ref/jn-112026-7149478",
+              "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-112026-7153980",
+              "https://www.michaelpage.it/job-detail/team-leader-export-aereo-mesero/ref/jn-092026-7112420",
+              "https://www.michaelpage.it/job-detail/production-planning-logistics-coordinator/ref/jn-112026-7145494",
+              "https://www.michaelpage.it/job-detail/operativo-mareaereo-trieste/ref/jn-102026-7120686",
+              "https://www.michaelpage.it/job-detail/operativo-export-mare-interporto-di-padova/ref/jn-122026-7157980",
+              "https://www.michaelpage.it/job-detail/operativo-export-aereo-con-smart-working-basiano/ref/jn-112026-7150503",
+              "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-112026-7148610",
+              "https://www.michaelpage.it/job-detail/operativo-export-aereo-mesero/ref/jn-092026-7112422",
+              "https://www.michaelpage.it/job-detail/operativo-export-aereo-segrate/ref/jn-112026-7146453",
+              "https://www.michaelpage.it/job-detail/operativo-importexport-aereo-carpiano/ref/jn-112026-7141191",
+              "https://www.michaelpage.it/job-detail/internship-hr-consultant-michael-page-milano/ref/jn-102026-7121789",
+              "https://www.michaelpage.it/job-detail/responsabile-di-magazzino-multinazionale-3pl-bergamo/ref/jn-122026-7157762",
+              "https://www.michaelpage.it/job-detail/operativo-export-aereo-segrate/ref/jn-112026-7148590",
+              "https://www.michaelpage.it/job-detail/operativo-export-mare-malpensa/ref/jn-122026-7158964",
+              "https://www.michaelpage.it/job-detail/customer-service-and-pricing-specialist-vignate/ref/jn-122026-7162133",
+              "https://www.michaelpage.it/job-detail/operativo-export-aereo-segrate/ref/jn-122026-7162055",
+              "https://www.michaelpage.it/job-detail/operativo-export-aereo-liscate/ref/jn-102026-7121335",
+              "https://www.michaelpage.it/job-detail/inside-sales-fiere-prato/ref/jn-092026-7104252",
+              "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-112026-7146069",
+              "https://www.michaelpage.it/job-detail/operativo-export-aereo-malpensa/ref/jn-122026-7158969",
+              "https://www.michaelpage.it/job-detail/inside-sales-air-ocean-rho/ref/jn-122026-7162893",
+              "https://www.michaelpage.it/job-detail/addettoa-al-magazzino-part-time-25h-l6899/ref/jn-062026-7048692",
+              "https://www.michaelpage.it/job-detail/magazziniere-azienda-farmaceutica/ref/jn-112026-7154192",
+              "https://www.michaelpage.it/job-detail/magazziniere-busto-garolfo-categorie-protette-6899/ref/jn-112026-7143011",
+              "https://www.michaelpage.it/job-detail/sales-executive-road-freight-division-roma/ref/jn-112026-7149371",
+              "https://www.michaelpage.it/job-detail/operativo-terra-nazionale-bergamo/ref/jn-102026-7133852",
+              "https://www.michaelpage.it/job-detail/responsabile-logistica-romano-di-lombardia-bg/ref/jn-092026-7104036"
             ],
             "pages": [
               {
@@ -17590,7 +18524,257 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo dieci risultati ciascuno. Consultazione della pagina aggiuntiva e fino a otto ulteriori schede per portale dove disponibili.",
             "errors": [],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.michaelpage.it/jobs/logistics?page=3",
+              "resolvedUrl": "https://www.michaelpage.it/jobs/logistics?page=3",
+              "pageAttempts": 1,
+              "error": null,
+              "additionalLinks": 30,
+              "limit": 30,
+              "details": [
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-import-export-dogana-milano/ref/jn-112026-7142911",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-12"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-mare-novate-milanese/ref/jn-112026-7151197",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-23"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-import-mare-malpensa/ref/jn-112026-7149478",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-19"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-112026-7153980",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-26"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/team-leader-export-aereo-mesero/ref/jn-092026-7112420",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-09-25"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/production-planning-logistics-coordinator/ref/jn-112026-7145494",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-13"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-mareaereo-trieste/ref/jn-102026-7120686",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-10-07"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-mare-interporto-di-padova/ref/jn-122026-7157980",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-02"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-aereo-con-smart-working-basiano/ref/jn-112026-7150503",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-20"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-112026-7148610",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-18"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-aereo-mesero/ref/jn-092026-7112422",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-09-25"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-aereo-segrate/ref/jn-112026-7146453",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-16"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-importexport-aereo-carpiano/ref/jn-112026-7141191",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-17"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/internship-hr-consultant-michael-page-milano/ref/jn-102026-7121789",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-10-08"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/responsabile-di-magazzino-multinazionale-3pl-bergamo/ref/jn-122026-7157762",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-02"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-aereo-segrate/ref/jn-112026-7148590",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-18"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-mare-malpensa/ref/jn-122026-7158964",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-03"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/customer-service-and-pricing-specialist-vignate/ref/jn-122026-7162133",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-09"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-aereo-segrate/ref/jn-122026-7162055",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-10"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-aereo-liscate/ref/jn-102026-7121335",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-10-08"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/inside-sales-fiere-prato/ref/jn-092026-7104252",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-09-15"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-112026-7146069",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-16"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-aereo-malpensa/ref/jn-122026-7158969",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-03"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/inside-sales-air-ocean-rho/ref/jn-122026-7162893",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-12-10"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/addettoa-al-magazzino-part-time-25h-l6899/ref/jn-062026-7048692",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-06-29"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/magazziniere-azienda-farmaceutica/ref/jn-112026-7154192",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-26"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/magazziniere-busto-garolfo-categorie-protette-6899/ref/jn-112026-7143011",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-12"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/sales-executive-road-freight-division-roma/ref/jn-112026-7149371",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-11-19"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-terra-nazionale-bergamo/ref/jn-102026-7133852",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-10-26"
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/responsabile-logistica-romano-di-lombardia-bg/ref/jn-092026-7104036",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true,
+                  "closed": false,
+                  "date": "2026-09-15"
+                }
+              ]
+            }
           },
           {
             "name": "Lavoro per Te Toscana",
@@ -17968,7 +19152,45 @@
               }
             ],
             "errors": [],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "queries": [
+                {
+                  "query": "mensa",
+                  "attempts": 2,
+                  "error": "HTTP 503"
+                },
+                {
+                  "query": "scaffali",
+                  "attempts": 2,
+                  "error": "HTTP 503"
+                },
+                {
+                  "query": "lavapiatti",
+                  "attempts": 2,
+                  "error": "HTTP 503"
+                },
+                {
+                  "query": "magazzino",
+                  "attempts": 2,
+                  "error": "HTTP 503"
+                },
+                {
+                  "query": "pellettiere",
+                  "attempts": 2,
+                  "error": "HTTP 503"
+                },
+                {
+                  "query": "pulizie",
+                  "attempts": 2,
+                  "error": "HTTP 503"
+                }
+              ],
+              "webRetry": [
+                "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=LI304431"
+              ],
+              "details": []
+            }
           }
         ],
         "sourcesAttempted": [
@@ -18007,18 +19229,35 @@
           "indeed-9ff5bd740ee33c22",
           "indeed-e3bee3c555502003",
           "indeed-94eed41190a9d267",
-          "indeed-32dda0a755c4b2ed"
+          "indeed-32dda0a755c4b2ed",
+          "indeed-2726e899ab82c099",
+          "indeed-4600d62796956340",
+          "indeed-965bf258ea459b56",
+          "indeed-c443df91df1bec83",
+          "randstad-8b53d301-a61d-4ac2-bf74-0bb1d3a22c07",
+          "openjobmetis-144143"
         ],
-        "verifiedNewJobs": 10,
-        "activeJobs": 347,
-        "notes": "Tutte le fonti tentate. Verifiche per pagina e limiti registrati, paginazione non esaustiva. Su Toscana Lavoro eseguite anche le 21 ricerche native.",
+        "verifiedNewJobs": 16,
+        "activeJobs": 353,
+        "notes": "Recuperate pagine aggiuntive, incluse LinkedIn e Indeed. Tutti i dieci portali hanno schede individuali verificate nello slot. Alcune pagine aggiuntive non hanno restituito schede utilizzabili e il modulo regionale ha risposto HTTP 503 ai tentativi supplementari.",
         "recovery": {
-          "status": "running",
+          "status": "partial",
           "startedAt": "2026-12-10T15:18:45.332Z",
           "scheduledFor": "2026-12-10T15:30:00+01:00",
-          "heartbeatAt": "2026-12-10T15:20:21.372Z",
+          "heartbeatAt": "2026-12-10T15:22:05.519Z",
           "previousStatus": "partial",
-          "previousCompletedAt": "2026-12-10T14:37:05.931Z"
+          "previousCompletedAt": "2026-12-10T14:37:05.931Z",
+          "completedAt": "2026-12-10T15:22:05.519Z",
+          "newJobs": 6,
+          "verifiedNewJobs": 6,
+          "newJobIds": [
+            "indeed-2726e899ab82c099",
+            "indeed-4600d62796956340",
+            "indeed-965bf258ea459b56",
+            "indeed-c443df91df1bec83",
+            "randstad-8b53d301-a61d-4ac2-bf74-0bb1d3a22c07",
+            "openjobmetis-144143"
+          ]
         }
       }
     },
