@@ -1,7 +1,99 @@
 {
-  "generatedAt": "2026-12-10T08:34:29.662Z",
+  "generatedAt": "2026-12-10T09:23:49.200Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "indeed-622f4aa752c4452a",
+      "date": "2026-11-24",
+      "title": "Commis di cucina",
+      "company": "Cantinetta Antinori",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "contract": "CCNL Pubblici Esercizi, servizio a pranzo e cena",
+      "salary": "Commisurata all’esperienza",
+      "summary": "Preparazione della linea, finitura dei piatti, pulizia e gestione delle aree di stoccaggio. Richiesta esperienza in cucina.",
+      "score": 8,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=622f4aa752c4452a",
+      "originalUrl": "https://cantinetta-antinori.com/lavora-con-noi/commis-di-cucina/",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda Indeed e annuncio aziendale verificati il 10 dicembre."
+      ],
+      "firstSeenAt": "2026-12-10T09:23:49.200Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "arti-fi305613",
+      "date": "2026-12-10",
+      "title": "Aiuto cuoco/a per la ristorazione collettiva",
+      "company": "Azienda cliente tramite Randstad Italia",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "contract": "Tempo determinato, part-time o tempo pieno",
+      "salary": "21.000 € lordi annui a tempo pieno",
+      "summary": "Due posti per preparazioni di base, servizio e riordino. Richiesti esperienza pratica, HACCP, patente B e mezzo proprio. Scadenza 31 dicembre.",
+      "score": 9,
+      "source": "Lavoro per Te Toscana",
+      "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI305613",
+      "originalUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI305613",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda regionale verificata il 10 dicembre. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-10T09:23:49.200Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "arti-fi304308",
+      "date": "2026-12-10",
+      "title": "Addetto/a al banco di pelletteria",
+      "company": "Pelletteria tramite CPI di Firenze",
+      "location": "Firenze (Soffiano)",
+      "category": "Produzione",
+      "contract": "Tempo pieno, 3–6 mesi",
+      "salary": "20.800 € lordi annui",
+      "summary": "Montaggio e rifinitura di borse in cuoio. Preferita esperienza, ammesse candidature con formazione pertinente e requisiti per apprendistato. Scadenza 15 dicembre.",
+      "score": 8,
+      "source": "Lavoro per Te Toscana",
+      "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI304308",
+      "originalUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI304308",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda regionale verificata il 10 dicembre. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-10T09:23:49.200Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "arti-fi303817",
+      "date": "2026-12-10",
+      "title": "Apprendista pellettiere/a al banco",
+      "company": "Laboratorio tramite CPI di Figline",
+      "location": "Figline e Incisa Valdarno",
+      "category": "Produzione",
+      "contract": "Apprendistato professionalizzante, tempo pieno",
+      "salary": "15.000 € lordi annui",
+      "summary": "Lavorazione a banco della piccola pelletteria e confezionamento. Esperienza non richiesta. Scadenza 10 dicembre.",
+      "score": 9,
+      "source": "Lavoro per Te Toscana",
+      "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303817",
+      "originalUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303817",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Scheda regionale verificata il 10 dicembre. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-10T09:23:49.200Z",
+      "firstSeenRun": "09:30"
+    },
     {
       "id": "indeed-580f7e4b00a71981",
       "date": "2026-12-02",
@@ -10422,13 +10514,13 @@
     "date": "2026-12-10",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-10T09:30:00+01:00",
         "startedAt": "2026-12-10T08:30:06.949Z",
-        "heartbeatAt": "2026-12-10T09:19:34.540Z",
+        "heartbeatAt": "2026-12-10T09:23:49.200Z",
         "delaySeconds": 7,
         "requiredSourcesTotal": 10,
-        "newJobs": 13,
+        "newJobs": 17,
         "indeedConnector": {
           "country": "IT",
           "location": "Firenze",
@@ -10563,7 +10655,11 @@
           ],
           "distinctCandidates": 103,
           "individualPages": 109,
-          "published": 13
+          "published": 13,
+          "recovery": {
+            "newJobs": 1,
+            "detailPages": 5
+          }
         },
         "linkedinProbe": {
           "queries": [
@@ -10582,9 +10678,14 @@
           ],
           "distinctSearchLinks": 29,
           "detailChecksInProgress": false,
-          "individualPages": 2
+          "individualPages": 2,
+          "recovery": {
+            "error": "HTTP Error 429: Too Many Requests",
+            "additionalVerified": 1,
+            "published": 0
+          }
         },
-        "completedAt": "2026-12-10T08:34:29.662Z",
+        "completedAt": "2026-12-10T09:23:49.200Z",
         "sourceChecks": [
           {
             "name": "LinkedIn Jobs",
@@ -10605,10 +10706,11 @@
             ],
             "resultsReturned": 29,
             "distinctSearchLinks": 29,
-            "individualPages": 2,
+            "individualPages": 3,
             "individualUrls": [
               "https://it.linkedin.com/jobs/view/addetta-addetto-vendite-at-metro-italia-4475231479",
-              "https://it.linkedin.com/jobs/view/raw-material-manager-pelletteria-at-consea-group-4495032216"
+              "https://it.linkedin.com/jobs/view/raw-material-manager-pelletteria-at-consea-group-4495032216",
+              "https://it.linkedin.com/jobs/view/opportunit%C3%A0-professionali-addetta-addetto-ai-servizi-mensa-ristorazione-scolastica-firenze-zona-novoli-12-26-14064-at-camst-group-4499341055"
             ],
             "pages": [
               {
@@ -10776,7 +10878,31 @@
               "HTTP Error 429: Too Many Requests",
               "HTTP Error 999: Unknown"
             ],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=addetto%20mensa&location=Firenze&start=50",
+              "resolvedUrl": null,
+              "pageAttempts": 2,
+              "error": "HTTP Error 429: Too Many Requests",
+              "newDetailLinks": 0,
+              "details": [
+                {
+                  "url": "https://it.linkedin.com/jobs/view/opportunit%C3%A0-professionali-addetta-addetto-ai-servizi-mensa-ristorazione-scolastica-firenze-zona-novoli-12-26-14064-at-camst-group-4499341055",
+                  "individual": true,
+                  "method": "scheda individuale aperta tramite ricerca web"
+                }
+              ],
+              "limit": 12,
+              "searchFallback": {
+                "query": "site:it.linkedin.com/jobs/view (mensa OR banco OR confezionamento OR magazzino) (Reggello OR Montevarchi OR Figline OR Firenze OR Arezzo) dicembre 2026",
+                "results": 6,
+                "opened": [
+                  "https://it.linkedin.com/jobs/view/opportunit%C3%A0-professionali-addetta-addetto-ai-servizi-mensa-ristorazione-scolastica-firenze-zona-novoli-12-26-14064-at-camst-group-4499341055",
+                  "https://it.linkedin.com/jobs/view/it-specialist-at-risorse-professional-4476006388",
+                  "https://it.linkedin.com/jobs/view/impiegato-a-ufficio-amministrativo-at-adecco-4488213466"
+                ]
+              }
+            }
           },
           {
             "name": "Randstad Italia",
@@ -10797,7 +10923,7 @@
             ],
             "resultsReturned": 32,
             "distinctSearchLinks": 32,
-            "individualPages": 8,
+            "individualPages": 20,
             "individualUrls": [
               "https://www.randstad.it/offerte-lavoro/macchinista-di-produzione-pelletteria-borse_scandicci_48f98cab-fdcf-4a48-8f07-f1d1e7c199de/",
               "https://www.randstad.it/offerte-lavoro/operaio-di-produzione-settore-chimicolegge-6899invalidita-civile-mfnb_firenze_21dc3c58-d256-4784-b34d-0c94e223df8a/",
@@ -10806,7 +10932,19 @@
               "https://www.randstad.it/offerte-lavoro/operatore-di-linea-mfnb_castiglion-fiorentino_71e58c9f-7673-4af7-bb51-62a900be683e/",
               "https://www.randstad.it/offerte-lavoro/operaio-agricolo-mfnb_arezzo_727f9a13-fc25-4c1f-9188-9586c90bf9c3/",
               "https://www.randstad.it/offerte-lavoro/addetto-alla-ristorazione-mfnb_arezzo_5ae4d80c-1f4a-4e23-a3ba-46e3aeaf9122/",
-              "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/"
+              "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/",
+              "https://www.randstad.it/offerte-lavoro/infermiere-mfnb_arezzo_b473fd25-6710-4d7c-ab68-4625064356e5/",
+              "https://www.randstad.it/offerte-lavoro/pulimentatore_arezzo_a9106bbe-a4e9-483c-be63-0244c47e0351/",
+              "https://www.randstad.it/offerte-lavoro/addetto-allo-stiro-mfnb_arezzo_0acfa032-6494-4359-a6a9-af9e4bb82ba2/",
+              "https://www.randstad.it/offerte-lavoro/manutentore-termoidraulico_arezzo_604a6d32-c89e-4bca-b79c-0df03943db11/",
+              "https://www.randstad.it/offerte-lavoro/banconista-di-macelleria-mfnb_arezzo_ab52b090-568e-457b-ab1f-43c8c50f1df9/",
+              "https://www.randstad.it/offerte-lavoro/autista-magazziniere-mfnb_arezzo_4d6be4db-0ff3-479e-84cf-466b639ef407/",
+              "https://www.randstad.it/offerte-lavoro/cuoco-mfnb_arezzo_4fc285a3-cc54-4c57-8f53-8b510f420a9a/",
+              "https://www.randstad.it/offerte-lavoro/tecnico-di-radiologia_arezzo_2ff8f45a-0229-4706-8208-81a91ca306d0/",
+              "https://www.randstad.it/offerte-lavoro/addetto-pulizie-industriali-valdarno_arezzo_408362e0-2347-4b3c-98b2-3e41f59ee38f/",
+              "https://www.randstad.it/offerte-lavoro/addetto-pulizie-lucignano-arezzo_arezzo_e4ea34b2-5a49-4bba-928f-0c5446df5b75/",
+              "https://www.randstad.it/offerte-lavoro/addetto-alle-vendite-gdo-mfnb-arezzo-ar_arezzo_c6ab2275-e50b-4367-bab2-8dd7eb37cd34/",
+              "https://www.randstad.it/offerte-lavoro/operaio-macelleria-mfnb_arezzo_2e9facc5-c6ee-4887-9881-4108d6fdcaa2/"
             ],
             "pages": [
               {
@@ -10926,7 +11064,89 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo otto risultati per gruppo. URL di paginazione tentati registrati nelle pagine. Copertura non esaustiva.",
             "errors": [],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/page-3/",
+              "resolvedUrl": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/",
+              "pageAttempts": 1,
+              "error": null,
+              "newDetailLinks": 26,
+              "details": [
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/infermiere-mfnb_arezzo_b473fd25-6710-4d7c-ab68-4625064356e5/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/pulimentatore_arezzo_a9106bbe-a4e9-483c-be63-0244c47e0351/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-allo-stiro-mfnb_arezzo_0acfa032-6494-4359-a6a9-af9e4bb82ba2/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/manutentore-termoidraulico_arezzo_604a6d32-c89e-4bca-b79c-0df03943db11/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/banconista-di-macelleria-mfnb_arezzo_ab52b090-568e-457b-ab1f-43c8c50f1df9/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/autista-magazziniere-mfnb_arezzo_4d6be4db-0ff3-479e-84cf-466b639ef407/",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/cuoco-mfnb_arezzo_4fc285a3-cc54-4c57-8f53-8b510f420a9a/",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/tecnico-di-radiologia_arezzo_2ff8f45a-0229-4706-8208-81a91ca306d0/",
+                  "attempts": 2,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-pulizie-industriali-valdarno_arezzo_408362e0-2347-4b3c-98b2-3e41f59ee38f/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-pulizie-lucignano-arezzo_arezzo_e4ea34b2-5a49-4bba-928f-0c5446df5b75/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/addetto-alle-vendite-gdo-mfnb-arezzo-ar_arezzo_c6ab2275-e50b-4367-bab2-8dd7eb37cd34/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.randstad.it/offerte-lavoro/operaio-macelleria-mfnb_arezzo_2e9facc5-c6ee-4887-9881-4108d6fdcaa2/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                }
+              ],
+              "limit": 12
+            }
           },
           {
             "name": "Gi Group",
@@ -10947,12 +11167,24 @@
             ],
             "resultsReturned": 31,
             "distinctSearchLinks": 30,
-            "individualPages": 4,
+            "individualPages": 16,
             "individualUrls": [
               "https://www.gigroup.it/offerte-lavoro-dettaglio/sansepolcro-arezzo-operaio-a-addetto-a-ai-macchinari-per-la-lavorazione-del-legno/1402783/",
               "https://www.gigroup.it/offerte-lavoro-dettaglio/scandicci-firenze-addetto-a-allo-sviluppo-prodotto-pelletteria/1414221/",
               "https://www.gigroup.it/offerte-lavoro-dettaglio/campi-bisenzio-firenze-magazziniere-mulettista/1401427/",
-              "https://www.gigroup.it/offerte-lavoro-dettaglio/foiano-della-chiana-arezzo-addetto-a-al-banco-gastronomia-referente-di-reparto/1402775/"
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/foiano-della-chiana-arezzo-addetto-a-al-banco-gastronomia-referente-di-reparto/1402775/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/alessandria-addetto-addetta-al-magazzino-amazon-alessandria-trn3/1329609/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/fiumicino-roma-addetto-addetta-al-magazzino-amazon-fiumicino-dlz7/1329685/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/san-salvo-chieti-addetto-addetta-al-magazzino-amazon-san-salvo-psr2/1343237/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/castel-san-giovanni-piacenza-addetto-addetta-al-magazzino-amazon-castel-san-giovanni-mxp5/1332317/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/bolzano-allievo-responsabile_gastronomia_frutta-e-verdura_bolzano/1418059/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/desenzano-del-garda-brescia-addetto-vendita-junior-desenzano/1417895/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/torino-tecnico-ambientale/1417891/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/curtatone-mantova-beauty-consultant-curtatone/1417865/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/mantova-addetto-vendita-junior-mantova/1417849/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/cremona-addetto-vendita-junior-cremona/1417835/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/pesaro-pesaro-e-urbino-sales-support-specialist/1418131/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/milano-1-junior-accountant_ciclo-passivo/1418127/"
             ],
             "pages": [
               {
@@ -11082,7 +11314,89 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo otto risultati per gruppo. URL di paginazione tentati registrati nelle pagine. Copertura non esaustiva.",
             "errors": [],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.gigroup.it/offerte-lavoro/toscana/?page=3",
+              "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/",
+              "pageAttempts": 1,
+              "error": null,
+              "newDetailLinks": 17,
+              "details": [
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/alessandria-addetto-addetta-al-magazzino-amazon-alessandria-trn3/1329609/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/fiumicino-roma-addetto-addetta-al-magazzino-amazon-fiumicino-dlz7/1329685/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/san-salvo-chieti-addetto-addetta-al-magazzino-amazon-san-salvo-psr2/1343237/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/castel-san-giovanni-piacenza-addetto-addetta-al-magazzino-amazon-castel-san-giovanni-mxp5/1332317/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/bolzano-allievo-responsabile_gastronomia_frutta-e-verdura_bolzano/1418059/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/desenzano-del-garda-brescia-addetto-vendita-junior-desenzano/1417895/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/torino-tecnico-ambientale/1417891/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/curtatone-mantova-beauty-consultant-curtatone/1417865/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/mantova-addetto-vendita-junior-mantova/1417849/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/cremona-addetto-vendita-junior-cremona/1417835/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/pesaro-pesaro-e-urbino-sales-support-specialist/1418131/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/milano-1-junior-accountant_ciclo-passivo/1418127/",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                }
+              ],
+              "limit": 12
+            }
           },
           {
             "name": "Indeed Italia",
@@ -11103,7 +11417,7 @@
             ],
             "resultsReturned": 32,
             "distinctSearchLinks": 32,
-            "individualPages": 109,
+            "individualPages": 114,
             "individualUrls": [
               "https://it.indeed.com/viewjob?jk=a62eee5f518d495a",
               "https://it.indeed.com/viewjob?jk=05f5577dec67ec6b",
@@ -11213,7 +11527,12 @@
               "https://it.indeed.com/viewjob?jk=5857defbc4c8955b",
               "https://it.indeed.com/viewjob?jk=0c9a512dd1838f87",
               "https://it.indeed.com/viewjob?jk=9ba61e2adb2fbb09",
-              "https://it.indeed.com/viewjob?jk=a2e69c4bdd8c27cd"
+              "https://it.indeed.com/viewjob?jk=a2e69c4bdd8c27cd",
+              "https://it.indeed.com/viewjob?jk=95bcd71f63120430",
+              "https://it.indeed.com/viewjob?jk=622f4aa752c4452a",
+              "https://it.indeed.com/viewjob?jk=0a86335e93a56b3b",
+              "https://it.indeed.com/viewjob?jk=0a5272e0ab87994e",
+              "https://it.indeed.com/viewjob?jk=418f4be21c19a271"
             ],
             "pages": [
               {
@@ -12443,7 +12762,53 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo otto risultati per gruppo. URL di paginazione tentati registrati nelle pagine. Copertura non esaustiva.",
             "errors": [],
-            "published": 13
+            "published": 14,
+            "recovery": {
+              "page": "https://it.indeed.com/jobs?q=addetto+mensa&l=Firenze&start=20",
+              "resolvedUrl": "https://it.indeed.com/jobs?q=addetto+mensa&l=Firenze&start=20",
+              "pageAttempts": 1,
+              "error": null,
+              "newDetailLinks": 6,
+              "details": [
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=789abcdef0123456",
+                  "attempts": 2,
+                  "error": "HTTP Error 404: Not Found",
+                  "individual": false
+                },
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=95bcd71f63120430",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=622f4aa752c4452a",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=0a86335e93a56b3b",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=0a5272e0ab87994e",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://it.indeed.com/viewjob?jk=418f4be21c19a271",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                }
+              ],
+              "limit": 12
+            }
           },
           {
             "name": "Adecco Italia",
@@ -12626,7 +12991,25 @@
             "errors": [
               "HTTP Error 410: Gone"
             ],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.adecco.com/it-it/cerca-lavoro?location=Firenze&page=3",
+              "resolvedUrl": null,
+              "pageAttempts": 2,
+              "error": "The read operation timed out",
+              "newDetailLinks": 0,
+              "details": [],
+              "limit": 12,
+              "searchFallback": {
+                "query": "site:adecco.com/it-it/cerca-lavoro (mensa OR banco OR confezionamento OR magazzino) (Reggello OR Montevarchi OR Figline OR Firenze OR Arezzo) dicembre 2026",
+                "results": 6,
+                "opened": [
+                  "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-mensa-scolastica-m-f-sesto-fiorentino-firenze/3102-2091",
+                  "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-mensa-scolastica-m-f-barberino-di-mugello-firenze/3102-2096",
+                  "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-servizio-mensa-scolastica-m-f-calenzano-firenze/3102-2095"
+                ]
+              }
+            }
           },
           {
             "name": "Manpower Italia",
@@ -12647,7 +13030,7 @@
             ],
             "resultsReturned": 32,
             "distinctSearchLinks": 29,
-            "individualPages": 11,
+            "individualPages": 21,
             "individualUrls": [
               "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/engineering/addettiepreparazionemontaggioamacchinaeassemblaggiopelletterialuxurybagnoaripoli/1071781",
               "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/design-e-creativita/academy-addettie-al-montaggio-borse/1072643",
@@ -12659,7 +13042,17 @@
               "https://www.manpower.it/it/annuncio-lavoro/tessile-abbigliamento/acquisti/addettoa-vendita-part-time/1066402",
               "https://www.manpower.it/it/annuncio-lavoro/gdo/amministrazione/addettie-supermercato-arezzo/1066482",
               "https://www.manpower.it/it/annuncio-lavoro/chimico-farmaceutico/sector/operatoretrice-di-confezionamento-farmaceutico/1054469",
-              "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addetti-e-addette-banco-gastronomia-gdo-firenze/1037165"
+              "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addetti-e-addette-banco-gastronomia-gdo-firenze/1037165",
+              "https://www.manpower.it/it/annuncio-lavoro/manifattura/produzione/carpentiere-metallico-junior/1073404",
+              "https://www.manpower.it/it/annuncio-lavoro/turismo-e-spettacolo/amministrazione/steward/1073405",
+              "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/banchisti-attrezzisti-stampi/1073406",
+              "https://www.manpower.it/it/annuncio-lavoro/consulenza-e-servizi/amministrazione/contabile-esperta/1050526",
+              "https://www.manpower.it/it/annuncio-lavoro/costruzioni/produzione/operaio/1073394",
+              "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/operaie-di-pelletteria-accademia/1073396",
+              "https://www.manpower.it/it/annuncio-lavoro/manifattura/produzione/addettoa-al-caricoscarico-e-controllo-qualita-cnc/1073309",
+              "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/buyer-lavorazioni-meccaniche/1073391",
+              "https://www.manpower.it/it/annuncio-lavoro/industria-leggera/artigianato/operai-addetti-al-confezionamento-alimentare/1073393",
+              "https://www.manpower.it/it/annuncio-lavoro/gdo/engineering/addetto-banco-macelleria/1073388"
             ],
             "pages": [
               {
@@ -12800,7 +13193,77 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo otto risultati per gruppo. URL di paginazione tentati registrati nelle pagine. Copertura non esaustiva.",
             "errors": [],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.manpower.it/it/trova-lavoro?locations=Firenze&page=3",
+              "resolvedUrl": "https://www.manpower.it/it/trova-lavoro?locations=Firenze&page=3",
+              "pageAttempts": 1,
+              "error": null,
+              "newDetailLinks": 10,
+              "details": [
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/manifattura/produzione/carpentiere-metallico-junior/1073404",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/turismo-e-spettacolo/amministrazione/steward/1073405",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/banchisti-attrezzisti-stampi/1073406",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/consulenza-e-servizi/amministrazione/contabile-esperta/1050526",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/costruzioni/produzione/operaio/1073394",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/operaie-di-pelletteria-accademia/1073396",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/manifattura/produzione/addettoa-al-caricoscarico-e-controllo-qualita-cnc/1073309",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/buyer-lavorazioni-meccaniche/1073391",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/industria-leggera/artigianato/operai-addetti-al-confezionamento-alimentare/1073393",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/engineering/addetto-banco-macelleria/1073388",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                }
+              ],
+              "limit": 12
+            }
           },
           {
             "name": "Synergie Italia",
@@ -12821,11 +13284,12 @@
             ],
             "resultsReturned": 27,
             "distinctSearchLinks": 25,
-            "individualPages": 3,
+            "individualPages": 4,
             "individualUrls": [
               "https://www.synergie-italia.it/candidato/offerte-di-lavoro/prototipista-pelletteria-365550",
               "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alla-produzione-settore-alta-moda-365268",
-              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-part-time-firenze-sud-364559"
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-part-time-firenze-sud-364559",
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-servizi-mensa-firenze-nord-365350"
             ],
             "pages": [
               {
@@ -12979,7 +13443,31 @@
             "errors": [
               "HTTP Error 404: Not Found"
             ],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.synergie-italia.it/candidato/offerte-di-lavoro?start=20",
+              "resolvedUrl": "https://www.synergie-italia.it/candidato/offerte-di-lavoro?start=20",
+              "pageAttempts": 1,
+              "error": null,
+              "newDetailLinks": 0,
+              "details": [
+                {
+                  "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-servizi-mensa-firenze-nord-365350",
+                  "individual": true,
+                  "method": "scheda individuale aperta tramite ricerca web"
+                }
+              ],
+              "limit": 12,
+              "searchFallback": {
+                "query": "site:synergie-italia.it/candidato/offerte-di-lavoro (mensa OR banco OR confezionamento OR magazzino) (Reggello OR Montevarchi OR Figline OR Firenze OR Arezzo) dicembre 2026",
+                "results": 3,
+                "opened": [
+                  "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-servizi-mensa-firenze-nord-365350",
+                  "https://www.synergie-italia.it/candidato/offerte-di-lavoro?page=2",
+                  "https://www.synergie-italia.it/candidato/offerte-di-lavoro/offerte-di-lavoro-per-turismo-alberghiero-e-ristorazione?page=12"
+                ]
+              }
+            }
           },
           {
             "name": "Openjobmetis",
@@ -13154,7 +13642,25 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo otto risultati per gruppo. URL di paginazione tentati registrati nelle pagine. Copertura non esaustiva.",
             "errors": [],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://openjobmetis.it/it/candidati/offerte-di-lavoro?page=2",
+              "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro?page=2",
+              "pageAttempts": 1,
+              "error": null,
+              "newDetailLinks": 0,
+              "details": [],
+              "limit": 12,
+              "searchFallback": {
+                "query": "site:openjobmetis.it/it/candidati/offerte-di-lavoro (mensa OR banco OR confezionamento OR magazzino) (Reggello OR Montevarchi OR Figline OR Firenze OR Arezzo) dicembre 2026",
+                "results": 5,
+                "opened": [
+                  "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-banco-bar-e-gastronomia-part-time-136017",
+                  "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-bar-e-gestione-cassa-139590",
+                  "https://openjobmetis.it/it/candidati/offerte-di-lavoro/2-addetti-mensa-e-lavaggio-stoviglie-139604"
+                ]
+              }
+            }
           },
           {
             "name": "Michael Page Italia",
@@ -13175,10 +13681,22 @@
             ],
             "resultsReturned": 18,
             "distinctSearchLinks": 18,
-            "individualPages": 2,
+            "individualPages": 14,
             "individualUrls": [
               "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139?%3Fjaj=solr-similar-jobs&aplitrak_email=TGlsaWFuYUZyYW56ZXNlLjA4MDgyLjU0MDNAcGFnZWl0LmFwbGl0cmFrLmNvbQ&jaj=solr-similar-jobs&ng-jn=job-detail&ng-src=other-users-applied",
-              "https://www.michaelpage.it/job-detail/data-analyst/ref/jn-112026-7150694?jaj=solr-similar-jobs&land=external&ng-jn=job-detail&ng-src=other-users-applied"
+              "https://www.michaelpage.it/job-detail/data-analyst/ref/jn-112026-7150694?jaj=solr-similar-jobs&land=external&ng-jn=job-detail&ng-src=other-users-applied",
+              "https://www.michaelpage.it/job-detail/operativo-terra-internazionale-novara/ref/jn-102026-7133884",
+              "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-092026-7108056",
+              "https://www.michaelpage.it/job-detail/solution-designer-piacenza/ref/jn-102026-7133955",
+              "https://www.michaelpage.it/job-detail/operativo-export-aereo-milano-ovest/ref/jn-102026-7118543",
+              "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-102026-7131178",
+              "https://www.michaelpage.it/job-detail/operativo-import-aereo-segrate/ref/jn-092026-7106445",
+              "https://www.michaelpage.it/job-detail/operativo-export-aereo-milano-citt%C3%A0/ref/jn-102026-7133763",
+              "https://www.michaelpage.it/job-detail/operativo-import-mare-con-inglese-legnano/ref/jn-112026-7146283",
+              "https://www.michaelpage.it/job-detail/operativo-import-export-mare-malpensa/ref/jn-092026-7104263",
+              "https://www.michaelpage.it/job-detail/customs-operation-supervisor-malpensa/ref/jn-092026-7105467",
+              "https://www.michaelpage.it/job-detail/operativo-customer-service-trasporti-terrestri-napoli/ref/jn-122026-7158415",
+              "https://www.michaelpage.it/job-detail/operativo-export-aereo-segrate/ref/jn-112026-7139310"
             ],
             "pages": [
               {
@@ -13232,11 +13750,93 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo otto risultati per gruppo. URL di paginazione tentati registrati nelle pagine. Copertura non esaustiva.",
             "errors": [],
-            "published": 0
+            "published": 0,
+            "recovery": {
+              "page": "https://www.michaelpage.it/jobs/logistics?page=2",
+              "resolvedUrl": "https://www.michaelpage.it/jobs/logistics?page=2",
+              "pageAttempts": 1,
+              "error": null,
+              "newDetailLinks": 30,
+              "details": [
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-terra-internazionale-novara/ref/jn-102026-7133884",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-092026-7108056",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/solution-designer-piacenza/ref/jn-102026-7133955",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-aereo-milano-ovest/ref/jn-102026-7118543",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-mare-segrate/ref/jn-102026-7131178",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-import-aereo-segrate/ref/jn-092026-7106445",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-aereo-milano-citt%C3%A0/ref/jn-102026-7133763",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-import-mare-con-inglese-legnano/ref/jn-112026-7146283",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-import-export-mare-malpensa/ref/jn-092026-7104263",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/customs-operation-supervisor-malpensa/ref/jn-092026-7105467",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-customer-service-trasporti-terrestri-napoli/ref/jn-122026-7158415",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                },
+                {
+                  "url": "https://www.michaelpage.it/job-detail/operativo-export-aereo-segrate/ref/jn-112026-7139310",
+                  "attempts": 1,
+                  "error": null,
+                  "individual": true
+                }
+              ],
+              "limit": 12
+            }
           },
           {
             "name": "Lavoro per Te Toscana",
-            "status": "unavailable",
+            "status": "verified",
             "queries": [
               "site:lavoro.regione.toscana.it (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
               "site:lavoro.regione.toscana.it (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
@@ -13253,8 +13853,31 @@
             ],
             "resultsReturned": 24,
             "distinctSearchLinks": 21,
-            "individualPages": 0,
-            "individualUrls": [],
+            "individualPages": 22,
+            "individualUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI304308",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303804",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI304367",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303770",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI305941",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306200",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI305613",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306195",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306183",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303260",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI305510",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303817",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI304655",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI302686",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI302640",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306614",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306644",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306403",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306405",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306383",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306453",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306437"
+            ],
             "pages": [
               {
                 "i": 9,
@@ -13339,7 +13962,293 @@
             ],
             "pagination": "Ricerca indicizzata in quattro gruppi, massimo otto risultati per gruppo. URL di paginazione tentati registrati nelle pagine. Copertura non esaustiva.",
             "errors": [],
-            "published": 0
+            "published": 3,
+            "recovery": {
+              "queries": [
+                {
+                  "query": "addetto vendita",
+                  "total": 0,
+                  "distinctCodes": 0,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "commessa",
+                  "total": 2,
+                  "distinctCodes": 2,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "cassiere",
+                  "total": 2,
+                  "distinctCodes": 2,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "supermercato",
+                  "total": 4,
+                  "distinctCodes": 4,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "GDO",
+                  "total": 3,
+                  "distinctCodes": 3,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "alimentari",
+                  "total": 6,
+                  "distinctCodes": 6,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "surgelati",
+                  "total": 0,
+                  "distinctCodes": 0,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "banco gastronomia",
+                  "total": 6,
+                  "distinctCodes": 6,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "barista",
+                  "total": 17,
+                  "distinctCodes": 18,
+                  "pageSize": 100,
+                  "additionalPageRequests": 1
+                },
+                {
+                  "query": "banconista",
+                  "total": 7,
+                  "distinctCodes": 7,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "ristorazione",
+                  "total": 95,
+                  "distinctCodes": 95,
+                  "pageSize": 100,
+                  "additionalPageRequests": 1
+                },
+                {
+                  "query": "addetto mensa",
+                  "total": 0,
+                  "distinctCodes": 0,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "porzionamento pasti",
+                  "total": 0,
+                  "distinctCodes": 0,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "distribuzione pasti",
+                  "total": 1,
+                  "distinctCodes": 1,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "confezionamento",
+                  "total": 30,
+                  "distinctCodes": 30,
+                  "pageSize": 100,
+                  "additionalPageRequests": 1
+                },
+                {
+                  "query": "pelletteria",
+                  "total": 22,
+                  "distinctCodes": 22,
+                  "pageSize": 100,
+                  "additionalPageRequests": 1
+                },
+                {
+                  "query": "operaio produzione",
+                  "total": 0,
+                  "distinctCodes": 0,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "magazziniere",
+                  "total": 23,
+                  "distinctCodes": 23,
+                  "pageSize": 100,
+                  "additionalPageRequests": 1
+                },
+                {
+                  "query": "ricevimento merci",
+                  "total": 0,
+                  "distinctCodes": 0,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "smistamento merci",
+                  "total": 0,
+                  "distinctCodes": 0,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                },
+                {
+                  "query": "servizi operativi",
+                  "total": 0,
+                  "distinctCodes": 0,
+                  "pageSize": 10,
+                  "additionalPageRequests": 0
+                }
+              ],
+              "details": [
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI304308",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303804",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI304367",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303770",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI305941",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306200",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI305613",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306195",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306183",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303260",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI305510",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303817",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI304655",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI302686",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI302640",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306614",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306644",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306403",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306405",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306383",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306453",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                },
+                {
+                  "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306437",
+                  "individual": true,
+                  "error": null,
+                  "attempts": 1
+                }
+              ],
+              "page": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml"
+            }
           }
         ],
         "sourcesAttempted": [
@@ -13363,12 +14272,11 @@
           "Manpower Italia",
           "Synergie Italia",
           "Openjobmetis",
-          "Michael Page Italia"
-        ],
-        "sourcesUnavailable": [
+          "Michael Page Italia",
           "Lavoro per Te Toscana"
         ],
-        "requiredSourcesChecked": 9,
+        "sourcesUnavailable": [],
+        "requiredSourcesChecked": 10,
         "newJobIds": [
           "indeed-1b37835e4ffc095a",
           "indeed-ff015b8c64a4680c",
@@ -13382,19 +14290,33 @@
           "indeed-43e2be8100f378f3",
           "indeed-f063f2b51a88e79f",
           "indeed-d2a5479ec3aa98d2",
-          "indeed-580f7e4b00a71981"
+          "indeed-580f7e4b00a71981",
+          "arti-fi303817",
+          "arti-fi304308",
+          "arti-fi305613",
+          "indeed-622f4aa752c4452a"
         ],
-        "verifiedNewJobs": 13,
-        "activeJobs": 333,
-        "notes": "Toscana Lavoro ha restituito elenchi senza schede individuali consultabili. Paginazione parziale. Le schede scadute e le sedi non dimostrate sono escluse dalle nuove offerte.",
+        "verifiedNewJobs": 17,
+        "activeJobs": 337,
+        "notes": "Verificate schede individuali su tutti i portali, comprese 22 schede di Toscana Lavoro. Copertura parziale per i limiti di paginazione. Conservati i risultati della prima pubblicazione.",
         "recoveryHistory": [],
         "recovery": {
-          "status": "running",
+          "status": "partial",
           "scheduledFor": "2026-12-10T09:30:00+01:00",
           "startedAt": "2026-12-10T09:19:34.540Z",
-          "heartbeatAt": "2026-12-10T09:19:34.540Z",
+          "heartbeatAt": "2026-12-10T09:23:49.200Z",
           "previousStatus": "partial",
-          "previousCompletedAt": "2026-12-10T08:34:29.662Z"
+          "previousCompletedAt": "2026-12-10T08:34:29.662Z",
+          "completedAt": "2026-12-10T09:23:49.200Z",
+          "newJobs": 4,
+          "verifiedNewJobs": 4,
+          "newJobIds": [
+            "arti-fi303817",
+            "arti-fi304308",
+            "arti-fi305613",
+            "indeed-622f4aa752c4452a"
+          ],
+          "notes": "Toscana Lavoro interrogato dal modulo Cerca con le 21 parole chiave e pagine fino a 100 righe, poi filtrato per comune. Paginazione degli altri portali limitata; LinkedIn 429 anche al secondo tentativo. Verifica Camst Novoli duplicata tramite scheda LinkedIn."
         }
       }
     },
