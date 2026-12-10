@@ -14552,7 +14552,7 @@
       "15:30": {
         "scheduledFor": "2026-12-10T15:30:00+01:00",
         "startedAt": "2026-12-10T14:33:08.283Z",
-        "heartbeatAt": "2026-12-10T15:18:45.332Z",
+        "heartbeatAt": "2026-12-10T15:20:21.372Z",
         "status": "running",
         "delaySeconds": 188,
         "newJobs": 10,
@@ -14691,7 +14691,141 @@
           ],
           "uniqueCandidates": 72,
           "individualPages": 70,
-          "published": 10
+          "published": 10,
+          "recovery": {
+            "location": "Figline e Incisa Valdarno",
+            "country": "IT",
+            "radiusMiles": 3,
+            "uniqueCandidates": 46,
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "results": 10,
+                "total": 16,
+                "error": null
+              },
+              {
+                "query": "commessa",
+                "results": 8,
+                "total": 9,
+                "error": null
+              },
+              {
+                "query": "cassiere",
+                "results": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "supermercato",
+                "results": 4,
+                "total": 8,
+                "error": null
+              },
+              {
+                "query": "GDO",
+                "results": 4,
+                "total": 8,
+                "error": null
+              },
+              {
+                "query": "alimentari",
+                "results": 10,
+                "total": 15,
+                "error": null
+              },
+              {
+                "query": "surgelati",
+                "results": 1,
+                "total": 1,
+                "error": null
+              },
+              {
+                "query": "banco gastronomia",
+                "results": 1,
+                "total": 1,
+                "error": null
+              },
+              {
+                "query": "barista",
+                "results": 4,
+                "total": 5,
+                "error": null
+              },
+              {
+                "query": "banconista",
+                "results": 3,
+                "total": 4,
+                "error": null
+              },
+              {
+                "query": "ristorazione",
+                "results": 10,
+                "total": 75,
+                "error": null
+              },
+              {
+                "query": "addetto mensa",
+                "results": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "porzionamento pasti",
+                "results": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "distribuzione pasti",
+                "results": 3,
+                "total": 4,
+                "error": null
+              },
+              {
+                "query": "confezionamento",
+                "results": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "pelletteria",
+                "results": 1,
+                "total": 4,
+                "error": null
+              },
+              {
+                "query": "operaio produzione",
+                "results": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "magazziniere",
+                "results": 1,
+                "total": 4,
+                "error": null
+              },
+              {
+                "query": "ricevimento merci",
+                "results": 1,
+                "total": 1,
+                "error": null
+              },
+              {
+                "query": "smistamento merci",
+                "results": 0,
+                "total": 0,
+                "error": null
+              },
+              {
+                "query": "servizi operativi",
+                "results": 10,
+                "total": 42,
+                "error": null
+              }
+            ]
+          }
         },
         "linkedinProbe": {
           "queries": [
@@ -14730,7 +14864,11 @@
           "errors": [
             "HTTP Error 404: Not Found",
             "HTTP Error 429: Too Many Requests"
-          ]
+          ],
+          "recovery": {
+            "page": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=addetto%20mensa&location=Firenze&start=75",
+            "status": "verifica paginazione in corso"
+          }
         },
         "completedAt": "2026-12-10T14:37:05.931Z",
         "sourceChecks": [
@@ -17878,7 +18016,7 @@
           "status": "running",
           "startedAt": "2026-12-10T15:18:45.332Z",
           "scheduledFor": "2026-12-10T15:30:00+01:00",
-          "heartbeatAt": "2026-12-10T15:18:45.332Z",
+          "heartbeatAt": "2026-12-10T15:20:21.372Z",
           "previousStatus": "partial",
           "previousCompletedAt": "2026-12-10T14:37:05.931Z"
         }
