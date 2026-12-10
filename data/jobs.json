@@ -14318,6 +14318,15 @@
           ],
           "notes": "Toscana Lavoro interrogato dal modulo Cerca con le 21 parole chiave e pagine fino a 100 righe, poi filtrato per comune. Paginazione degli altri portali limitata; LinkedIn 429 anche al secondo tentativo. Verifica Camst Novoli duplicata tramite scheda LinkedIn."
         }
+      },
+      "15:30": {
+        "scheduledFor": "2026-12-10T15:30:00+01:00",
+        "startedAt": "2026-12-10T14:33:08.283Z",
+        "heartbeatAt": "2026-12-10T14:33:08.283Z",
+        "status": "running",
+        "delaySeconds": 188,
+        "newJobs": null,
+        "requiredSourcesTotal": 10
       }
     },
     "history": {
