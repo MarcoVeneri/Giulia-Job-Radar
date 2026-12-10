@@ -14552,8 +14552,8 @@
       "15:30": {
         "scheduledFor": "2026-12-10T15:30:00+01:00",
         "startedAt": "2026-12-10T14:33:08.283Z",
-        "heartbeatAt": "2026-12-10T14:37:05.931Z",
-        "status": "partial",
+        "heartbeatAt": "2026-12-10T15:18:45.332Z",
+        "status": "running",
         "delaySeconds": 188,
         "newJobs": 10,
         "requiredSourcesTotal": 10,
@@ -17873,7 +17873,15 @@
         ],
         "verifiedNewJobs": 10,
         "activeJobs": 347,
-        "notes": "Tutte le fonti tentate. Verifiche per pagina e limiti registrati, paginazione non esaustiva. Su Toscana Lavoro eseguite anche le 21 ricerche native."
+        "notes": "Tutte le fonti tentate. Verifiche per pagina e limiti registrati, paginazione non esaustiva. Su Toscana Lavoro eseguite anche le 21 ricerche native.",
+        "recovery": {
+          "status": "running",
+          "startedAt": "2026-12-10T15:18:45.332Z",
+          "scheduledFor": "2026-12-10T15:30:00+01:00",
+          "heartbeatAt": "2026-12-10T15:18:45.332Z",
+          "previousStatus": "partial",
+          "previousCompletedAt": "2026-12-10T14:37:05.931Z"
+        }
       }
     },
     "history": {
