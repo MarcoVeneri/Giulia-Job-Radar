@@ -10422,10 +10422,10 @@
     "date": "2026-12-10",
     "runs": {
       "09:30": {
-        "status": "partial",
+        "status": "running",
         "scheduledFor": "2026-12-10T09:30:00+01:00",
         "startedAt": "2026-12-10T08:30:06.949Z",
-        "heartbeatAt": "2026-12-10T08:34:29.662Z",
+        "heartbeatAt": "2026-12-10T09:19:34.540Z",
         "delaySeconds": 7,
         "requiredSourcesTotal": 10,
         "newJobs": 13,
@@ -13386,7 +13386,16 @@
         ],
         "verifiedNewJobs": 13,
         "activeJobs": 333,
-        "notes": "Toscana Lavoro ha restituito elenchi senza schede individuali consultabili. Paginazione parziale. Le schede scadute e le sedi non dimostrate sono escluse dalle nuove offerte."
+        "notes": "Toscana Lavoro ha restituito elenchi senza schede individuali consultabili. Paginazione parziale. Le schede scadute e le sedi non dimostrate sono escluse dalle nuove offerte.",
+        "recoveryHistory": [],
+        "recovery": {
+          "status": "running",
+          "scheduledFor": "2026-12-10T09:30:00+01:00",
+          "startedAt": "2026-12-10T09:19:34.540Z",
+          "heartbeatAt": "2026-12-10T09:19:34.540Z",
+          "previousStatus": "partial",
+          "previousCompletedAt": "2026-12-10T08:34:29.662Z"
+        }
       }
     },
     "history": {
