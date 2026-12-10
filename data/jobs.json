@@ -14322,11 +14322,179 @@
       "15:30": {
         "scheduledFor": "2026-12-10T15:30:00+01:00",
         "startedAt": "2026-12-10T14:33:08.283Z",
-        "heartbeatAt": "2026-12-10T14:33:08.283Z",
+        "heartbeatAt": "2026-12-10T14:34:01.206Z",
         "status": "running",
         "delaySeconds": 188,
         "newJobs": null,
-        "requiredSourcesTotal": 10
+        "requiredSourcesTotal": 10,
+        "indeedConnector": {
+          "location": "Arezzo",
+          "country": "IT",
+          "radiusMiles": 3,
+          "queries": [
+            {
+              "query": "addetto vendita",
+              "results": 10,
+              "total": 29,
+              "error": null
+            },
+            {
+              "query": "commessa",
+              "results": 10,
+              "total": 21,
+              "error": null
+            },
+            {
+              "query": "cassiere",
+              "results": 1,
+              "total": 1,
+              "error": null
+            },
+            {
+              "query": "supermercato",
+              "results": 10,
+              "total": 23,
+              "error": null
+            },
+            {
+              "query": "GDO",
+              "results": 10,
+              "total": 25,
+              "error": null
+            },
+            {
+              "query": "alimentari",
+              "results": 10,
+              "total": 14,
+              "error": null
+            },
+            {
+              "query": "surgelati",
+              "results": 2,
+              "total": 2,
+              "error": null
+            },
+            {
+              "query": "banco gastronomia",
+              "results": 1,
+              "total": 2,
+              "error": null
+            },
+            {
+              "query": "barista",
+              "results": 5,
+              "total": 6,
+              "error": null
+            },
+            {
+              "query": "banconista",
+              "results": 10,
+              "total": 13,
+              "error": null
+            },
+            {
+              "query": "ristorazione",
+              "results": 10,
+              "total": 85,
+              "error": null
+            },
+            {
+              "query": "addetto mensa",
+              "results": 0,
+              "total": 0,
+              "error": null
+            },
+            {
+              "query": "porzionamento pasti",
+              "results": 0,
+              "total": 0,
+              "error": null
+            },
+            {
+              "query": "distribuzione pasti",
+              "results": 4,
+              "total": 7,
+              "error": null
+            },
+            {
+              "query": "confezionamento",
+              "results": 1,
+              "total": 5,
+              "error": null
+            },
+            {
+              "query": "pelletteria",
+              "results": 0,
+              "total": 0,
+              "error": null
+            },
+            {
+              "query": "operaio produzione",
+              "results": 10,
+              "total": 23,
+              "error": null
+            },
+            {
+              "query": "magazziniere",
+              "results": 4,
+              "total": 7,
+              "error": null
+            },
+            {
+              "query": "ricevimento merci",
+              "results": 1,
+              "total": 2,
+              "error": null
+            },
+            {
+              "query": "smistamento merci",
+              "results": 0,
+              "total": 0,
+              "error": null
+            },
+            {
+              "query": "servizi operativi",
+              "results": 10,
+              "total": 60,
+              "error": null
+            }
+          ],
+          "uniqueCandidates": 72
+        },
+        "linkedinProbe": {
+          "queries": [
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+          ],
+          "resultsReturned": 35,
+          "individualUrlsAttempted": [
+            "https://it.linkedin.com/jobs/view/assistente-alle-vendite-at-adecco-4488213060",
+            "https://it.linkedin.com/jobs/view/%F0%9F%A7%80-formaggioteca-terroir-firenze-ricerca-addetto-a-al-servizio-in-sala-e-alla-vendita-di-formaggi-e-vini-at-formaggioteca-terroir-4481459941",
+            "https://it.linkedin.com/jobs/view/passione-per-formaggi-e-vino%3F-entra-nel-team-della-formaggioteca-terroir%21-at-formaggioteca-terroir-4481459941",
+            "https://it.linkedin.com/jobs/view/addetto-a-vendite-firenze-nino-friends-italy-at-nino-and-friends-4480478692",
+            "https://it.linkedin.com/jobs/view/vestopazzo-cerca-te%21%21%21-addetta-o-alla-vendita-per-supporto-natalizio-full-time-40h-arezzo-at-vestopazzo-srl-4484374212",
+            "https://it.linkedin.com/jobs/view/addetta-addetto-vendite-at-metro-italia-4475231479",
+            "https://it.linkedin.com/jobs/view/operiaio-a-addetto-a-al-banco-pelletteria-at-axl-s-p-a-agenzia-per-il-lavoro-4476005416",
+            "https://it.linkedin.com/jobs/view/arezzo-ar-operai-e-settore-pelletteria-at-elasio-agenzia-per-il-lavoro-4481747629",
+            "https://it.linkedin.com/jobs/view/raw-material-manager-pelletteria-at-consea-group-4495032216",
+            "https://it.linkedin.com/jobs/view/operai-pelletteria-at-openjobmetis-spa-4461223185",
+            "https://it.linkedin.com/jobs/view/addetto-a-al-magazzino-pelletteria-at-gi-group-4484397121",
+            "https://it.linkedin.com/jobs/view/magazziniere-%E2%80%93-accettazione-merci-at-gi-group-4481892218",
+            "https://it.linkedin.com/jobs/view/magazziniere-a-e-controllo-qualit%C3%A0-at-ali-lavoro-4495310983",
+            "https://it.linkedin.com/jobs/view/magazziniere-a-at-euspert-4494759681",
+            "https://it.linkedin.com/jobs/view/magazziniere-at-castelfalfi-4496322564"
+          ]
+        }
       }
     },
     "history": {
