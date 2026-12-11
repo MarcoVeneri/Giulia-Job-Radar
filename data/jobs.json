@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:22:05.519Z",
+  "generatedAt": "2026-12-11T03:37:52.406664+01:00",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -14685,7 +14685,8 @@
             "indeed-622f4aa752c4452a"
           ],
           "notes": "Toscana Lavoro interrogato dal modulo Cerca con le 21 parole chiave e pagine fino a 100 righe, poi filtrato per comune. Paginazione degli altri portali limitata; LinkedIn 429 anche al secondo tentativo. Verifica Camst Novoli duplicata tramite scheda LinkedIn."
-        }
+        },
+        "employerRecoveryKey": "2026-12-10/09:30"
       },
       "15:30": {
         "scheduledFor": "2026-12-10T15:30:00+01:00",
@@ -36998,10 +36999,34 @@
       },
       "2026-12-10/09:30": {
         "startedAt": "2026-12-11T03:36:47.524198+01:00",
-        "status": "running",
+        "status": "partial",
         "newJobs": null,
-        "sourcesChecked": [],
-        "errors": {}
+        "sourcesChecked": [
+          "Randstad Italia",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia"
+        ],
+        "errors": {
+          "LinkedIn Jobs": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests",
+          "Gi Group": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+          "Openjobmetis": "HTTP Error 404: Not Found; HTTP Error 404: Not Found",
+          "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+        },
+        "entriesRead": {
+          "Randstad Italia": 4,
+          "Adecco Italia": 3,
+          "Manpower Italia": 4,
+          "Synergie Italia": 4
+        },
+        "completedAt": "2026-12-11T03:37:52.406664+01:00",
+        "verifiedNewJobs": 0,
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 4,
+        "activeJobs": 353,
+        "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale."
       }
     }
   }
