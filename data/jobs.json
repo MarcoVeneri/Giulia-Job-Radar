@@ -10885,10 +10885,142 @@
         "status": "running",
         "scheduledFor": "2026-12-11T09:30:00+01:00",
         "startedAt": "2026-12-11T08:36:07.159Z",
-        "heartbeatAt": "2026-12-11T08:36:07.159Z",
+        "heartbeatAt": "2026-12-11T08:36:49.079Z",
         "delaySeconds": 367,
         "requiredSourcesTotal": 10,
-        "newJobs": null
+        "newJobs": null,
+        "indeedConnector": {
+          "country": "IT",
+          "location": "Montevarchi",
+          "radiusMiles": 3,
+          "queries": [
+            {
+              "query": "addetto vendita",
+              "returned": 10,
+              "total": 14
+            },
+            {
+              "query": "commessa",
+              "returned": 7,
+              "total": 8
+            },
+            {
+              "query": "cassiere",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "supermercato",
+              "returned": 7,
+              "total": 13
+            },
+            {
+              "query": "GDO",
+              "returned": 8,
+              "total": 13
+            },
+            {
+              "query": "alimentari",
+              "returned": 9,
+              "total": 12
+            },
+            {
+              "query": "surgelati",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "banco gastronomia",
+              "returned": 1,
+              "total": 1
+            },
+            {
+              "query": "barista",
+              "returned": 4,
+              "total": 5
+            },
+            {
+              "query": "banconista",
+              "returned": 5,
+              "total": 7
+            },
+            {
+              "query": "ristorazione",
+              "returned": 10,
+              "total": 84
+            },
+            {
+              "query": "addetto mensa",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "porzionamento pasti",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "distribuzione pasti",
+              "returned": 1,
+              "total": 2
+            },
+            {
+              "query": "confezionamento",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "pelletteria",
+              "returned": 1,
+              "total": 1
+            },
+            {
+              "query": "operaio produzione",
+              "returned": 6,
+              "total": 8
+            },
+            {
+              "query": "magazziniere",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "ricevimento merci",
+              "returned": 2,
+              "total": 2
+            },
+            {
+              "query": "smistamento merci",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "servizi operativi",
+              "returned": 10,
+              "total": 42
+            }
+          ],
+          "distinctPositions": 54,
+          "pagination": "Prima pagina per query, connettore senza cursore"
+        },
+        "linkedinProbe": {
+          "queries": [
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+          ],
+          "distinctSearchLinks": 36,
+          "status": "in verifica"
+        }
       }
     },
     "history": {
