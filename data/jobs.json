@@ -15346,6 +15346,15 @@
           ],
           "pagination": "Una pagina aggiuntiva per portale dove accessibile. Toscana Lavoro: prima pagina per cinque nuove ricerche native."
         }
+      },
+      "15:30": {
+        "scheduledFor": "2026-12-11T15:30:00+01:00",
+        "startedAt": "2026-12-11T14:31:19.391Z",
+        "heartbeatAt": "2026-12-11T14:31:19.391Z",
+        "status": "running",
+        "delaySeconds": 79,
+        "newJobs": null,
+        "requiredSourcesTotal": 10
       }
     },
     "history": {
