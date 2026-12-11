@@ -11045,10 +11045,10 @@
     "date": "2026-12-11",
     "runs": {
       "09:30": {
-        "status": "partial",
+        "status": "running",
         "scheduledFor": "2026-12-11T09:30:00+01:00",
         "startedAt": "2026-12-11T08:36:07.159Z",
-        "heartbeatAt": "2026-12-11T08:41:56.548Z",
+        "heartbeatAt": "2026-12-11T09:19:24.865Z",
         "delaySeconds": 367,
         "requiredSourcesTotal": 10,
         "newJobs": 7,
@@ -13308,7 +13308,21 @@
         ],
         "verifiedNewJobs": 7,
         "activeJobs": 358,
-        "notes": "Tutti i portali hanno restituito schede individuali. Paginazione incompleta, con errori HTTP e reindirizzamenti. Per Indeed il connettore IT ha cercato le 21 parole chiave su Montevarchi. Ricerche per tutti i gruppi geografici anche sul dominio pubblico."
+        "notes": "Tutti i portali hanno restituito schede individuali. Paginazione incompleta, con errori HTTP e reindirizzamenti. Per Indeed il connettore IT ha cercato le 21 parole chiave su Montevarchi. Ricerche per tutti i gruppi geografici anche sul dominio pubblico.",
+        "recoveryHistory": [
+          {
+            "status": "partial",
+            "completedAt": "2026-12-11T08:41:56.548Z",
+            "newJobs": 7,
+            "heartbeatAt": "2026-12-11T08:41:56.548Z"
+          }
+        ],
+        "recovery": {
+          "scheduledFor": "2026-12-11T09:30:00+01:00",
+          "startedAt": "2026-12-11T09:19:24.865Z",
+          "heartbeatAt": "2026-12-11T09:19:24.865Z",
+          "status": "running"
+        }
       }
     },
     "history": {
