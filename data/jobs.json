@@ -11048,7 +11048,7 @@
         "status": "running",
         "scheduledFor": "2026-12-11T09:30:00+01:00",
         "startedAt": "2026-12-11T08:36:07.159Z",
-        "heartbeatAt": "2026-12-11T09:19:24.865Z",
+        "heartbeatAt": "2026-12-11T09:21:19.456Z",
         "delaySeconds": 367,
         "requiredSourcesTotal": 10,
         "newJobs": 7,
@@ -13320,8 +13320,149 @@
         "recovery": {
           "scheduledFor": "2026-12-11T09:30:00+01:00",
           "startedAt": "2026-12-11T09:19:24.865Z",
-          "heartbeatAt": "2026-12-11T09:19:24.865Z",
-          "status": "running"
+          "heartbeatAt": "2026-12-11T09:21:19.456Z",
+          "status": "running",
+          "indeedConnector": {
+            "country": "IT",
+            "location": "San Giovanni Valdarno",
+            "radiusMiles": 3,
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "returned": 10,
+                "total": 13
+              },
+              {
+                "query": "commessa",
+                "returned": 6,
+                "total": 7
+              },
+              {
+                "query": "cassiere",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "supermercato",
+                "returned": 7,
+                "total": 11
+              },
+              {
+                "query": "GDO",
+                "returned": 7,
+                "total": 11
+              },
+              {
+                "query": "alimentari",
+                "returned": 10,
+                "total": 14
+              },
+              {
+                "query": "surgelati",
+                "returned": 1,
+                "total": 1
+              },
+              {
+                "query": "banco gastronomia",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "barista",
+                "returned": 3,
+                "total": 4
+              },
+              {
+                "query": "banconista",
+                "returned": 3,
+                "total": 4
+              },
+              {
+                "query": "ristorazione",
+                "returned": 10,
+                "total": 82
+              },
+              {
+                "query": "addetto mensa",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "porzionamento pasti",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "distribuzione pasti",
+                "returned": 1,
+                "total": 1
+              },
+              {
+                "query": "confezionamento",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "pelletteria",
+                "returned": 1,
+                "total": 2
+              },
+              {
+                "query": "operaio produzione",
+                "returned": 3,
+                "total": 8
+              },
+              {
+                "query": "magazziniere",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "ricevimento merci",
+                "returned": 1,
+                "total": 2
+              },
+              {
+                "query": "smistamento merci",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "servizi operativi",
+                "returned": 10,
+                "total": 44
+              }
+            ],
+            "individualUrls": [
+              "https://it.indeed.com/viewjob?jk=f7497c280f11f9f8",
+              "https://it.indeed.com/viewjob?jk=34546d468298aa31",
+              "https://it.indeed.com/viewjob?jk=26a55df8a8328a01",
+              "https://it.indeed.com/viewjob?jk=3a7b404254eea2cf",
+              "https://it.indeed.com/viewjob?jk=639d13a5b2efe9e3",
+              "https://it.indeed.com/viewjob?jk=264efb5f20d7e0c4",
+              "https://it.indeed.com/viewjob?jk=935530f42b95045e",
+              "https://it.indeed.com/viewjob?jk=2750cad7cb9c87fa",
+              "https://it.indeed.com/viewjob?jk=7c128021dadb47f3",
+              "https://it.indeed.com/viewjob?jk=9d85defe98cde1d2",
+              "https://it.indeed.com/viewjob?jk=01c80a27d57eed9d",
+              "https://it.indeed.com/viewjob?jk=2da9d2b417f99135",
+              "https://it.indeed.com/viewjob?jk=a7cc0759a3fa2eb3",
+              "https://it.indeed.com/viewjob?jk=36a715f19dbee3d0",
+              "https://it.indeed.com/viewjob?jk=eb37cde219f1cfdf",
+              "https://it.indeed.com/viewjob?jk=e688a1648318af85",
+              "https://it.indeed.com/viewjob?jk=1815425db8cff00b",
+              "https://it.indeed.com/viewjob?jk=0ef7194ccdc448a4",
+              "https://it.indeed.com/viewjob?jk=8d2f6c422d1c3d2c",
+              "https://it.indeed.com/viewjob?jk=9bdfaf05e2541a67"
+            ],
+            "pagination": "Prima pagina per ciascuna parola chiave, connettore senza cursore."
+          },
+          "linkedinProbe": {
+            "page": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=addetto%20mensa&location=Firenze&start=75",
+            "links": 10,
+            "detailsAttempted": 29,
+            "detailsRead": 6
+          }
         }
       }
     },
