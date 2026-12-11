@@ -15511,7 +15511,7 @@
       "15:30": {
         "scheduledFor": "2026-12-11T15:30:00+01:00",
         "startedAt": "2026-12-11T14:31:19.391Z",
-        "heartbeatAt": "2026-12-11T15:15:00.992Z",
+        "heartbeatAt": "2026-12-11T15:16:55.858Z",
         "status": "running",
         "delaySeconds": 79,
         "newJobs": 7,
@@ -18930,7 +18930,169 @@
           "status": "running",
           "scheduledFor": "2026-12-11T15:30:00+01:00",
           "startedAt": "2026-12-11T15:15:00.992Z",
-          "heartbeatAt": "2026-12-11T15:15:00.992Z"
+          "heartbeatAt": "2026-12-11T15:16:55.858Z",
+          "indeedConnector": {
+            "location": "Terranuova Bracciolini",
+            "country": "IT",
+            "radiusMiles": 3,
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "returned": 10,
+                "total": 15
+              },
+              {
+                "query": "commessa",
+                "returned": 8,
+                "total": 8
+              },
+              {
+                "query": "cassiere",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "supermercato",
+                "returned": 10,
+                "total": 15
+              },
+              {
+                "query": "GDO",
+                "returned": 10,
+                "total": 15
+              },
+              {
+                "query": "alimentari",
+                "returned": 10,
+                "total": 15
+              },
+              {
+                "query": "surgelati",
+                "returned": 1,
+                "total": 1
+              },
+              {
+                "query": "banco gastronomia",
+                "returned": 1,
+                "total": 1
+              },
+              {
+                "query": "barista",
+                "returned": 4,
+                "total": 5
+              },
+              {
+                "query": "banconista",
+                "returned": 4,
+                "total": 5
+              },
+              {
+                "query": "ristorazione",
+                "returned": 10,
+                "total": 84
+              },
+              {
+                "query": "addetto mensa",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "porzionamento pasti",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "distribuzione pasti",
+                "returned": 4,
+                "total": 5
+              },
+              {
+                "query": "confezionamento",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "pelletteria",
+                "returned": 1,
+                "total": 2
+              },
+              {
+                "query": "operaio produzione",
+                "returned": 7,
+                "total": 13
+              },
+              {
+                "query": "magazziniere",
+                "returned": 1,
+                "total": 5
+              },
+              {
+                "query": "ricevimento merci",
+                "returned": 2,
+                "total": 2
+              },
+              {
+                "query": "smistamento merci",
+                "returned": 0,
+                "total": 0
+              },
+              {
+                "query": "servizi operativi",
+                "returned": 10,
+                "total": 44
+              }
+            ],
+            "individualUrls": [
+              "https://it.indeed.com/viewjob?jk=f7497c280f11f9f8",
+              "https://it.indeed.com/viewjob?jk=34546d468298aa31",
+              "https://it.indeed.com/viewjob?jk=f1a1372b9c7ad0e4",
+              "https://it.indeed.com/viewjob?jk=c57a2c4108a8fcde",
+              "https://it.indeed.com/viewjob?jk=3a7b404254eea2cf",
+              "https://it.indeed.com/viewjob?jk=7c7ae703b6fa0be1",
+              "https://it.indeed.com/viewjob?jk=264efb5f20d7e0c4",
+              "https://it.indeed.com/viewjob?jk=b063d1f5a30e0623",
+              "https://it.indeed.com/viewjob?jk=639d13a5b2efe9e3",
+              "https://it.indeed.com/viewjob?jk=935530f42b95045e",
+              "https://it.indeed.com/viewjob?jk=9d85defe98cde1d2",
+              "https://it.indeed.com/viewjob?jk=487df7dadc2ab263",
+              "https://it.indeed.com/viewjob?jk=5071cf813f2013af",
+              "https://it.indeed.com/viewjob?jk=2da9d2b417f99135",
+              "https://it.indeed.com/viewjob?jk=a7cc0759a3fa2eb3",
+              "https://it.indeed.com/viewjob?jk=53c0301bb5bf8df9",
+              "https://it.indeed.com/viewjob?jk=eb37cde219f1cfdf",
+              "https://it.indeed.com/viewjob?jk=36a715f19dbee3d0",
+              "https://it.indeed.com/viewjob?jk=8166cb53700bef9e",
+              "https://it.indeed.com/viewjob?jk=0888b2c4fd3bccad",
+              "https://it.indeed.com/viewjob?jk=e688a1648318af85",
+              "https://it.indeed.com/viewjob?jk=0ef7194ccdc448a4"
+            ],
+            "pagination": "Prima pagina per termine, connettore senza cursore."
+          },
+          "linkedinProbe": {
+            "page": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=magazziniere&location=Firenze&start=25",
+            "individualUrls": [
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4493037013",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4496019520",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4428270023",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4496499083",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4469515839",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4496676189",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4496517613",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4498840224",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4485215520",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4495304024",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4488213060",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4481459941",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494211298",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4467985960",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4493890228",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4480478692",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4476005416",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4495032216",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4481892218",
+              "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4496322564"
+            ]
+          }
         }
       }
     },
