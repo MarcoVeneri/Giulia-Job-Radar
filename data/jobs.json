@@ -1,7 +1,168 @@
 {
-  "generatedAt": "2026-12-11T08:38:05.849488+01:00",
+  "generatedAt": "2026-12-11T08:41:56.548Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "linkedin-4477570849",
+      "date": "2026-12-11",
+      "title": "Magazziniere/a della mensa Sant’Apollonia",
+      "company": "CIRFOOD",
+      "location": "Firenze",
+      "category": "Magazzino",
+      "contract": "Part-time a tempo determinato",
+      "salary": "22.800 € lordi annui da riproporzionare al part-time",
+      "summary": "Ricezione e stoccaggio delle derrate, ordini, scadenze e resi. Richiesti diploma alberghiero ed esperienza in ristorazione collettiva.",
+      "score": 9.5,
+      "source": "LinkedIn Jobs",
+      "url": "https://it.linkedin.com/jobs/view/magazziniere-sant-apollonia-at-cirfood-4477570849",
+      "originalUrl": "https://it.linkedin.com/jobs/view/magazziniere-sant-apollonia-at-cirfood-4477570849",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Sede e mansioni verificate sulla scheda individuale. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-11T08:41:56.548Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "randstad-cx597197",
+      "date": "2026-12-11",
+      "title": "Magazziniere/a – picking e inventario",
+      "company": "Randstad Italia",
+      "location": "Firenze",
+      "category": "Magazzino",
+      "contract": "Somministrazione su turni",
+      "salary": "18.000–22.000 € lordi annui",
+      "summary": "Prelievo con lettore barcode, preparazione dei carichi e controllo giacenze. Sono richiesti uso del PC, gestionali e guida del carrello elevatore.",
+      "score": 7.5,
+      "source": "Randstad Italia",
+      "url": "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/",
+      "originalUrl": "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Sede e mansioni verificate sulla scheda individuale. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-11T08:41:56.548Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "indeed-f1a1372b9c7ad0e4",
+      "date": "2026-12-11",
+      "title": "Addetto/a vendita arredo bagno e pavimenti",
+      "company": "OBI",
+      "location": "Montevarchi",
+      "category": "Vendita",
+      "contract": "Tempo determinato, 4–6 mesi",
+      "salary": "23.200–24.900 € lordi annui",
+      "summary": "Vendita assistita e gestione del reparto. Esperienza di settore preferenziale. Richieste buone competenze digitali.",
+      "score": 6.5,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=f1a1372b9c7ad0e4",
+      "originalUrl": "https://carriera.obi-italia.it/offer/addetto-a-vendita-arredo-bagno-pias/a2f32ef6-73a3-4dc7-97c9-056f4deb7d0d",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Sede e mansioni verificate sulla scheda individuale. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-11T08:41:56.548Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "indeed-c57a2c4108a8fcde",
+      "date": "2026-12-11",
+      "title": "Addetto/a vendita ferramenta ed elettroutensili",
+      "company": "OBI",
+      "location": "Montevarchi",
+      "category": "Vendita",
+      "contract": "Part-time 24 ore, tempo determinato",
+      "salary": "13.946 € lordi annui",
+      "summary": "Assistenza alla clientela e vendita di utensili. Esperienza nel reparto preferenziale. Turni anche nel fine settimana.",
+      "score": 7,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=c57a2c4108a8fcde",
+      "originalUrl": "https://carriera.obi-italia.it/offer/addetto-a-vendita-ferramenta-ed-ele/cb4fcc12-f57c-48c7-9546-75ddb7574222",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Sede e mansioni verificate sulla scheda individuale. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-11T08:41:56.548Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "indeed-b063d1f5a30e0623",
+      "date": "2026-12-11",
+      "title": "Addetto/a al rifornimento banchi e scaffali",
+      "company": "OBI",
+      "location": "Montevarchi",
+      "category": "Magazzino",
+      "contract": "Part-time 24 ore, tempo determinato",
+      "salary": "13.946 € lordi annui",
+      "summary": "Prelievo in magazzino e rifornimento degli scaffali. Richieste esperienza in GDO e buone competenze digitali.",
+      "score": 8,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=b063d1f5a30e0623",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=b063d1f5a30e0623",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Sede e mansioni verificate sulla scheda individuale. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-11T08:41:56.548Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "indeed-01c80a27d57eed9d",
+      "date": "2026-12-11",
+      "title": "Cameriere/a di sala",
+      "company": "Gi.ba",
+      "location": "Terranuova Bracciolini",
+      "category": "Ristorazione",
+      "contract": "Tempo determinato con possibilità di stabilizzazione",
+      "salary": "Commisurata all’esperienza",
+      "summary": "Servizio ai tavoli e coordinamento con la cucina. Richiesti tre anni di esperienza in sala.",
+      "score": 7,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=01c80a27d57eed9d",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=01c80a27d57eed9d",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Sede e mansioni verificate sulla scheda individuale. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-11T08:41:56.548Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "indeed-2da9d2b417f99135",
+      "date": "2026-12-11",
+      "title": "Cuoco/a per RSA",
+      "company": "Margherita+ Soc. Coop. Soc.",
+      "location": "Terranuova Bracciolini",
+      "category": "Ristorazione",
+      "contract": "Part-time a tempo determinato",
+      "salary": "Fino a 21.013,53 € annui",
+      "summary": "Cucina per la ristorazione assistenziale su turni, anche nei fine settimana. Richiesti HACCP e un anno di esperienza come cuoco/a.",
+      "score": 8,
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=2da9d2b417f99135",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=2da9d2b417f99135",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Sede e mansioni verificate sulla scheda individuale. La data indica il primo rilevamento."
+      ],
+      "firstSeenAt": "2026-12-11T08:41:56.548Z",
+      "firstSeenRun": "09:30"
+    },
     {
       "id": "openjobmetis-144143",
       "date": "2026-12-10",
@@ -453,11 +614,12 @@
       "source": "Lavoro per Te Toscana",
       "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303817",
       "originalUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303817",
-      "active": true,
+      "active": false,
       "remote": false,
       "workMode": "In presenza",
       "checks": [
-        "Scheda regionale verificata il 10 dicembre. La data indica il primo rilevamento."
+        "Scheda regionale verificata il 10 dicembre. La data indica il primo rilevamento.",
+        "Scadenza 10 dicembre 2026 riportata sulla scheda regionale verificata."
       ],
       "firstSeenAt": "2026-12-10T09:23:49.200Z",
       "firstSeenRun": "09:30"
@@ -9943,10 +10105,11 @@
         "Sede San Giovanni Valdarno nel perimetro ammesso",
         "Esperienza e patentino del muletto richiesti",
         "Turni, contratto e retribuzione dichiarati",
-        "Pagina NEXT restituisce HTTP 410 al controllo del 10 novembre 2026; offerta confermata attiva su HelpLavoro con scadenza 26 novembre 2026 e collegamento sostituito"
+        "Pagina NEXT restituisce HTTP 410 al controllo del 10 novembre 2026; offerta confermata attiva su HelpLavoro con scadenza 26 novembre 2026 e collegamento sostituito",
+        "Annuncio NEXT scaduto sulla scheda Indeed. Confermata la scadenza del 26 novembre già registrata."
       ],
       "remote": false,
-      "active": true,
+      "active": false,
       "firstSeenAt": "2026-11-08T15:00:00+01:00",
       "firstSeenRun": "15:00"
     },
@@ -10882,13 +11045,13 @@
     "date": "2026-12-11",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-11T09:30:00+01:00",
         "startedAt": "2026-12-11T08:36:07.159Z",
-        "heartbeatAt": "2026-12-11T08:36:49.079Z",
+        "heartbeatAt": "2026-12-11T08:41:56.548Z",
         "delaySeconds": 367,
         "requiredSourcesTotal": 10,
-        "newJobs": null,
+        "newJobs": 7,
         "indeedConnector": {
           "country": "IT",
           "location": "Montevarchi",
@@ -11001,7 +11164,15 @@
             }
           ],
           "distinctPositions": 54,
-          "pagination": "Prima pagina per query, connettore senza cursore"
+          "pagination": "Prima pagina per query, connettore senza cursore",
+          "verifiedDetails": 31,
+          "newJobIds": [
+            "indeed-f1a1372b9c7ad0e4",
+            "indeed-c57a2c4108a8fcde",
+            "indeed-b063d1f5a30e0623",
+            "indeed-01c80a27d57eed9d",
+            "indeed-2da9d2b417f99135"
+          ]
         },
         "linkedinProbe": {
           "queries": [
@@ -11019,8 +11190,2125 @@
             "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
           ],
           "distinctSearchLinks": 36,
-          "status": "in verifica"
-        }
+          "status": "partial",
+          "individualPages": 10,
+          "guestDetail": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4477570849",
+          "newJobIds": [
+            "linkedin-4477570849"
+          ]
+        },
+        "completedAt": "2026-12-11T08:41:56.548Z",
+        "sourceChecks": [
+          {
+            "name": "LinkedIn Jobs",
+            "status": "partial",
+            "queries": [
+              "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+            ],
+            "groups": [
+              {
+                "queries": [
+                  "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                  "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                  "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 6
+              },
+              {
+                "queries": [
+                  "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                  "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                  "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              }
+            ],
+            "distinctSearchLinks": 36,
+            "individualPages": 10,
+            "individualUrls": [
+              "https://it.linkedin.com/jobs/view/assistente-alle-vendite-at-adecco-4488213060",
+              "https://it.linkedin.com/jobs/view/addetto-a-vendite-firenze-nino-friends-italy-at-nino-and-friends-4480478692",
+              "https://it.linkedin.com/jobs/view/addetta-addetto-vendite-at-metro-italia-4475231479",
+              "https://it.linkedin.com/jobs/view/arezzo-ar-operai-e-settore-pelletteria-at-elasio-agenzia-per-il-lavoro-4481747629",
+              "https://it.linkedin.com/jobs/view/raw-material-manager-pelletteria-at-consea-group-4495032216",
+              "https://it.linkedin.com/jobs/view/istituto-dei-me-pelletteria-2026-2027-at-celine-4443950678",
+              "https://it.linkedin.com/jobs/view/magazziniere-%E2%80%93-accettazione-merci-at-gi-group-4481892218",
+              "https://it.linkedin.com/jobs/view/magazziniere-sant-apollonia-at-cirfood-4477570849",
+              "https://it.linkedin.com/jobs/view/magazziniere-at-antica-farmacia-molteni-4491251830",
+              "https://it.linkedin.com/jobs/view/sansepolcro-ar-magazzinieri-grande-distribuzione-at-elasio-agenzia-per-il-lavoro-4468134442"
+            ],
+            "additionalPages": [
+              "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=addetto%20mensa&location=Firenze&start=50"
+            ],
+            "pagination": "Quattro gruppi di ricerca, fino a 10 risultati per gruppo. Tentata una pagina aggiuntiva. Copertura non esaustiva.",
+            "pages": [
+              {
+                "url": "https://it.linkedin.com/jobs/view/assistente-alle-vendite-at-adecco-4488213060",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/%F0%9F%A7%80-formaggioteca-terroir-firenze-ricerca-addetto-a-al-servizio-in-sala-e-alla-vendita-di-formaggi-e-vini-at-formaggioteca-terroir-4481459941",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/passione-per-formaggi-e-vino%3F-entra-nel-team-della-formaggioteca-terroir%21-at-formaggioteca-terroir-4481459941",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/aiuto-commessa-at-la-via-del-t%C3%A8-4467985960",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/addetto-a-vendite-firenze-nino-friends-italy-at-nino-and-friends-4480478692",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/addetta-addetto-vendite-at-metro-italia-4475231479",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/vestopazzo-cerca-te%21%21%21-addetta-o-alla-vendita-per-supporto-natalizio-full-time-40h-arezzo-at-vestopazzo-srl-4484374212",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/operiaio-a-addetto-a-al-banco-pelletteria-at-axl-s-p-a-agenzia-per-il-lavoro-4476005416",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/arezzo-ar-operai-e-settore-pelletteria-at-elasio-agenzia-per-il-lavoro-4481747629",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/raw-material-manager-pelletteria-at-consea-group-4495032216",
+                "attempts": 2,
+                "error": "HTTP Error 404: Not Found",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/operai-pelletteria-at-openjobmetis-spa-4461223185",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/istituto-dei-me-pelletteria-2026-2027-at-celine-4443950678",
+                "attempts": 2,
+                "error": "HTTP Error 404: Not Found",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/magazziniere-%E2%80%93-accettazione-merci-at-gi-group-4481892218",
+                "attempts": 2,
+                "error": "HTTP Error 404: Not Found",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/magazziniere-a-e-controllo-qualit%C3%A0-at-ali-lavoro-4495310983",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/magazziniere-at-castelfalfi-4496322564",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/magazziniere-a-at-euspert-4494759681",
+                "attempts": 2,
+                "error": "HTTP Error 404: Not Found",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/magazziniere-sant-apollonia-at-cirfood-4477570849",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/magazziniere-at-antica-farmacia-molteni-4491251830",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/sansepolcro-ar-magazzinieri-grande-distribuzione-at-elasio-agenzia-per-il-lavoro-4468134442",
+                "attempts": 2,
+                "error": "HTTP Error 404: Not Found",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs/view/addetto-a-al-magazzino-pelletteria-at-gi-group-4481881642",
+                "attempts": 2,
+                "error": "HTTP Error 404: Not Found",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=addetto%20mensa&location=Firenze&start=50",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              }
+            ],
+            "errors": [
+              "HTTP Error 429: Too Many Requests",
+              "HTTP Error 404: Not Found"
+            ],
+            "published": 1
+          },
+          {
+            "name": "Randstad Italia",
+            "status": "partial",
+            "queries": [
+              "site:randstad.it/offerte-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:randstad.it/offerte-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+            ],
+            "groups": [
+              {
+                "queries": [
+                  "site:randstad.it/offerte-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                  "site:randstad.it/offerte-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:randstad.it/offerte-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:randstad.it/offerte-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                  "site:randstad.it/offerte-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:randstad.it/offerte-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:randstad.it/offerte-lavoro (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                  "site:randstad.it/offerte-lavoro (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:randstad.it/offerte-lavoro (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:randstad.it/offerte-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                  "site:randstad.it/offerte-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:randstad.it/offerte-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              }
+            ],
+            "distinctSearchLinks": 40,
+            "individualPages": 8,
+            "individualUrls": [
+              "https://www.randstad.it/offerte-lavoro/addetto-alla-ristorazione-mfnb_arezzo_5ae4d80c-1f4a-4e23-a3ba-46e3aeaf9122/",
+              "https://www.randstad.it/offerte-lavoro/addetto-gastronomiapanetteria-fmnb-firenze-quartiere-coverciano_firenze_8a92cdea-1236-4940-a697-3f98cae6dc4a/",
+              "https://www.randstad.it/offerte-lavoro/operaio-di-produzione-settore-chimicolegge-6899invalidita-civile-mfnb_firenze_21dc3c58-d256-4784-b34d-0c94e223df8a/",
+              "https://www.randstad.it/offerte-lavoro/macchinista-di-produzione-pelletteria-borse_scandicci_48f98cab-fdcf-4a48-8f07-f1d1e7c199de/",
+              "https://www.randstad.it/offerte-lavoro/operatore-di-linea-mfnb_castiglion-fiorentino_71e58c9f-7673-4af7-bb51-62a900be683e/",
+              "https://www.randstad.it/offerte-lavoro/operaio-agricolo-mfnb_arezzo_727f9a13-fc25-4c1f-9188-9586c90bf9c3/",
+              "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/",
+              "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_arezzo_e07fce72-44ec-43df-ac4a-86a724bd020b/"
+            ],
+            "additionalPages": [
+              "https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/page-3/"
+            ],
+            "pagination": "Quattro gruppi di ricerca, fino a 10 risultati per gruppo. Tentata una pagina aggiuntiva. Copertura non esaustiva.",
+            "pages": [
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/addetto-alla-ristorazione-mfnb_arezzo_5ae4d80c-1f4a-4e23-a3ba-46e3aeaf9122/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.randstad.it/offerte-lavoro/addetto-alla-ristorazione-mfnb_arezzo_5ae4d80c-1f4a-4e23-a3ba-46e3aeaf9122/",
+                "error": null,
+                "structuredJob": "Addetto alla ristorazione (m/f/nb)"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/addetto-gastronomiapanetteria-fmnb-firenze-quartiere-coverciano_firenze_8a92cdea-1236-4940-a697-3f98cae6dc4a/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.randstad.it/offerte-lavoro/addetto-gastronomiapanetteria-fmnb-firenze-quartiere-coverciano_firenze_8a92cdea-1236-4940-a697-3f98cae6dc4a/",
+                "error": null,
+                "structuredJob": "Addetto Gastronomia/Panetteria (F/M/NB) - Firenze (quartiere Coverciano)"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/operaio-di-produzione-settore-chimicolegge-6899invalidita-civile-mfnb_firenze_21dc3c58-d256-4784-b34d-0c94e223df8a/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.randstad.it/offerte-lavoro/operaio-di-produzione-settore-chimicolegge-6899invalidita-civile-mfnb_firenze_21dc3c58-d256-4784-b34d-0c94e223df8a/",
+                "error": null,
+                "structuredJob": "Operaio di produzione settore chimico_legge 68/99_(invalidità civile) M/F/NB"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/macchinista-di-produzione-pelletteria-borse_scandicci_48f98cab-fdcf-4a48-8f07-f1d1e7c199de/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.randstad.it/offerte-lavoro/macchinista-di-produzione-pelletteria-borse_scandicci_48f98cab-fdcf-4a48-8f07-f1d1e7c199de/",
+                "error": null,
+                "structuredJob": "Macchinista di produzione - Pelletteria Borse"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/operatore-di-linea-mfnb_castiglion-fiorentino_71e58c9f-7673-4af7-bb51-62a900be683e/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.randstad.it/offerte-lavoro/operatore-di-linea-mfnb_castiglion-fiorentino_71e58c9f-7673-4af7-bb51-62a900be683e/",
+                "error": null,
+                "structuredJob": "Operatore di linea (M/F/NB)"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/operaio-agricolo-mfnb_arezzo_727f9a13-fc25-4c1f-9188-9586c90bf9c3/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.randstad.it/offerte-lavoro/operaio-agricolo-mfnb_arezzo_727f9a13-fc25-4c1f-9188-9586c90bf9c3/",
+                "error": null,
+                "structuredJob": "operaio agricolo (M/F/NB)"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/",
+                "error": null,
+                "structuredJob": "MAGAZZINIERE (f/m/nb)"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_arezzo_e07fce72-44ec-43df-ac4a-86a724bd020b/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_arezzo_e07fce72-44ec-43df-ac4a-86a724bd020b/",
+                "error": null,
+                "structuredJob": "Magazziniere (M/F/NB)"
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/page-3/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.randstad.it/offerte-lavoro/re-toscana/ci-arezzo/",
+                "error": null,
+                "structuredJob": null
+              }
+            ],
+            "errors": [],
+            "published": 1
+          },
+          {
+            "name": "Gi Group",
+            "status": "partial",
+            "queries": [
+              "site:gigroup.it/offerte-lavoro-dettaglio (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:gigroup.it/offerte-lavoro-dettaglio (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+            ],
+            "groups": [
+              {
+                "queries": [
+                  "site:gigroup.it/offerte-lavoro-dettaglio (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                  "site:gigroup.it/offerte-lavoro-dettaglio (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:gigroup.it/offerte-lavoro-dettaglio (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:gigroup.it/offerte-lavoro-dettaglio (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                  "site:gigroup.it/offerte-lavoro-dettaglio (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:gigroup.it/offerte-lavoro-dettaglio (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 8
+              },
+              {
+                "queries": [
+                  "site:gigroup.it/offerte-lavoro-dettaglio (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                  "site:gigroup.it/offerte-lavoro-dettaglio (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:gigroup.it/offerte-lavoro-dettaglio (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:gigroup.it/offerte-lavoro-dettaglio (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                  "site:gigroup.it/offerte-lavoro-dettaglio (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:gigroup.it/offerte-lavoro-dettaglio (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              }
+            ],
+            "distinctSearchLinks": 37,
+            "individualPages": 5,
+            "individualUrls": [
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetto-a-alla-cassa_-gdo/1404331/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/sansepolcro-arezzo-addetto-addetta-alle-vendite/1410067/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/scandicci-firenze-addetto-a-allo-sviluppo-prodotto-pelletteria/1414221/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/scandicci-firenze-addetto-a-alla-rifinitura-pelletteria/1403955/",
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/campi-bisenzio-firenze-magazziniere-mulettista/1401427/"
+            ],
+            "additionalPages": [
+              "https://www.gigroup.it/offerte-lavoro/toscana/?page=3"
+            ],
+            "pagination": "Quattro gruppi di ricerca, fino a 10 risultati per gruppo. Tentata una pagina aggiuntiva. Copertura non esaustiva.",
+            "pages": [
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/arezzo-addetto-a-vendita/1407829/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/toscana-re/arezzo-pr/arezzo-ci/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/foiano-della-chiana-arezzo-addetto-a-al-banco-gastronomia-referente-di-reparto/1402775/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/toscana-re/arezzo-pr/foiano-della-chiana-ci/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetto-vendite/1384677/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/toscana-re/firenze-pr/firenze-ci/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetto-a-alla-cassa_-gdo/1404331/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetto-a-alla-cassa_-gdo/1404331/",
+                "error": null,
+                "structuredJob": "Addetto/ a alla cassa_ GDO"
+              },
+              {
+                "url": "https://www.gigroup.it/filiale-dettaglio/arezzo/areap/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/filiale-dettaglio/arezzo/areap/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/sansepolcro-arezzo-addetto-addetta-alle-vendite/1410067/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/sansepolcro-arezzo-addetto-addetta-alle-vendite/1410067/",
+                "error": null,
+                "structuredJob": "ADDETTO/ADDETTA ALLE VENDITE"
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/scandicci-firenze-addetto-a-allo-sviluppo-prodotto-pelletteria/1414221/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/scandicci-firenze-addetto-a-allo-sviluppo-prodotto-pelletteria/1414221/",
+                "error": null,
+                "structuredJob": "Addetto/a allo sviluppo prodotto pelletteria"
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/capolona-arezzo-operaio-a-di-produzione-recupero-metalli-preziosi/1390657/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/toscana-re/arezzo-pr/capolona-ci/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/san-giovanni-valdarno-arezzo-operaio-di-produzione/1373083/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/veneto-re/verona-pr/san-giovanni-lupatoto-ci/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/sansepolcro-arezzo-operaio-a-addetto-a-ai-macchinari-per-la-lavorazione-del-legno/1402783/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/toscana-re/arezzo-pr/sansepolcro-ci/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetto-a-al-magazzino-pelletteria/1396547/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/toscana-re/firenze-pr/firenze-ci/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/scandicci-firenze-addetto-a-alla-rifinitura-pelletteria/1403955/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/scandicci-firenze-addetto-a-alla-rifinitura-pelletteria/1403955/",
+                "error": null,
+                "structuredJob": "ADDETTO/A ALLA RIFINITURA PELLETTERIA"
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/bagno-a-ripoli-firenze-pelletteria-firenze-sud/1356997/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/toscana-re/firenze-pr/bagno-a-ripoli-ci/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/marciano-della-chiana-arezzo-magazziniere-accettazione-merci/1390461/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/toscana-re/arezzo-pr/marciano-della-chiana-ci/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/campi-bisenzio-firenze-magazziniere-mulettista/1401427/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/campi-bisenzio-firenze-magazziniere-mulettista/1401427/",
+                "error": null,
+                "structuredJob": "MAGAZZINIERE MULETTISTA"
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetto-a-al-magazzino-pelletteria/1376713/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/toscana-re/firenze-pr/firenze-ci/",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.gigroup.it/offerte-lavoro/toscana/?page=3",
+                "attempts": 1,
+                "resolvedUrl": "https://www.gigroup.it/offerte-lavoro/",
+                "error": null,
+                "structuredJob": null
+              }
+            ],
+            "errors": [],
+            "published": 0
+          },
+          {
+            "name": "Indeed Italia",
+            "status": "partial",
+            "queries": [
+              "site:it.indeed.com/viewjob (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:it.indeed.com/viewjob (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:it.indeed.com/viewjob (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:it.indeed.com/viewjob (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:it.indeed.com/viewjob (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:it.indeed.com/viewjob (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:it.indeed.com/viewjob (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:it.indeed.com/viewjob (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:it.indeed.com/viewjob (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:it.indeed.com/viewjob (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:it.indeed.com/viewjob (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:it.indeed.com/viewjob (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+            ],
+            "groups": [
+              {
+                "queries": [
+                  "site:it.indeed.com/viewjob (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                  "site:it.indeed.com/viewjob (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:it.indeed.com/viewjob (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:it.indeed.com/viewjob (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                  "site:it.indeed.com/viewjob (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:it.indeed.com/viewjob (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:it.indeed.com/viewjob (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                  "site:it.indeed.com/viewjob (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:it.indeed.com/viewjob (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:it.indeed.com/viewjob (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                  "site:it.indeed.com/viewjob (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:it.indeed.com/viewjob (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              }
+            ],
+            "distinctSearchLinks": 40,
+            "individualPages": 31,
+            "individualUrls": [
+              "https://it.indeed.com/viewjob?jk=9ba61e2adb2fbb09",
+              "https://it.indeed.com/viewjob?jk=692044e954e98f7a",
+              "https://it.indeed.com/viewjob?jk=613c1241119466fe",
+              "https://it.indeed.com/viewjob?jk=cf108fe178695404",
+              "https://it.indeed.com/viewjob?jk=e525e22e183d41ce",
+              "https://it.indeed.com/viewjob?jk=0c9a512dd1838f87",
+              "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/",
+              "https://it.indeed.com/viewjob?jk=2da9d2b417f99135",
+              "https://it.indeed.com/viewjob?jk=b063d1f5a30e0623",
+              "https://it.indeed.com/viewjob?jk=c57a2c4108a8fcde",
+              "https://it.indeed.com/viewjob?jk=01c80a27d57eed9d",
+              "https://it.indeed.com/viewjob?jk=34546d468298aa31",
+              "https://it.indeed.com/viewjob?jk=f7497c280f11f9f8",
+              "https://it.indeed.com/viewjob?jk=f1a1372b9c7ad0e4",
+              "https://it.indeed.com/viewjob?jk=3a7b404254eea2cf",
+              "https://it.indeed.com/viewjob?jk=7c7ae703b6fa0be1",
+              "https://it.indeed.com/viewjob?jk=2750cad7cb9c87fa",
+              "https://it.indeed.com/viewjob?jk=9d85defe98cde1d2",
+              "https://it.indeed.com/viewjob?jk=487df7dadc2ab263",
+              "https://it.indeed.com/viewjob?jk=afc95660f352dc4a",
+              "https://it.indeed.com/viewjob?jk=5071cf813f2013af",
+              "https://it.indeed.com/viewjob?jk=a7cc0759a3fa2eb3",
+              "https://it.indeed.com/viewjob?jk=53c0301bb5bf8df9",
+              "https://it.indeed.com/viewjob?jk=1d5b012f56526430",
+              "https://it.indeed.com/viewjob?jk=eb37cde219f1cfdf",
+              "https://it.indeed.com/viewjob?jk=8166cb53700bef9e",
+              "https://it.indeed.com/viewjob?jk=d4c334d49697e06f",
+              "https://it.indeed.com/viewjob?jk=e688a1648318af85",
+              "https://it.indeed.com/viewjob?jk=0ef7194ccdc448a4",
+              "https://it.indeed.com/viewjob?jk=8d2f6c422d1c3d2c",
+              "https://it.indeed.com/viewjob?jk=9bdfaf05e2541a67"
+            ],
+            "additionalPages": [
+              "https://it.indeed.com/jobs?q=addetto+mensa&l=Firenze&start=20"
+            ],
+            "pagination": "Quattro gruppi di ricerca, fino a 10 risultati per gruppo. Tentata una pagina aggiuntiva. Copertura non esaustiva.",
+            "pages": [
+              {
+                "url": "https://it.linkedin.com/jobs/view/magazziniere-sant-apollonia-at-cirfood-4477570849",
+                "attempts": 2,
+                "error": "HTTP Error 429: Too Many Requests",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/",
+                "attempts": 1,
+                "resolvedUrl": "https://www.randstad.it/offerte-lavoro/magazziniere-fmnb_firenze_5193f53b-7de3-47e4-86ab-5d67ba36cf28/",
+                "error": null,
+                "structuredJob": "MAGAZZINIERE (f/m/nb)"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=9ba61e2adb2fbb09",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=9ba61e2adb2fbb09",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=692044e954e98f7a",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=692044e954e98f7a",
+                "error": null,
+                "structuredJob": "ADDETTO/A AL CONFEZIONAMENTO ALIMENTARE"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=613c1241119466fe",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=613c1241119466fe",
+                "error": null,
+                "structuredJob": "Operaio di produzione di linea"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=7d6cd541686f7472",
+                "attempts": 2,
+                "error": "HTTP Error 404: Not Found",
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=cf108fe178695404",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=cf108fe178695404",
+                "error": null,
+                "structuredJob": "OPERAIO/A DI PRODUZIONE (L.68/99)"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=e525e22e183d41ce",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=e525e22e183d41ce",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=0c9a512dd1838f87",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=0c9a512dd1838f87",
+                "error": null,
+                "structuredJob": "Magazziniere"
+              },
+              {
+                "url": "https://it.indeed.com/jobs?q=addetto+mensa&l=Firenze&start=20",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/jobs?q=addetto+mensa&l=Firenze&start=20",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=2da9d2b417f99135",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=2da9d2b417f99135",
+                "error": null,
+                "structuredJob": "Cuoco per RSA"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=b063d1f5a30e0623",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=b063d1f5a30e0623",
+                "error": null,
+                "structuredJob": "ADDETTO/A AL RIFORNIMENTO BANCHI E SCAFFALI - PART TIME 24H"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=c57a2c4108a8fcde",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=c57a2c4108a8fcde",
+                "error": null,
+                "structuredJob": "ADDETTO/A VENDITA FERRAMENTA ED ELETTROUTENSILI - PT 24H"
+              },
+              {
+                "url": "https://it.indeed.com/viewjob?jk=01c80a27d57eed9d",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=01c80a27d57eed9d",
+                "error": null,
+                "structuredJob": "Cameriera/e con ESPERIENZA"
+              },
+              {
+                "url": "https://to.indeed.com/aa2kngk88blb",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=34546d468298aa31",
+                "error": null,
+                "structuredJob": "Addetti/e vendita GDO - rif.1144"
+              },
+              {
+                "url": "https://to.indeed.com/aagrp8vwhqt2",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=f7497c280f11f9f8",
+                "error": null,
+                "structuredJob": "Addetto alle vendite"
+              },
+              {
+                "url": "https://to.indeed.com/aaclvjlhq6d9",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=f1a1372b9c7ad0e4",
+                "error": null,
+                "structuredJob": "ADDETTO/A VENDITA ARREDO BAGNO, PIASTRELLE E PAVIMENTI"
+              },
+              {
+                "url": "https://to.indeed.com/aapzhm9r49fz",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=c57a2c4108a8fcde",
+                "error": null,
+                "structuredJob": "ADDETTO/A VENDITA FERRAMENTA ED ELETTROUTENSILI - PT 24H"
+              },
+              {
+                "url": "https://to.indeed.com/aarlwtr4vprq",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=3a7b404254eea2cf",
+                "error": null,
+                "structuredJob": "Specialisti di reparto - rif.1172"
+              },
+              {
+                "url": "https://to.indeed.com/aalzypzbgkgn",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=b063d1f5a30e0623",
+                "error": null,
+                "structuredJob": "ADDETTO/A AL RIFORNIMENTO BANCHI E SCAFFALI - PART TIME 24H"
+              },
+              {
+                "url": "https://to.indeed.com/aabvfgcymny9",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=7c7ae703b6fa0be1",
+                "error": null,
+                "structuredJob": "ADDETTI/E AL BANCO GASTRONOMIA - MONTEVARCHI (AR)"
+              },
+              {
+                "url": "https://to.indeed.com/aagpcwwqnr2t",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=2750cad7cb9c87fa",
+                "error": null,
+                "structuredJob": "Addetto/a reparto pescheria - rif.1223"
+              },
+              {
+                "url": "https://to.indeed.com/aat7vd248klj",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=9d85defe98cde1d2",
+                "error": null,
+                "structuredJob": "TIROCINANTE BACK OFFICE COMMERCIALE – LINGUA INGLESE"
+              },
+              {
+                "url": "https://to.indeed.com/aaxxkynzrm8g",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=487df7dadc2ab263",
+                "error": null,
+                "structuredJob": "ADDETTO AL TRASPORTO PASTI"
+              },
+              {
+                "url": "https://to.indeed.com/aa8mvznzrjj2",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=afc95660f352dc4a",
+                "error": null,
+                "structuredJob": "Barista/banconiere"
+              },
+              {
+                "url": "https://to.indeed.com/aat2zll7fy7x",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=01c80a27d57eed9d",
+                "error": null,
+                "structuredJob": "Cameriera/e con ESPERIENZA"
+              },
+              {
+                "url": "https://to.indeed.com/aajrq7wp7btm",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=2da9d2b417f99135",
+                "error": null,
+                "structuredJob": "Cuoco per RSA"
+              },
+              {
+                "url": "https://to.indeed.com/aatb86n7qz4h",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=5071cf813f2013af",
+                "error": null,
+                "structuredJob": "Cuoco"
+              },
+              {
+                "url": "https://to.indeed.com/aalq7qxgjjmd",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=a7cc0759a3fa2eb3",
+                "error": null,
+                "structuredJob": "STAGE Lean Manufacturing"
+              },
+              {
+                "url": "https://to.indeed.com/aa4x2fxbzxj7",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=53c0301bb5bf8df9",
+                "error": null,
+                "structuredJob": "Disegnatore 3 D"
+              },
+              {
+                "url": "https://to.indeed.com/aajp8hks7y7d",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=1d5b012f56526430",
+                "error": null,
+                "structuredJob": "MONTATORI DI STRUTTURE E MOBILI IN METALLO"
+              },
+              {
+                "url": "https://to.indeed.com/aaprxjsd8q4j",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=eb37cde219f1cfdf",
+                "error": null,
+                "structuredJob": "OPERAIO ADD. MONTAGGIO MECCANICO"
+              },
+              {
+                "url": "https://to.indeed.com/aasl6lv8vlhb",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=8166cb53700bef9e",
+                "error": null,
+                "structuredJob": "SALDATORE MIG/TIG"
+              },
+              {
+                "url": "https://to.indeed.com/aatmtr4fpybg",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=d4c334d49697e06f",
+                "error": null,
+                "structuredJob": "MONTATORE DI ARREDO TRASFERTISTA"
+              },
+              {
+                "url": "https://to.indeed.com/aatksgrw7zmf",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=e688a1648318af85",
+                "error": null,
+                "structuredJob": "Impiegato Commerciale / Operativo di Filiale – Settore Noleggio"
+              },
+              {
+                "url": "https://to.indeed.com/aay9gpfql8gf",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=0ef7194ccdc448a4",
+                "error": null,
+                "structuredJob": "IT Staging Technician - Inglese"
+              },
+              {
+                "url": "https://to.indeed.com/aakpb68fs86w",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=8d2f6c422d1c3d2c",
+                "error": null,
+                "structuredJob": "IT Service Desk - Inglese"
+              },
+              {
+                "url": "https://to.indeed.com/aar22ptvvrnx",
+                "attempts": 1,
+                "resolvedUrl": "https://it.indeed.com/viewjob?jk=9bdfaf05e2541a67",
+                "error": null,
+                "structuredJob": "IT Service Desk - Polacco"
+              }
+            ],
+            "errors": [
+              "HTTP Error 429: Too Many Requests",
+              "HTTP Error 404: Not Found"
+            ],
+            "published": 5
+          },
+          {
+            "name": "Adecco Italia",
+            "status": "partial",
+            "queries": [
+              "site:adecco.com/it-it/cerca-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:adecco.com/it-it/cerca-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+            ],
+            "groups": [
+              {
+                "queries": [
+                  "site:adecco.com/it-it/cerca-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                  "site:adecco.com/it-it/cerca-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:adecco.com/it-it/cerca-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:adecco.com/it-it/cerca-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                  "site:adecco.com/it-it/cerca-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:adecco.com/it-it/cerca-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 0
+              },
+              {
+                "queries": [
+                  "site:adecco.com/it-it/cerca-lavoro (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                  "site:adecco.com/it-it/cerca-lavoro (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:adecco.com/it-it/cerca-lavoro (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:adecco.com/it-it/cerca-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                  "site:adecco.com/it-it/cerca-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:adecco.com/it-it/cerca-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 6
+              }
+            ],
+            "distinctSearchLinks": 26,
+            "individualPages": 22,
+            "individualUrls": [
+              "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-settore-gdo-reparti-ortofrutta-e-gastronomia-scandicci-firenze/1519-973",
+              "https://www.adecco.com/it-it/cerca-lavoro/addetti-e-vendita-settore-gdo-firenze-firenze-firenze/1519-969",
+              "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendite-pt-24-h-arezzo-arezzo-arezzo/1870-1081",
+              "https://www.adecco.com/it-it/cerca-lavoro/hostess-steward-di-boutique-christmas-support-firenze-firenze/e62547ce-3663-43c9-b327-66561785b480",
+              "https://www.adecco.com/it-it/cerca-lavoro/sales-assistant-firenze-firenze/41fbca32-03a0-463c-b038-13e2dcb41312",
+              "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-sesto-fiorentino-30-40h-supporto-natalizio-sesto-fiorentino-firenze/0dd312bd-2ccf-472f-8da8-c6bfb9dc2963",
+              "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-supermercato-stage-arezzo-arezzo/a66d3ef4-4597-4299-a607-fe733023c51c",
+              "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-per-montaggio-e-saldatura-certaldo-firenze/e7e3b14f-4a62-46dc-b7ca-53262887067c",
+              "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-produzione-settore-metalmeccanico-subbiano-arezzo/51795f50-c256-4f93-abdb-f2eda68abdc5",
+              "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-resi-settore-pelletteria-abbigliamento_-montevarchi-montevarchi-arezzo/50132724-509b-4c98-a9c0-a5ff9529f61e",
+              "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-elettronico-a-reparto-smt-monte-san-savino-arezzo/59172c65-b48f-4f38-b805-e572065b865e",
+              "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-produzione-chimico-barberino-tavarnelle-firenze/5a77e9a2-4655-4487-97dd-4e5907443a1b",
+              "https://www.adecco.com/it-it/cerca-lavoro/operatori-di-produzione-barberino-tavarnelle-firenze/cd42a6ea-6992-40f3-af22-822cee0d61d6",
+              "https://www.adecco.com/it-it/cerca-lavoro/addetti-e-al-taglio-pelletteria-terranuova-bracciolini-arezzo/4fba9f3b-0871-4317-8ccd-e0a513013c84",
+              "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-di-produzione-settore-gomma-plastica-calenzano-firenze/0322-4567",
+              "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-produzione-gomma-plastica-campi-bisenzio-firenze/0087-3550",
+              "https://www.adecco.com/it-it/cerca-lavoro/operatore-trice-chimico-barberino-tavarnelle-firenze/d8704d82-be8c-4d8b-b9af-23b5b2fbd560",
+              "https://www.adecco.com/it-it/cerca-lavoro/magazzinier-carrellista-campi-bisenzio-firenze/1519-968",
+              "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-barberino-tavarnelle-firenze/2162c228-654b-46d5-9f6f-5e50cb5e2355",
+              "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3",
+              "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-per-amazon-calenzano-fi-calenzano-firenze/1950-186",
+              "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-al-magazzino-part-time-calenzano-calenzano-firenze/1514-926"
+            ],
+            "additionalPages": [
+              "https://www.adecco.com/it-it/cerca-lavoro?location=Firenze&page=3"
+            ],
+            "pagination": "Quattro gruppi di ricerca, fino a 10 risultati per gruppo. Tentata una pagina aggiuntiva. Copertura non esaustiva.",
+            "pages": [
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-settore-gdo-reparti-ortofrutta-e-gastronomia-scandicci-firenze/1519-973",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-settore-gdo-reparti-ortofrutta-e-gastronomia-scandicci-firenze/1519-973",
+                "error": null,
+                "structuredJob": "Addetto/a vendita settore GDO reparti Ortofrutta e Gastronomia"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetti-e-vendita-settore-gdo-firenze-firenze-firenze/1519-969",
+                "attempts": 2,
+                "error": "HTTP Error 410: Gone",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendite-pt-24-h-arezzo-arezzo-arezzo/1870-1081",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendite-pt-24-h-arezzo-arezzo-arezzo/1870-1081",
+                "error": null,
+                "structuredJob": "Addetto/a vendite PT 24 h Arezzo"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/hostess-steward-di-boutique-christmas-support-firenze-firenze/e62547ce-3663-43c9-b327-66561785b480",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/hostess-steward-di-boutique-christmas-support-firenze-firenze/e62547ce-3663-43c9-b327-66561785b480",
+                "error": null,
+                "structuredJob": "Hostess/Steward di Boutique - Christmas Support "
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-reparto-gastronomia-gdo_firenze-firenze-firenze/1410-2967",
+                "attempts": 2,
+                "error": "HTTP Error 410: Gone",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-campi-bisenzio-firenze/1870-1107",
+                "attempts": 2,
+                "error": "HTTP Error 410: Gone",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/sales-assistant-firenze-firenze/41fbca32-03a0-463c-b038-13e2dcb41312",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/sales-assistant-firenze-firenze/41fbca32-03a0-463c-b038-13e2dcb41312",
+                "error": null,
+                "structuredJob": "Sales assistant"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-gastronomia-forneria-gdobaberino-di-mugello-fi-barberino-di-mugello-firenze/1410-2966",
+                "attempts": 2,
+                "error": "HTTP Error 410: Gone",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-sesto-fiorentino-30-40h-supporto-natalizio-sesto-fiorentino-firenze/0dd312bd-2ccf-472f-8da8-c6bfb9dc2963",
+                "attempts": 2,
+                "error": "HTTP Error 410: Gone",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendita-supermercato-stage-arezzo-arezzo/a66d3ef4-4597-4299-a607-fe733023c51c",
+                "attempts": 2,
+                "error": "HTTP Error 410: Gone",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-per-montaggio-e-saldatura-certaldo-firenze/e7e3b14f-4a62-46dc-b7ca-53262887067c",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-per-montaggio-e-saldatura-certaldo-firenze/e7e3b14f-4a62-46dc-b7ca-53262887067c",
+                "error": null,
+                "structuredJob": "Operaio/a per montaggio e saldatura"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-produzione-settore-metalmeccanico-subbiano-arezzo/51795f50-c256-4f93-abdb-f2eda68abdc5",
+                "attempts": 2,
+                "error": "HTTP Error 410: Gone",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-resi-settore-pelletteria-abbigliamento_-montevarchi-montevarchi-arezzo/50132724-509b-4c98-a9c0-a5ff9529f61e",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-resi-settore-pelletteria-abbigliamento_-montevarchi-montevarchi-arezzo/50132724-509b-4c98-a9c0-a5ff9529f61e",
+                "error": null,
+                "structuredJob": "Addetto/a Resi settore pelletteria/abbigliamento_ Montevarchi"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-elettronico-a-reparto-smt-monte-san-savino-arezzo/59172c65-b48f-4f38-b805-e572065b865e",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-elettronico-a-reparto-smt-monte-san-savino-arezzo/59172c65-b48f-4f38-b805-e572065b865e",
+                "error": null,
+                "structuredJob": "Operaio/a elettronico/a reparto SMT"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-produzione-chimico-barberino-tavarnelle-firenze/5a77e9a2-4655-4487-97dd-4e5907443a1b",
+                "attempts": 2,
+                "error": "HTTP Error 410: Gone",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/operatori-di-produzione-barberino-tavarnelle-firenze/cd42a6ea-6992-40f3-af22-822cee0d61d6",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/operatori-di-produzione-barberino-tavarnelle-firenze/cd42a6ea-6992-40f3-af22-822cee0d61d6",
+                "error": null,
+                "structuredJob": "operatori di produzione"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetti-e-al-taglio-pelletteria-terranuova-bracciolini-arezzo/4fba9f3b-0871-4317-8ccd-e0a513013c84",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/addetti-e-al-taglio-pelletteria-terranuova-bracciolini-arezzo/4fba9f3b-0871-4317-8ccd-e0a513013c84",
+                "error": null,
+                "structuredJob": "Addetti/e al Taglio Pelletteria"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-di-produzione-settore-gomma-plastica-calenzano-firenze/0322-4567",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-di-produzione-settore-gomma-plastica-calenzano-firenze/0322-4567",
+                "error": null,
+                "structuredJob": "Operaio/a di produzione (settore gomma plastica)"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/operaio-a-produzione-gomma-plastica-campi-bisenzio-firenze/0087-3550",
+                "attempts": 2,
+                "error": "HTTP Error 410: Gone",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/operatore-trice-chimico-barberino-tavarnelle-firenze/d8704d82-be8c-4d8b-b9af-23b5b2fbd560",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/operatore-trice-chimico-barberino-tavarnelle-firenze/d8704d82-be8c-4d8b-b9af-23b5b2fbd560",
+                "error": null,
+                "structuredJob": "Operatore/trice chimico"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/magazzinier-carrellista-campi-bisenzio-firenze/1519-968",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/magazzinier-carrellista-campi-bisenzio-firenze/1519-968",
+                "error": null,
+                "structuredJob": "Magazzinier*/Carrellista"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-barberino-tavarnelle-firenze/2162c228-654b-46d5-9f6f-5e50cb5e2355",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-barberino-tavarnelle-firenze/2162c228-654b-46d5-9f6f-5e50cb5e2355",
+                "error": null,
+                "structuredJob": "Magazziniere"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3",
+                "error": null,
+                "structuredJob": "Magazziniere/a Mulettista"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-per-amazon-calenzano-fi-calenzano-firenze/1950-186",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-per-amazon-calenzano-fi-calenzano-firenze/1950-186",
+                "error": null,
+                "structuredJob": "MAGAZZINIERE PER AMAZON - CALENZANO (FI)"
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-al-magazzino-part-time-calenzano-calenzano-firenze/1514-926",
+                "attempts": 2,
+                "error": "HTTP Error 410: Gone",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.adecco.com/it-it/cerca-lavoro?location=Firenze&page=3",
+                "attempts": 1,
+                "resolvedUrl": "https://www.adecco.com/it-it/cerca-lavoro?location=Firenze&page=3",
+                "error": null,
+                "structuredJob": null
+              }
+            ],
+            "errors": [
+              "HTTP Error 410: Gone"
+            ],
+            "published": 0
+          },
+          {
+            "name": "Manpower Italia",
+            "status": "partial",
+            "queries": [
+              "site:manpower.it/it/annuncio-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:manpower.it/it/annuncio-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+            ],
+            "groups": [
+              {
+                "queries": [
+                  "site:manpower.it/it/annuncio-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                  "site:manpower.it/it/annuncio-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:manpower.it/it/annuncio-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:manpower.it/it/annuncio-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                  "site:manpower.it/it/annuncio-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:manpower.it/it/annuncio-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:manpower.it/it/annuncio-lavoro (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                  "site:manpower.it/it/annuncio-lavoro (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:manpower.it/it/annuncio-lavoro (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:manpower.it/it/annuncio-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                  "site:manpower.it/it/annuncio-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:manpower.it/it/annuncio-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              }
+            ],
+            "distinctSearchLinks": 34,
+            "individualPages": 13,
+            "individualUrls": [
+              "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addetti-e-addette-banco-gastronomia-gdo-firenze/1037165",
+              "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addettoa-alla-gastronomia/950663",
+              "https://www.manpower.it/it/annuncio-lavoro/gdo/amministrazione/addettie-supermercato-arezzo/1066482",
+              "https://www.manpower.it/it/annuncio-lavoro/tessile-abbigliamento/acquisti/addettoa-vendita-part-time/1066402",
+              "https://www.manpower.it/it/annuncio-lavoro/food-beverage/customer-care/matre-d-enoteca-a-firenze-fi-/1041488",
+              "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/sales/addettie-vendita/1062837",
+              "https://www.manpower.it/it/annuncio-lavoro/chimico-farmaceutico/sector/operatoretrice-di-confezionamento-farmaceutico/1054469",
+              "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/logistica/magazziniere-pelletteria-firenze-sud/1071708",
+              "https://www.manpower.it/it/annuncio-lavoro/engineering/produzione/operaioa-generico-confezionamento/1071303",
+              "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/engineering/addettiepreparazionemontaggioamacchinaeassemblaggiopelletterialuxurybagnoaripoli/1071781",
+              "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/engineering/addetti-pelletteria-firenze-sud/1023632",
+              "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/design-e-creativita/academy-addettie-al-montaggio-borse/1072643",
+              "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/produzione/addettoa-alla-produzione-pelletteria-categorie-protette-l-6899/1062773"
+            ],
+            "additionalPages": [
+              "https://www.manpower.it/it/trova-lavoro?locations=Firenze&page=3"
+            ],
+            "pagination": "Quattro gruppi di ricerca, fino a 10 risultati per gruppo. Tentata una pagina aggiuntiva. Copertura non esaustiva.",
+            "pages": [
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addetti-e-addette-banco-gastronomia-gdo-firenze/1037165",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addetti-e-addette-banco-gastronomia-gdo-firenze/1037165",
+                "error": null,
+                "structuredJob": "ADDETTI e ADDETTE BANCO GASTRONOMIA GDO - FIRENZE"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addettoa-alla-gastronomia/950663",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/gdo/sales/addettoa-alla-gastronomia/950663",
+                "error": null,
+                "structuredJob": "ADDETTO/A ALLA GASTRONOMIA"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/gdo/amministrazione/addettie-supermercato-arezzo/1066482",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/gdo/amministrazione/addettie-supermercato-arezzo/1066482",
+                "error": null,
+                "structuredJob": "Addetti/e alla macelleria"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/tessile-abbigliamento/acquisti/addettoa-vendita-part-time/1066402",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/tessile-abbigliamento/acquisti/addettoa-vendita-part-time/1066402",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/food-beverage/customer-care/matre-d-enoteca-a-firenze-fi-/1041488",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/food-beverage/customer-care/matre-d-enoteca-a-firenze-fi-/1041488",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/sales/addettie-vendita/1062837",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/sales/addettie-vendita/1062837",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/chimico-farmaceutico/sector/operatoretrice-di-confezionamento-farmaceutico/1054469",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/chimico-farmaceutico/sector/operatoretrice-di-confezionamento-farmaceutico/1054469",
+                "error": null,
+                "structuredJob": "Operatore/trice di Confezionamento Farmaceutico"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/logistica/magazziniere-pelletteria-firenze-sud/1071708",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/logistica/magazziniere-pelletteria-firenze-sud/1071708",
+                "error": null,
+                "structuredJob": "Magazziniere Pelletteria - Firenze Sud"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/produzione/operaioa-generico-confezionamento/1071303",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/engineering/produzione/operaioa-generico-confezionamento/1071303",
+                "error": null,
+                "structuredJob": "Operaio/a generico - confezionamento"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/engineering/addettiepreparazionemontaggioamacchinaeassemblaggiopelletterialuxurybagnoaripoli/1071781",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/engineering/addettiepreparazionemontaggioamacchinaeassemblaggiopelletterialuxurybagnoaripoli/1071781",
+                "error": null,
+                "structuredJob": "Addetti/e Preparazione, Montaggio a Macchina e Assemblaggio Pelletteria Luxury (Bagno a Ripoli)"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/engineering/addetti-pelletteria-firenze-sud/1023632",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/engineering/addetti-pelletteria-firenze-sud/1023632",
+                "error": null,
+                "structuredJob": "Addetti Pelletteria Firenze Sud"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/design-e-creativita/academy-addettie-al-montaggio-borse/1072643",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/design-e-creativita/academy-addettie-al-montaggio-borse/1072643",
+                "error": null,
+                "structuredJob": "Academy Addetti/e al montaggio borse"
+              },
+              {
+                "url": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/produzione/addettoa-alla-produzione-pelletteria-categorie-protette-l-6899/1062773",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/produzione/addettoa-alla-produzione-pelletteria-categorie-protette-l-6899/1062773",
+                "error": null,
+                "structuredJob": "Addetto/a alla produzione pelletteria | Categorie Protette L. 68/99"
+              },
+              {
+                "url": "https://www.manpower.it/it/trova-lavoro?locations=Firenze&page=3",
+                "attempts": 1,
+                "resolvedUrl": "https://www.manpower.it/it/trova-lavoro?locations=Firenze&page=3",
+                "error": null,
+                "structuredJob": null
+              }
+            ],
+            "errors": [],
+            "published": 0
+          },
+          {
+            "name": "Synergie Italia",
+            "status": "partial",
+            "queries": [
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:synergie-italia.it/candidato/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+            ],
+            "groups": [
+              {
+                "queries": [
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 3
+              },
+              {
+                "queries": [
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:synergie-italia.it/candidato/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              }
+            ],
+            "distinctSearchLinks": 27,
+            "individualPages": 4,
+            "individualUrls": [
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-part-time-firenze-sud-364559",
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alla-produzione-settore-alta-moda-365268",
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/prototipista-pelletteria-365550",
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/preparatoretrice-orafoa-363801"
+            ],
+            "additionalPages": [
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro?start=20"
+            ],
+            "pagination": "Quattro gruppi di ricerca, fino a 10 risultati per gruppo. Tentata una pagina aggiuntiva. Copertura non esaustiva.",
+            "pages": [
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-part-time-firenze-sud-364559",
+                "attempts": 1,
+                "resolvedUrl": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-part-time-firenze-sud-364559",
+                "error": null,
+                "structuredJob": "ADDETTO/A VENDITA PART TIME FIRENZE SUD"
+              },
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alla-produzione-settore-alta-moda-365268",
+                "attempts": 1,
+                "resolvedUrl": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-alla-produzione-settore-alta-moda-365268",
+                "error": null,
+                "structuredJob": "ADDETTO/A ALLA PRODUZIONE – Settore Alta Moda"
+              },
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/prototipista-pelletteria-365550",
+                "attempts": 1,
+                "resolvedUrl": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/prototipista-pelletteria-365550",
+                "error": null,
+                "structuredJob": "PROTOTIPISTA PELLETTERIA"
+              },
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/preparatoretrice-orafoa-363801",
+                "attempts": 2,
+                "error": "HTTP Error 404: Not Found",
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro?start=20",
+                "attempts": 1,
+                "resolvedUrl": "https://www.synergie-italia.it/candidato/offerte-di-lavoro?start=20",
+                "error": null,
+                "structuredJob": null
+              }
+            ],
+            "errors": [
+              "HTTP Error 404: Not Found"
+            ],
+            "published": 0
+          },
+          {
+            "name": "Openjobmetis",
+            "status": "partial",
+            "queries": [
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:openjobmetis.it/it/candidati/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+            ],
+            "groups": [
+              {
+                "queries": [
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 0
+              },
+              {
+                "queries": [
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:openjobmetis.it/it/candidati/offerte-di-lavoro (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              }
+            ],
+            "distinctSearchLinks": 30,
+            "individualPages": 20,
+            "individualUrls": [
+              "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-vendite-firenze-centro-143446",
+              "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alla-preparazione-di-impasti-e-gastronomia-junior-139070",
+              "https://openjobmetis.it/it/candidati/offerte-di-lavoro/sales-account-144327",
+              "https://openjobmetis.it/it/candidati/offerte-di-lavoro/sales-assistant-senior-138903",
+              "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/vice-responsabile-punto-vendita-144151",
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/macchinista-di-piccola-pelletteria-144028",
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/macchinista-pelletteria-144165",
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/ununa-cutting-assistant-picker-dl6899-settore-pelletteria-142492",
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettei-banco-ad-isolapelletteria-143434",
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-banco-e-macchina-juki-pelletteria-142156",
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettie-alla-produzione-controllo-qualita-e-logistica-categorie-protette-l6899-143526",
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/macchinista-pelletteria-142123",
+              "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alla-preparazione-pelletteria-142941",
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettao-alla-smaltatura-e-controllo-qualita-settore-minuterie-metalliche-per-la-moda-143484",
+              "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-settore-alta-moda-144519",
+              "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-addettoa-alla-logistica-settore-tessile-moda-142324",
+              "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-mulettista-143284",
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-notturno-preparazione-ordini-143835",
+              "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-con-patente-c-143726",
+              "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-tecnico-settore-meccanica-di-precisione-142431"
+            ],
+            "additionalPages": [
+              "https://openjobmetis.it/it/candidati/offerte-di-lavoro?page=2"
+            ],
+            "pagination": "Quattro gruppi di ricerca, fino a 10 risultati per gruppo. Tentata una pagina aggiuntiva. Copertura non esaustiva.",
+            "pages": [
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-vendite-firenze-centro-143446",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-vendite-firenze-centro-143446",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-vendite-firenze-centro-134998",
+                "attempts": 1,
+                "resolvedUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-vendite-firenze-centro-134998",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alle-vendite-settore-moda-lusso-142473",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alle-vendite-settore-moda-lusso-142473",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addetta-addetto-vendite-settore-beauty-135930",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addetta-addetto-vendite-settore-beauty-135930",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alla-preparazione-di-impasti-e-gastronomia-junior-139070",
+                "attempts": 1,
+                "resolvedUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alla-preparazione-di-impasti-e-gastronomia-junior-139070",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/sales-customer-experience-specialist-135130",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/sales-customer-experience-specialist-135130",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/sales-account-144327",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/sales-account-144327",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/sales-assistant-senior-138903",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/sales-assistant-senior-138903",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/vice-responsabile-punto-vendita-144151",
+                "attempts": 1,
+                "resolvedUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/vice-responsabile-punto-vendita-144151",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/macchinista-di-piccola-pelletteria-144028",
+                "attempts": 1,
+                "resolvedUrl": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/macchinista-di-piccola-pelletteria-144028",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/macchinista-pelletteria-144165",
+                "attempts": 1,
+                "resolvedUrl": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/macchinista-pelletteria-144165",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/ununa-cutting-assistant-picker-dl6899-settore-pelletteria-142492",
+                "attempts": 1,
+                "resolvedUrl": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/ununa-cutting-assistant-picker-dl6899-settore-pelletteria-142492",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addetto-addetta-alla-cucina-industriale-e-al-porzionamento-137585",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addetto-addetta-alla-cucina-industriale-e-al-porzionamento-137585",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettei-banco-ad-isolapelletteria-143434",
+                "attempts": 1,
+                "resolvedUrl": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettei-banco-ad-isolapelletteria-143434",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-banco-e-macchina-juki-pelletteria-142156",
+                "attempts": 1,
+                "resolvedUrl": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-al-banco-e-macchina-juki-pelletteria-142156",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettie-alla-produzione-controllo-qualita-e-logistica-categorie-protette-l6899-143526",
+                "attempts": 1,
+                "resolvedUrl": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettie-alla-produzione-controllo-qualita-e-logistica-categorie-protette-l6899-143526",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/macchinista-pelletteria-142123",
+                "attempts": 1,
+                "resolvedUrl": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/macchinista-pelletteria-142123",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alla-preparazione-pelletteria-142941",
+                "attempts": 1,
+                "resolvedUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoa-alla-preparazione-pelletteria-142941",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettao-alla-smaltatura-e-controllo-qualita-settore-minuterie-metalliche-per-la-moda-143484",
+                "attempts": 1,
+                "resolvedUrl": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettao-alla-smaltatura-e-controllo-qualita-settore-minuterie-metalliche-per-la-moda-143484",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-136621",
+                "attempts": 1,
+                "resolvedUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-136621",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-settore-alta-moda-144519",
+                "attempts": 1,
+                "resolvedUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-settore-alta-moda-144519",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-addettoa-alla-logistica-settore-tessile-moda-142324",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-addettoa-alla-logistica-settore-tessile-moda-142324",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-addettoa-al-controllo-merce-in-ingresso-138586",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-addettoa-al-controllo-merce-in-ingresso-138586",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-mulettista-143284",
+                "attempts": 1,
+                "resolvedUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-mulettista-143284",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-notturno-preparazione-ordini-143835",
+                "attempts": 1,
+                "resolvedUrl": "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-notturno-preparazione-ordini-143835",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-con-patente-c-143726",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-con-patente-c-143726",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-tecnico-settore-meccanica-di-precisione-142431",
+                "attempts": 1,
+                "resolvedUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-tecnico-settore-meccanica-di-precisione-142431",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro?page=2",
+                "attempts": 1,
+                "resolvedUrl": "https://openjobmetis.it/it/candidati/offerte-di-lavoro?page=2",
+                "error": null,
+                "structuredJob": null
+              }
+            ],
+            "errors": [],
+            "published": 0
+          },
+          {
+            "name": "Michael Page Italia",
+            "status": "partial",
+            "queries": [
+              "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+            ],
+            "groups": [
+              {
+                "queries": [
+                  "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                  "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:michaelpage.it/job-detail (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                  "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:michaelpage.it/job-detail (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 0
+              },
+              {
+                "queries": [
+                  "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                  "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:michaelpage.it/job-detail (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                  "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:michaelpage.it/job-detail (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 2
+              }
+            ],
+            "distinctSearchLinks": 22,
+            "individualPages": 2,
+            "individualUrls": [
+              "https://www.michaelpage.it/job-detail/data-analyst/ref/jn-112026-7150694?jaj=solr-similar-jobs&land=external&ng-jn=job-detail&ng-src=other-users-applied",
+              "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139?%3Fjaj=solr-similar-jobs&aplitrak_email=TGlsaWFuYUZyYW56ZXNlLjA4MDgyLjU0MDNAcGFnZWl0LmFwbGl0cmFrLmNvbQ&jaj=solr-similar-jobs&ng-jn=job-detail&ng-src=other-users-applied"
+            ],
+            "additionalPages": [
+              "https://www.michaelpage.it/jobs/logistics?page=2"
+            ],
+            "pagination": "Quattro gruppi di ricerca, fino a 10 risultati per gruppo. Tentata una pagina aggiuntiva. Copertura non esaustiva.",
+            "pages": [
+              {
+                "url": "https://www.michaelpage.it/job-detail/data-analyst/ref/jn-112026-7150694?jaj=solr-similar-jobs&land=external&ng-jn=job-detail&ng-src=other-users-applied",
+                "attempts": 1,
+                "resolvedUrl": "https://www.michaelpage.it/job-detail/data-analyst/ref/jn-112026-7150694?jaj=solr-similar-jobs&land=external&ng-jn=job-detail&ng-src=other-users-applied",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139?%3Fjaj=solr-similar-jobs&aplitrak_email=TGlsaWFuYUZyYW56ZXNlLjA4MDgyLjU0MDNAcGFnZWl0LmFwbGl0cmFrLmNvbQ&jaj=solr-similar-jobs&ng-jn=job-detail&ng-src=other-users-applied",
+                "attempts": 1,
+                "resolvedUrl": "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139?%3Fjaj=solr-similar-jobs&aplitrak_email=TGlsaWFuYUZyYW56ZXNlLjA4MDgyLjU0MDNAcGFnZWl0LmFwbGl0cmFrLmNvbQ&jaj=solr-similar-jobs&ng-jn=job-detail&ng-src=other-users-applied",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://www.michaelpage.it/jobs/logistics?page=2",
+                "attempts": 1,
+                "resolvedUrl": "https://www.michaelpage.it/jobs/logistics?page=2",
+                "error": null,
+                "structuredJob": null
+              }
+            ],
+            "errors": [],
+            "published": 0
+          },
+          {
+            "name": "Lavoro per Te Toscana",
+            "status": "partial",
+            "queries": [
+              "site:lavoro.regione.toscana.it (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+              "site:lavoro.regione.toscana.it (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:lavoro.regione.toscana.it (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+              "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:lavoro.regione.toscana.it (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+              "site:lavoro.regione.toscana.it (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:lavoro.regione.toscana.it (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+              "site:lavoro.regione.toscana.it (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+              "site:lavoro.regione.toscana.it (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+              "site:lavoro.regione.toscana.it (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+            ],
+            "groups": [
+              {
+                "queries": [
+                  "site:lavoro.regione.toscana.it (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+                  "site:lavoro.regione.toscana.it (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:lavoro.regione.toscana.it (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+                  "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 0
+              },
+              {
+                "queries": [
+                  "site:lavoro.regione.toscana.it (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+                  "site:lavoro.regione.toscana.it (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:lavoro.regione.toscana.it (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 10
+              },
+              {
+                "queries": [
+                  "site:lavoro.regione.toscana.it (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+                  "site:lavoro.regione.toscana.it (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+                  "site:lavoro.regione.toscana.it (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+                ],
+                "returned": 8
+              }
+            ],
+            "distinctSearchLinks": 25,
+            "individualPages": 9,
+            "individualUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR304671",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI302023",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=PI297350",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6671af09199f2f78ca8c6b92",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR305407",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI296855",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303641",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303530",
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR302968"
+            ],
+            "additionalPages": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml"
+            ],
+            "pagination": "Quattro gruppi di ricerca, fino a 10 risultati per gruppo. Tentata una pagina aggiuntiva. Copertura non esaustiva.",
+            "pages": [
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR304671",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR304671",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306644",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306644",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306453",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306453",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306383",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306383",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5fa91999fc9f563dbfd5c177",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5fa91999fc9f563dbfd5c177",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6198a629fc9f56d1ce2bd85a",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6198a629fc9f56d1ce2bd85a",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=63d3a740666cf77eed587514",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=63d3a740666cf77eed587514",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI302023",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI302023",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=663a4fc8913c0d1e4eaa8551",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=663a4fc8913c0d1e4eaa8551",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=633fe3d0666cf7b03cc8f574",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=633fe3d0666cf7b03cc8f574",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5f92bff72be9925c0e5221f7",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5f92bff72be9925c0e5221f7",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=PI297350",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=PI297350",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5f92c03c2be9925c0e522213",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5f92c03c2be9925c0e522213",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=61863595fc9f56e5060726cb",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=61863595fc9f56e5060726cb",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6173c0612be992974b42035b",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6173c0612be992974b42035b",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6671af09199f2f78ca8c6b92",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6671af09199f2f78ca8c6b92",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR305407",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR305407",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI296855",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI296855",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303641",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303641",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=628624d760c737fd59a65ef2",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=628624d760c737fd59a65ef2",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303530",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI303530",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR302968",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR302968",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5f9139b92be9925c0e51c2c4",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5f9139b92be9925c0e51c2c4",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5f92c0742be9925c0e522233",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=5f92c0742be9925c0e522233",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=61614bdbfc9f5662477eb35d",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=61614bdbfc9f5662477eb35d",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6335768560c7371b87a76794",
+                "attempts": 2,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6335768560c7371b87a76794",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=64f09783e5210a06f5920f04",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=64f09783e5210a06f5920f04",
+                "error": null,
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q=6348fd2460c7379438a3bb38",
+                "attempts": 2,
+                "error": "HTTP Error 503: Service Unavailable",
+                "structuredJob": null
+              },
+              {
+                "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml",
+                "attempts": 1,
+                "resolvedUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml",
+                "error": null,
+                "structuredJob": null
+              }
+            ],
+            "errors": [
+              "HTTP Error 503: Service Unavailable"
+            ],
+            "published": 0
+          }
+        ],
+        "sourcesAttempted": [
+          "LinkedIn Jobs",
+          "Randstad Italia",
+          "Gi Group",
+          "Indeed Italia",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia",
+          "Openjobmetis",
+          "Michael Page Italia",
+          "Lavoro per Te Toscana"
+        ],
+        "sourcesChecked": [
+          "LinkedIn Jobs",
+          "Randstad Italia",
+          "Gi Group",
+          "Indeed Italia",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia",
+          "Openjobmetis",
+          "Michael Page Italia",
+          "Lavoro per Te Toscana"
+        ],
+        "sourcesUnavailable": [],
+        "requiredSourcesChecked": 10,
+        "newJobIds": [
+          "linkedin-4477570849",
+          "randstad-cx597197",
+          "indeed-f1a1372b9c7ad0e4",
+          "indeed-c57a2c4108a8fcde",
+          "indeed-b063d1f5a30e0623",
+          "indeed-01c80a27d57eed9d",
+          "indeed-2da9d2b417f99135"
+        ],
+        "verifiedNewJobs": 7,
+        "activeJobs": 358,
+        "notes": "Tutti i portali hanno restituito schede individuali. Paginazione incompleta, con errori HTTP e reindirizzamenti. Per Indeed il connettore IT ha cercato le 21 parole chiave su Montevarchi. Ricerche per tutti i gruppi geografici anche sul dominio pubblico."
       }
     },
     "history": {
