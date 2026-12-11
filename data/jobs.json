@@ -15511,8 +15511,8 @@
       "15:30": {
         "scheduledFor": "2026-12-11T15:30:00+01:00",
         "startedAt": "2026-12-11T14:31:19.391Z",
-        "heartbeatAt": "2026-12-11T14:34:52.182Z",
-        "status": "partial",
+        "heartbeatAt": "2026-12-11T15:15:00.992Z",
+        "status": "running",
         "delaySeconds": 79,
         "newJobs": 7,
         "requiredSourcesTotal": 10,
@@ -18917,7 +18917,21 @@
         ],
         "verifiedNewJobs": 7,
         "activeJobs": 370,
-        "notes": "Ricerche sui 13 comuni. Indeed IT interrogato anche tramite connettore su Reggello. Paginazione non esaurita e accessi intermittenti alle singole schede. Sede della tenuta Viesca confermata dal sito della struttura."
+        "notes": "Ricerche sui 13 comuni. Indeed IT interrogato anche tramite connettore su Reggello. Paginazione non esaurita e accessi intermittenti alle singole schede. Sede della tenuta Viesca confermata dal sito della struttura.",
+        "recoveryHistory": [
+          {
+            "status": "partial",
+            "completedAt": "2026-12-11T14:34:52.182Z",
+            "heartbeatAt": "2026-12-11T14:34:52.182Z",
+            "newJobs": 7
+          }
+        ],
+        "recovery": {
+          "status": "running",
+          "scheduledFor": "2026-12-11T15:30:00+01:00",
+          "startedAt": "2026-12-11T15:15:00.992Z",
+          "heartbeatAt": "2026-12-11T15:15:00.992Z"
+        }
       }
     },
     "history": {
