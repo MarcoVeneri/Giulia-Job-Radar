@@ -15350,11 +15350,142 @@
       "15:30": {
         "scheduledFor": "2026-12-11T15:30:00+01:00",
         "startedAt": "2026-12-11T14:31:19.391Z",
-        "heartbeatAt": "2026-12-11T14:31:19.391Z",
+        "heartbeatAt": "2026-12-11T14:31:56.390Z",
         "status": "running",
         "delaySeconds": 79,
         "newJobs": null,
-        "requiredSourcesTotal": 10
+        "requiredSourcesTotal": 10,
+        "indeedConnector": {
+          "location": "Reggello",
+          "country": "IT",
+          "radiusMiles": 3,
+          "queries": [
+            {
+              "query": "addetto vendita",
+              "returned": 10,
+              "total": 13
+            },
+            {
+              "query": "commessa",
+              "returned": 4,
+              "total": 5
+            },
+            {
+              "query": "cassiere",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "supermercato",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "GDO",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "alimentari",
+              "returned": 10,
+              "total": 13
+            },
+            {
+              "query": "surgelati",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "banco gastronomia",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "barista",
+              "returned": 3,
+              "total": 5
+            },
+            {
+              "query": "banconista",
+              "returned": 2,
+              "total": 3
+            },
+            {
+              "query": "ristorazione",
+              "returned": 10,
+              "total": 84
+            },
+            {
+              "query": "addetto mensa",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "porzionamento pasti",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "distribuzione pasti",
+              "returned": 1,
+              "total": 1
+            },
+            {
+              "query": "confezionamento",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "pelletteria",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "operaio produzione",
+              "returned": 2,
+              "total": 4
+            },
+            {
+              "query": "magazziniere",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "ricevimento merci",
+              "returned": 2,
+              "total": 2
+            },
+            {
+              "query": "smistamento merci",
+              "returned": 0,
+              "total": 0
+            },
+            {
+              "query": "servizi operativi",
+              "returned": 10,
+              "total": 41
+            }
+          ],
+          "distinctPositions": 43,
+          "pagination": "Prima pagina per termine, nessun cursore esposto"
+        },
+        "linkedinProbe": {
+          "queries": [
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (addetto vendita OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR banco gastronomia) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (barista OR banconista OR ristorazione OR addetto mensa OR porzionamento pasti OR distribuzione pasti) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (confezionamento OR pelletteria OR operaio produzione) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Firenze OR Arezzo) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Figline e Incisa Valdarno OR Reggello OR Rignano sull’Arno OR San Giovanni Valdarno OR Montevarchi) dicembre 2026",
+            "site:it.linkedin.com/jobs/view (magazziniere OR ricevimento merci OR smistamento merci OR servizi operativi) (Terranuova Bracciolini OR Cavriglia OR Loro Ciuffenna OR Castelfranco Piandiscò OR Bucine OR Laterina Pergine Valdarno) dicembre 2026"
+          ],
+          "individualLinksFound": 19
+        }
       }
     },
     "history": {
