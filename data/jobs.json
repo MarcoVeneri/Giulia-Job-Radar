@@ -1,7 +1,151 @@
 {
-  "generatedAt": "2026-12-12T08:34:22.489Z",
+  "generatedAt": "2026-12-12T09:20:57.795Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "ovs-firenze-panzani-8776",
+      "date": "2026-10-06",
+      "title": "Sales Assistant OVS (Firenze - Panzani)",
+      "company": "OVS",
+      "location": "Firenze – Via Panzani 31/R",
+      "contract": "Tempo determinato, part-time",
+      "salary": "RAL 23.000–25.000 €, da riproporzionare al part-time",
+      "summary": "Assistenza alla vendita, allestimento e riassortimento. Richiesta esperienza nel retail.",
+      "score": 8,
+      "category": "Vendita",
+      "source": "Indeed",
+      "url": "https://to.indeed.com/aa2zrcy29dxv",
+      "originalUrl": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8776-sales-assistant-ovs-firenze-panzani-firenze&language=en",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-12T09:20:57.795Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Restituita dal connettore Indeed autorizzato IT il 12/12/2026",
+        "Scheda individuale originale letta e sede Firenze confermata il 12/12/2026"
+      ]
+    },
+    {
+      "id": "ovs-firenze-talenti-8950",
+      "date": "2026-11-14",
+      "title": "Sales Assistant OVS (Firenze. Talenti)",
+      "company": "OVS",
+      "location": "Firenze – Via Talenti",
+      "contract": "Tempo determinato, full-time",
+      "salary": "RAL 23.000–25.000 €",
+      "summary": "Vendita assistita, allestimento e riassortimento. Richiesta esperienza nel retail.",
+      "score": 8,
+      "category": "Vendita",
+      "source": "Indeed",
+      "url": "https://to.indeed.com/aajwbj48296s",
+      "originalUrl": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8950-sales-assistant-ovs-firenze-talenti-firenze&language=en",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-12T09:20:57.795Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Restituita dal connettore Indeed autorizzato IT il 12/12/2026",
+        "Scheda individuale originale letta e sede Firenze confermata il 12/12/2026"
+      ]
+    },
+    {
+      "id": "ovs-firenze-dalmazia-8780",
+      "date": "2026-10-06",
+      "title": "Sales Assistant OVS (Firenze - Dalmazia)",
+      "company": "OVS",
+      "location": "Firenze – Piazza Dalmazia 12",
+      "contract": "Tempo determinato, full-time",
+      "salary": "RAL 23.000–25.000 €",
+      "summary": "Assistenza clienti e gestione operativa del reparto vendita. Richiesta esperienza nel retail.",
+      "score": 8,
+      "category": "Vendita",
+      "source": "Indeed",
+      "url": "https://to.indeed.com/aa2qnryfkdtg",
+      "originalUrl": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8780-sales-assistant-ovs-firenze-dalmazia-firenze&language=en",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-12T09:20:57.795Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Restituita dal connettore Indeed autorizzato IT il 12/12/2026",
+        "Scheda individuale originale letta e sede Firenze confermata il 12/12/2026"
+      ]
+    },
+    {
+      "id": "indeed-91311c5614547566",
+      "date": "2026-12-11",
+      "title": "Barista - Part time 30h",
+      "company": "Eataly",
+      "location": "Firenze",
+      "contract": "Tempo determinato, part-time 30 ore",
+      "salary": "RAL 16.733,43 €",
+      "summary": "Servizio al banco, preparazione bevande, pulizia e sistemazione merci. Richiesta esperienza nella ristorazione e disponibilità su turni e weekend.",
+      "score": 9,
+      "category": "Ristorazione",
+      "source": "Indeed",
+      "url": "https://to.indeed.com/aawfl8nqbwcc",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=91311c5614547566",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-12T09:20:57.795Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Restituita dal connettore Indeed autorizzato IT il 12/12/2026",
+        "Scheda individuale originale letta e sede Firenze confermata il 12/12/2026"
+      ]
+    },
+    {
+      "id": "indeed-ef391d12fc20c209",
+      "date": "2026-10-29",
+      "title": "BARISTA - Bar Sirio (FI)",
+      "company": "Sirio Spa",
+      "location": "Firenze – Ospedale Meyer",
+      "contract": "Part-time 24–30 ore",
+      "salary": "RAL da commisurare all’esperienza e riproporzionare al part-time",
+      "summary": "Preparazione e somministrazione al bar ospedaliero, cassa e pulizia. Richiesta esperienza in bar o caffetteria.",
+      "score": 9,
+      "category": "Ristorazione",
+      "source": "Indeed",
+      "url": "https://to.indeed.com/aamh78hlffq8",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=ef391d12fc20c209",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-12T09:20:57.795Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Restituita dal connettore Indeed autorizzato IT il 12/12/2026",
+        "Scheda individuale originale letta e sede Firenze confermata il 12/12/2026"
+      ]
+    },
+    {
+      "id": "indeed-ee032772b67ac980",
+      "date": "2026-09-30",
+      "title": "Addetto e a alle Vendite e Gestione Operativa (Market)",
+      "company": "Fortune Group",
+      "location": "Firenze – Via Lippi e Macia 49, Novoli",
+      "contract": "6 mesi, orario e contratto da definire",
+      "salary": "500–1.800 €/mese, lordo/netto non dichiarato",
+      "summary": "Gestione cassa, scaffali, ordini e assistenza clienti in market. Richiesta esperienza nel commercio. Condizioni contrattuali da chiarire in colloquio.",
+      "score": 8,
+      "category": "Vendita",
+      "source": "Indeed",
+      "url": "https://to.indeed.com/aartv9xt2fkk",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=ee032772b67ac980",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-12T09:20:57.795Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Restituita dal connettore Indeed autorizzato IT il 12/12/2026",
+        "Scheda individuale originale letta e sede Firenze confermata il 12/12/2026"
+      ]
+    },
     {
       "id": "openjobmetis-142717",
       "date": "2026-12-12",
@@ -11444,12 +11588,12 @@
     "date": "2026-12-12",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-12T09:30:00+01:00",
         "startedAt": "2026-12-12T08:30:39.168Z",
-        "heartbeatAt": "2026-12-12T09:19:33.999Z",
+        "heartbeatAt": "2026-12-12T09:20:57.795Z",
         "requiredSourcesTotal": 10,
-        "newJobs": 1,
+        "newJobs": 7,
         "indeedConnector": {
           "status": "partial",
           "country": "IT",
@@ -11620,7 +11764,7 @@
               "company": "Fortune Group",
               "location": "Firenze, Toscana",
               "url": "https://to.indeed.com/aartv9xt2fkk",
-              "status": "pending_original_verification"
+              "status": "published_verified"
             },
             {
               "title": "Addetto/a vendita - Firenze (FI)",
@@ -11662,14 +11806,14 @@
               "company": "OVS",
               "location": "Firenze, Toscana",
               "url": "https://to.indeed.com/aa2zrcy29dxv",
-              "status": "pending_original_verification"
+              "status": "published_verified"
             },
             {
               "title": "Sales Assistant OVS (Firenze. Talenti)",
               "company": "OVS",
               "location": "Firenze, Toscana",
               "url": "https://to.indeed.com/aajwbj48296s",
-              "status": "pending_original_verification"
+              "status": "published_verified"
             },
             {
               "title": "Cerchiamo commesse/i per mercatino di natale a Gigli - Firenze",
@@ -11683,7 +11827,7 @@
               "company": "OVS",
               "location": "Firenze, Toscana",
               "url": "https://to.indeed.com/aa2qnryfkdtg",
-              "status": "pending_original_verification"
+              "status": "published_verified"
             },
             {
               "title": "ADDETTO ALLE VENDITE/RIFORNIMENTO SCAFFALI/CASSA",
@@ -11865,7 +12009,7 @@
               "company": "Eataly",
               "location": "Firenze, Toscana",
               "url": "https://to.indeed.com/aawfl8nqbwcc",
-              "status": "pending_original_verification"
+              "status": "published_verified"
             },
             {
               "title": "Bar - Barista - Barman per \"nuova apertura\"",
@@ -11886,7 +12030,7 @@
               "company": "Sirio Spa",
               "location": "Firenze, Toscana",
               "url": "https://to.indeed.com/aamh78hlffq8",
-              "status": "pending_original_verification"
+              "status": "published_verified"
             },
             {
               "title": "barista cameriere",
@@ -12266,7 +12410,8 @@
               "url": "https://to.indeed.com/aa7fjqn2bzyk",
               "status": "pending_original_verification"
             }
-          ]
+          ],
+          "verifiedDetails": 6
         },
         "linkedinProbe": {
           "status": "partial",
@@ -12339,12 +12484,120 @@
               "site:it.indeed.com/viewjob (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsRead": 48,
-            "individualPagesAttempted": 3,
-            "individualPagesVerified": 3,
+            "individualPagesAttempted": 9,
+            "individualPagesVerified": 9,
             "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
             "coverageComplete": false,
             "errors": [
-              "Connettore rate limited dopo 7 tentativi; fallback web verificato"
+              "Connettore rate limited dopo 7 tentativi; fallback web verificato",
+              "Shortlink non accessibili via ricerca web; verifica riuscita tramite HTTP diretto e lettura contenuto."
+            ],
+            "recoveryQueries": [
+              {
+                "query": "addetto mensa",
+                "resultsShown": 2,
+                "totalAvailable": 6
+              },
+              {
+                "query": "addetto vendita",
+                "resultsShown": 10,
+                "totalAvailable": 104
+              },
+              {
+                "query": "commessa",
+                "resultsShown": 10,
+                "totalAvailable": 95
+              },
+              {
+                "query": "cassiere",
+                "resultsShown": 6,
+                "totalAvailable": 8
+              },
+              {
+                "query": "supermercato",
+                "resultsShown": 10,
+                "totalAvailable": 37
+              },
+              {
+                "query": "GDO",
+                "resultsShown": 10,
+                "totalAvailable": 37
+              },
+              {
+                "query": "alimentari",
+                "resultsShown": 10,
+                "totalAvailable": 52
+              },
+              {
+                "query": "surgelati",
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "banco gastronomia",
+                "resultsShown": 3,
+                "totalAvailable": 3
+              },
+              {
+                "query": "barista",
+                "resultsShown": 10,
+                "totalAvailable": 46
+              },
+              {
+                "query": "banconista",
+                "resultsShown": 10,
+                "totalAvailable": 44
+              },
+              {
+                "query": "ristorazione",
+                "resultsShown": 10,
+                "totalAvailable": 261
+              },
+              {
+                "query": "porzionamento pasti",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "distribuzione pasti",
+                "resultsShown": 4,
+                "totalAvailable": 11
+              },
+              {
+                "query": "confezionamento",
+                "resultsShown": 2,
+                "totalAvailable": 9
+              },
+              {
+                "query": "pelletteria",
+                "resultsShown": 9,
+                "totalAvailable": 12
+              },
+              {
+                "query": "operaio produzione",
+                "resultsShown": 10,
+                "totalAvailable": 18
+              },
+              {
+                "query": "magazziniere",
+                "resultsShown": 10,
+                "totalAvailable": 16
+              },
+              {
+                "query": "ricevimento merci",
+                "resultsShown": 3,
+                "totalAvailable": 3
+              },
+              {
+                "query": "smistamento merci",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "servizi operativi",
+                "resultsShown": 10,
+                "totalAvailable": 188
+              }
             ]
           },
           {
@@ -12415,7 +12668,7 @@
           },
           {
             "name": "Michael Page Italia",
-            "status": "unverified",
+            "status": "partial",
             "queries": [
               "site:michaelpage.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
               "site:michaelpage.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
@@ -12423,17 +12676,23 @@
               "site:michaelpage.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsRead": 27,
-            "individualPagesAttempted": 0,
-            "individualPagesVerified": 0,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
             "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
             "coverageComplete": false,
             "errors": [
               "Risultati di indice senza schede individuali verificate"
-            ]
+            ],
+            "recovery": {
+              "query": "site.michaelpage.it/job-detail Firenze magazzino produzione vendita",
+              "url": "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139",
+              "outcome": "Escluso: ruolo direttivo, inglese e competenze avanzate, sede solo provincia.",
+              "pages": 1
+            }
           },
           {
             "name": "Lavoro per Te Toscana",
-            "status": "unverified",
+            "status": "partial",
             "queries": [
               "site:lavoro.regione.toscana.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
               "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
@@ -12441,40 +12700,59 @@
               "site:lavoro.regione.toscana.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsRead": 24,
-            "individualPagesAttempted": 2,
-            "individualPagesVerified": 0,
+            "individualPagesAttempted": 4,
+            "individualPagesVerified": 1,
             "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
             "coverageComplete": false,
             "errors": [
               "FI306906 non accessibile dopo ripetizione; AR302968 restituisce nessuna offerta"
-            ]
+            ],
+            "recovery": {
+              "query": "FI306889",
+              "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306889",
+              "outcome": "Scheda esistente letta integralmente via HTTP, scadenza 14/12/2026. Canale web ricerca fallito, retry diretto riuscito.",
+              "pages": 1
+            }
           }
         ],
-        "verifiedNewJobs": 1,
+        "verifiedNewJobs": 7,
         "newJobIds": [
-          "openjobmetis-142717"
+          "openjobmetis-142717",
+          "ovs-firenze-panzani-8776",
+          "ovs-firenze-talenti-8950",
+          "ovs-firenze-dalmazia-8780",
+          "indeed-91311c5614547566",
+          "indeed-ef391d12fc20c209",
+          "indeed-ee032772b67ac980"
         ],
-        "activeJobs": 375,
-        "requiredSourcesChecked": 8,
+        "activeJobs": 381,
+        "requiredSourcesChecked": 10,
         "portalsAttempted": 10,
-        "portalsVerified": 8,
-        "portalsUnavailable": 1,
-        "portalsUnverified": 2,
-        "unavailableChannels": [
-          "Indeed Job Search API"
-        ],
+        "portalsVerified": 10,
+        "portalsUnavailable": 0,
+        "portalsUnverified": 0,
+        "unavailableChannels": [],
         "updatedExistingJobs": 6,
-        "notes": "Ricerca parziale con tutte le 21 parole chiave raggruppate per famiglia e comuni consentiti. Otto portali con lettura individuale; copertura e paginazione non esaurite. Synergie mensa 365350 esclusa: Campi Bisenzio. LinkedIn 4222686012 chiuso, assente dal dataset. Duplicati di posizione riconciliati con gli ID esistenti. Indeed API indisponibile per limite account, tre schede verificate tramite web.",
-        "completedAt": "2026-12-12T08:34:22.489Z",
+        "notes": "Ricerca parziale con tutte le 21 parole chiave raggruppate per famiglia e comuni consentiti. Otto portali con lettura individuale; copertura e paginazione non esaurite. Synergie mensa 365350 esclusa: Campi Bisenzio. LinkedIn 4222686012 chiuso, assente dal dataset. Duplicati di posizione riconciliati con gli ID esistenti. Indeed API indisponibile per limite account, tre schede verificate tramite web. Recupero Indeed operativo; sei nuove verificate; copertura parziale.",
+        "completedAt": "2026-12-12T09:20:57.795Z",
         "delaySeconds": 39,
         "publication": {
-          "status": "verified",
+          "status": "pending",
           "commit": "450659f595e1344c322a5f3baae74de3d28e7871",
           "blobSha": "8311379a5fc888d7f3526dc1c8834a6488e48855",
-          "pagesVerified": true,
+          "pagesVerified": false,
           "pagesVerifiedAt": "2026-12-12T08:35:32.454Z",
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
-          "method": "SHA-1 Git blob identico fra Pages e main"
+          "method": "SHA-1 Git blob identico fra Pages e main",
+          "previousVerifiedPublication": {
+            "status": "verified",
+            "commit": "450659f595e1344c322a5f3baae74de3d28e7871",
+            "blobSha": "8311379a5fc888d7f3526dc1c8834a6488e48855",
+            "pagesVerified": true,
+            "pagesVerifiedAt": "2026-12-12T08:35:32.454Z",
+            "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+            "method": "SHA-1 Git blob identico fra Pages e main"
+          }
         },
         "checkpoints": [
           {
@@ -12707,8 +12985,13 @@
         ],
         "recovery": {
           "startedAt": "2026-12-12T09:16:58.471Z",
-          "status": "running",
-          "scheduledFor": "2026-12-12T09:30:00+01:00"
+          "status": "partial",
+          "scheduledFor": "2026-12-12T09:30:00+01:00",
+          "completedAt": "2026-12-12T09:20:57.795Z",
+          "newJobs": 6,
+          "verifiedNewJobs": 6,
+          "delaySeconds": 2818,
+          "notes": "Indeed API ripristinata: 21 query per Firenze. Risultati limitati senza paginazione. Restano comuni aggiuntivi, candidati e paginazioni da verificare. Nessuna chiusura applicata."
         }
       }
     },
