@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-12T09:20:57.795Z",
+  "generatedAt": "2026-12-12T14:31:58.054Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "indeed-ef10d3311867a8dc",
+      "date": "2026-02-18",
+      "title": "Addetto/a vendite – Wheelup",
+      "company": "Omnia Retail S.r.l. – Wheelup",
+      "location": "Arezzo – Via Piero Calamandrei 112",
+      "contract": "Tempo determinato, full-time o part-time",
+      "salary": "Non indicata",
+      "category": "Vendita",
+      "score": 8,
+      "url": "https://to.indeed.com/aaw2zlynkmdp",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=ef10d3311867a8dc",
+      "source": "Indeed",
+      "summary": "Vendita assistita, cassa, ricevimento merci e allestimento. Esperienza nel retail e conoscenza del settore moto considerate un vantaggio. Prevista formazione.",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-12T14:31:58.054Z",
+      "firstSeenRun": "15:30",
+      "checks": [
+        "Scheda individuale letta il 12/12/2026, sede e mansioni verificate",
+        "Confronto ID, URL e posizione con archivio corrente"
+      ]
+    },
+    {
+      "id": "indeed-5f7fbec20fdd19cf",
+      "date": "2026-10-11",
+      "title": "Cameriere/a di sala – cocktail bar e ristorante serale",
+      "company": "COCKTAIL IN THE WORLD MIXOLOGY",
+      "location": "Arezzo",
+      "contract": "Full-time, 12 mesi con possibile stabilizzazione",
+      "salary": "1.400–2.100 €/mese, lordo/netto non dichiarato",
+      "category": "Ristorazione",
+      "score": 7.5,
+      "url": "https://to.indeed.com/aa6ssyj286bg",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=5f7fbec20fdd19cf",
+      "source": "Indeed",
+      "summary": "Servizio serale in cocktail bar e ristorante. Richiesti diploma, almeno un anno di esperienza e HACCP. Inglese base gradito, disponibilità nei weekend. Alloggio indicato tra i benefit.",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-12T14:31:58.054Z",
+      "firstSeenRun": "15:30",
+      "checks": [
+        "Scheda individuale letta il 12/12/2026, sede e mansioni verificate",
+        "Confronto ID, URL e posizione con archivio corrente"
+      ]
+    },
+    {
+      "id": "randstad-1251768f-a1ee-452a-8b90-fa02fb214662",
+      "date": "2026-12-03",
+      "title": "Barista",
+      "company": "Azienda cliente tramite Randstad",
+      "location": "San Giovanni Valdarno",
+      "contract": "Tempo determinato, full-time",
+      "salary": "RAL 20.000–25.000 €",
+      "category": "Ristorazione",
+      "score": 9,
+      "url": "https://www.randstad.it/offerte-lavoro/barista-mfnb_san-giovanni-valdarno_1251768f-a1ee-452a-8b90-fa02fb214662/",
+      "source": "Randstad Italia",
+      "summary": "Caffetteria, servizio al banco, colazioni e preparazione panini. Esperienza precedente preferibile.",
+      "originalUrl": "https://www.randstad.it/offerte-lavoro/barista-mfnb_san-giovanni-valdarno_1251768f-a1ee-452a-8b90-fa02fb214662/",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-12T14:31:58.054Z",
+      "firstSeenRun": "15:30",
+      "checks": [
+        "Scheda individuale letta il 12/12/2026, sede e mansioni verificate",
+        "Confronto ID, URL e posizione con archivio corrente"
+      ]
+    },
     {
       "id": "ovs-firenze-panzani-8776",
       "date": "2026-10-06",
@@ -12995,19 +13067,223 @@
         }
       },
       "15:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-12T15:30:00+01:00",
         "startedAt": "2026-12-12T14:29:37.951Z",
-        "heartbeatAt": "2026-12-12T14:30:58.942Z",
+        "heartbeatAt": "2026-12-12T14:31:58.054Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 0,
-        "sourceChecks": [],
-        "newJobs": null,
-        "verifiedNewJobs": 0,
-        "activeJobs": 381,
+        "requiredSourcesChecked": 10,
+        "sourceChecks": [
+          {
+            "name": "LinkedIn Jobs",
+            "status": "partial",
+            "queries": [
+              "site:linkedin.com (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+              "site:linkedin.com (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+              "site:linkedin.com (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+              "site:linkedin.com (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+            ],
+            "searchResultsRead": 48,
+            "individualPagesAttempted": 7,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://it.linkedin.com/jobs/view/sales-assistant-ovs-firenze-panzani-at-ovs-s-p-a-4458892409"
+            ],
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "errors": [
+              "Due schede non accessibili, una reindirizzata a indice; retry Ali Bucine HTTP404; OVS letta"
+            ]
+          },
+          {
+            "name": "Randstad Italia",
+            "status": "partial",
+            "queries": [
+              "site:randstad.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+              "site:randstad.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+              "site:randstad.it (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+              "site:randstad.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+            ],
+            "searchResultsRead": 33,
+            "individualPagesAttempted": 2,
+            "individualPagesVerified": 2,
+            "verifiedUrls": [
+              "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_arezzo_e07fce72-44ec-43df-ac4a-86a724bd020b/",
+              "https://www.randstad.it/offerte-lavoro/barista-mfnb_san-giovanni-valdarno_1251768f-a1ee-452a-8b90-fa02fb214662/"
+            ],
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "errors": []
+          },
+          {
+            "name": "Gi Group",
+            "status": "partial",
+            "queries": [
+              "site:gigroup.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+              "site:gigroup.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+              "site:gigroup.it (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+              "site:gigroup.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+            ],
+            "searchResultsRead": 48,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/cavriglia-arezzo-addetto-a-montaggio-al-banco-e-macchina/1386945/"
+            ],
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "errors": []
+          },
+          {
+            "name": "Indeed Italia",
+            "status": "partial",
+            "queries": [
+              "site:it.indeed.com (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+              "site:it.indeed.com (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+              "site:it.indeed.com (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+              "site:it.indeed.com (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+            ],
+            "searchResultsRead": 48,
+            "individualPagesAttempted": 4,
+            "individualPagesVerified": 4,
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=ef10d3311867a8dc",
+              "https://it.indeed.com/viewjob?jk=5f7fbec20fdd19cf",
+              "https://it.indeed.com/viewjob?jk=47b5a7649b460940",
+              "https://it.indeed.com/viewjob?jk=7705ebc03252060e"
+            ],
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "errors": []
+          },
+          {
+            "name": "Adecco Italia",
+            "status": "partial",
+            "queries": [
+              "site:adecco.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+              "site:adecco.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+              "site:adecco.it (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+              "site:adecco.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+            ],
+            "searchResultsRead": 0,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-alle-vendite-firenze-firenze-firenze/0383f594-8d38-430b-a621-f109d52226d4"
+            ],
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "errors": [
+              "Dominio catalogo adecco.it senza risultati. Recuperata scheda ufficiale adecco.com."
+            ]
+          },
+          {
+            "name": "Manpower Italia",
+            "status": "partial",
+            "queries": [
+              "site:manpower.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+              "site:manpower.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+              "site:manpower.it (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+              "site:manpower.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+            ],
+            "searchResultsRead": 46,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.manpower.it/it/annuncio-lavoro/engineering/engineering/addettoa-al-banco-reparto-campionario-pelletteria/1065102"
+            ],
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "errors": []
+          },
+          {
+            "name": "Synergie Italia",
+            "status": "partial",
+            "queries": [
+              "site:synergie-italia.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+              "site:synergie-italia.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+              "site:synergie-italia.it (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+              "site:synergie-italia.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+            ],
+            "searchResultsRead": 29,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendita-part-time-firenze-sud-364559"
+            ],
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "errors": []
+          },
+          {
+            "name": "Openjobmetis",
+            "status": "partial",
+            "queries": [
+              "site:openjobmetis.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+              "site:openjobmetis.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+              "site:openjobmetis.it (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+              "site:openjobmetis.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+            ],
+            "searchResultsRead": 41,
+            "individualPagesAttempted": 4,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-magazzino-144143"
+            ],
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "errors": [
+              "Due schede non accessibili; retry diretto HTTP200 con contenuto vuoto; scheda144143 letta sul sottodominio ufficiale investitori"
+            ]
+          },
+          {
+            "name": "Michael Page Italia",
+            "status": "partial",
+            "queries": [
+              "site:michaelpage.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+              "site:michaelpage.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+              "site:michaelpage.it (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+              "site:michaelpage.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+            ],
+            "searchResultsRead": 34,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139"
+            ],
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "errors": []
+          },
+          {
+            "name": "Lavoro per Te Toscana",
+            "status": "partial",
+            "queries": [
+              "site:lavoro.regione.toscana.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+              "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+              "site:lavoro.regione.toscana.it (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+              "site:lavoro.regione.toscana.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+            ],
+            "searchResultsRead": 24,
+            "individualPagesAttempted": 2,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306889"
+            ],
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "errors": [
+              "AR302968 restituisce indice senza dettaglio; FI306889 letta via HTTP"
+            ]
+          }
+        ],
+        "newJobs": 3,
+        "verifiedNewJobs": 3,
+        "activeJobs": 384,
         "checkpoints": [],
         "notes": [
-          "Slot identificato dall'orario pianificato del task, avviato anticipatamente dal servizio."
+          "Slot identificato dall'orario pianificato del task, avviato anticipatamente dal servizio.",
+          "10 fonti con almeno una scheda individuale leggibile. Copertura parziale, matrice mansioni/comuni e paginazione non esaurite. API Indeed interrogata per Arezzo. Storico e stato offerte conservati."
         ],
         "indeedConnector": {
           "status": "partial",
@@ -13145,7 +13421,419 @@
           "entriesRead": 108,
           "uniqueResults": 68,
           "pagination": "Massimo 10 risultati per query, nessun cursore esposto. Altri comuni ricercati via web.",
-          "completedAt": "2026-12-12T14:30:58.942Z"
+          "completedAt": "2026-12-12T14:30:58.942Z",
+          "verifiedDetails": 3,
+          "candidates": [
+            {
+              "title": "CONSULENTE COMMERCIALE / VENDITORE- SETTORE INDUSTRIALE/ TOSCANA",
+              "company": "Grizzly Italia",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aac9fs89fwzt"
+            },
+            {
+              "title": "Sales Assistant – Menswear",
+              "company": "SUGAR S.R.L.",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aamghgtr7bvt"
+            },
+            {
+              "title": "SALES ASSISTANT FALCONERI OUTLET FOIANO DELLA CHIANA",
+              "company": "ONIVERSE",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aa474bzjzqpj"
+            },
+            {
+              "title": "Addetto/a Vendita - Commesso/a",
+              "company": "Gruppo PAM",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aax4jqc47g87"
+            },
+            {
+              "title": "Addetto/a vendita Part Time - Arezzo",
+              "company": "Cisalfa Sport spa",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aa2qfhy6qtr4"
+            },
+            {
+              "title": "Addetto/a Vendite - Gamelife",
+              "company": "Gamelife srl",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aadmkgtkbqb2"
+            },
+            {
+              "title": "Addetto/a Vendita Corner Optique Arezzo (AR) - Part Time",
+              "company": "GrandVision",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aa8ltcf9bq7f"
+            },
+            {
+              "title": "VENDITORI ESPERTI, PROMOZIONE E VENDITA CON COMPENSO FISSO + BONUS",
+              "company": "OneWay Promotion srl",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aaslwl4khf9q"
+            },
+            {
+              "title": "SALES ASSISTANT OUTLET INTIMISSIMI CALZEDONIA TEZENIS FOIANO DELLA CHIANA (AR)",
+              "company": "ONIVERSE",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aaxflzmrvktx"
+            },
+            {
+              "title": "ADDETTO/A VENDITE PART TIME AREZZO",
+              "company": "EssilorLuxottica",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aav9d2n6zfnq"
+            },
+            {
+              "title": "SHOP ASSISTANT 20H - AREZZO, C.SO ITALIA",
+              "company": "GOLDENPOINT SPA",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aazymbrrbnzp"
+            },
+            {
+              "title": "Addetto/a Vendita - Commesso/a - Ideale Per Studenti",
+              "company": "Gruppo PAM",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aaj9l8w6psqr"
+            },
+            {
+              "title": "Addetto alle vendite AREZZO",
+              "company": "Wheelup",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aaw2zlynkmdp"
+            },
+            {
+              "title": "Cassiere sala slot/vlt con annesso Bar",
+              "company": "LASVEGASBYPLAYPARK",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aac6qlm2fkm9"
+            },
+            {
+              "title": "Capo Reparto/Specialista Gastronomia",
+              "company": "Gruppo PAM",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aavfcwtswqc4"
+            },
+            {
+              "title": "Capo Reparto/Specialista Ortofrutta",
+              "company": "Gruppo PAM",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aag27flpgw6n"
+            },
+            {
+              "title": "Capo Reparto/Specialista Forno/Panetteria",
+              "company": "Gruppo PAM",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aap4qjjt9yvg"
+            },
+            {
+              "title": "MAGAZZINIERE/A OUTLET VALDICHIANA (AR)",
+              "company": "ONIVERSE",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aazppjcznf68"
+            },
+            {
+              "title": "Capo Reparto/Specialista Pescheria",
+              "company": "Gruppo PAM",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aavcmq2xtjcw"
+            },
+            {
+              "title": "Agente di commercio plurimandatario",
+              "company": "Molino Madre",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aafsdjznsxl4"
+            },
+            {
+              "title": "OSS - OPERATORE SOCIO SANITARIO CENTRALE STERILIZZAZIONE",
+              "company": "ORIENTA",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aav6gvvhmq84"
+            },
+            {
+              "title": "EXPORT MANAGER",
+              "company": "Ständler International",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aamjcgsd8tsw"
+            },
+            {
+              "title": "Venditore/trice – Addetto/a alle Vendite Prodotti Surgelati",
+              "company": "eismann",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aalq74dw9qhx"
+            },
+            {
+              "title": "RESPONSABILE MANUTENZIONE",
+              "company": "Ständler International",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aahkyks9x26q"
+            },
+            {
+              "title": "RESPONSABILE COMMERCIALE ITALIA/ESTERO TOSCANA",
+              "company": "Raffaele Nocera",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aa4lz9qghs2b"
+            },
+            {
+              "title": "ISF",
+              "company": "Fenix pharma",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aactk9q4fp7t"
+            },
+            {
+              "title": "CUOCO/A SIGNORVINO FOIANO DELLA CHIANA (AR)",
+              "company": "ONIVERSE",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aawcdb8w8gdx"
+            },
+            {
+              "title": "Chef de Cuisine - Golf Club│Stagione 2027",
+              "company": "Rosewood Hotel Group",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aa9bs7f8lq4h"
+            },
+            {
+              "title": "Consulente Energetico - Settore Fotovoltaico",
+              "company": "SUSTECH SRL",
+              "location": "Italia",
+              "url": "https://to.indeed.com/aa7tb6fzmfq9"
+            },
+            {
+              "title": "Barman",
+              "company": "COCKTAIL IN THE WORLD MIXOLOGY",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aakrq2xcpbhd"
+            },
+            {
+              "title": "Barman-Bartender",
+              "company": "Lo Zafferano",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aap7fdftwwzz"
+            },
+            {
+              "title": "Bar back - stagione 2027",
+              "company": "Rosewood Hotel Group",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aadxcxwr2ny6"
+            },
+            {
+              "title": "Bartender - Stagione 2027",
+              "company": "Rosewood Hotel Group",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aagcwbdjjd4y"
+            },
+            {
+              "title": "Bar Manager - Stagione 2027",
+              "company": "Rosewood Hotel Group",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aapk8lzd86zq"
+            },
+            {
+              "title": "Team Member",
+              "company": "Red Bucket Srl",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aaqkvqldmlxw"
+            },
+            {
+              "title": "DUE CAPI AREA - CENTRO E SUD ITALIA",
+              "company": "Raffaele Nocera",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aa4gydqxfrbp"
+            },
+            {
+              "title": "Capo Reparto/Specialista Macelleria",
+              "company": "Gruppo PAM",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aabvqctjjpdj"
+            },
+            {
+              "title": "Addetto/a Ospitalità - Guest Experience Leader",
+              "company": "McDonald's",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aab9xkrlvcgm"
+            },
+            {
+              "title": "cameriere di sala arezzo",
+              "company": "COCKTAIL IN THE WORLD MIXOLOGY",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aa6ssyj286bg"
+            },
+            {
+              "title": "Allievo/a Shift Leader",
+              "company": "McDonald's",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aa4842qyxjvm"
+            },
+            {
+              "title": "Cameriera/e preso vineria",
+              "company": "chiantineria",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aanjf7bttdfs"
+            },
+            {
+              "title": "Italia",
+              "company": "Naboo Snc",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aarnclpd4x2m"
+            },
+            {
+              "title": "ADDETTO/A SALA SIGNORVINO FOIANO DELLA CHIANA (AR)",
+              "company": "ONIVERSE",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aadxcdx8n87y"
+            },
+            {
+              "title": "Cuoco Ristorante Il Preludio",
+              "company": "Preludio Group Srl",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aarlmdgwpsbp"
+            },
+            {
+              "title": "maitre di sala",
+              "company": "Badia di Pomaio Srl",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aasg4cpx4hdh"
+            },
+            {
+              "title": "PIZZAIOLO/A",
+              "company": "ADHR",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aah27cpzbnqv"
+            },
+            {
+              "title": "cameriere di sala",
+              "company": "Hotel le capanne",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aabhsqmpgpcn"
+            },
+            {
+              "title": "ASSISTANT STORE MANAGER AREZZO",
+              "company": "EssilorLuxottica",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aax2bgmyp68q"
+            },
+            {
+              "title": "Ottico/a Corner Optique Arezzo (AR) - Full Time",
+              "company": "GrandVision",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aafzwjkjjz9x"
+            },
+            {
+              "title": "Operai di Produzione",
+              "company": "marconi srl",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aal27mbzlsjp"
+            },
+            {
+              "title": "ADDETTO AI MACCHINARI DI PRODUZIONE TESSILE",
+              "company": "ETJCA",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aadh74wz9vvt"
+            },
+            {
+              "title": "Addetto/a Banco Orafo (M/F)",
+              "company": "Adecco",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aahqcrdtlk42"
+            },
+            {
+              "title": "Operaio/a addetto/a ai servizi generali di stabilimento",
+              "company": "marconi srl",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aa2g2yqb499w"
+            },
+            {
+              "title": "ADDETTO/A VIBRATURA E BURATTATURA - Settore Galvanico",
+              "company": "Synergie",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aalkbtpz727g"
+            },
+            {
+              "title": "SARTO/A - ADDETTO/A ALLA CUCITURA A MANO",
+              "company": "ETJCA",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aa9lhw9jhwdv"
+            },
+            {
+              "title": "OPERAIO ADD. RAMMAGLIO",
+              "company": "Umana",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aa2npgdrvkqv"
+            },
+            {
+              "title": "Manutentore Macchinari Orafi (M/F)",
+              "company": "Adecco",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aacgt2lxblp4"
+            },
+            {
+              "title": "ADDETTO/A ALL'INCASTONATURA ORAFA",
+              "company": "Synergie",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aa4gwny8t4vh"
+            },
+            {
+              "title": "OPERAIO GALVANICO",
+              "company": "Atheljo",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aasx7v8gz68h"
+            },
+            {
+              "title": "addetto al magazzino con uso muletto",
+              "company": "InTempo Lavoro",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aavl6lwh2jdf"
+            },
+            {
+              "title": "ADDETTO/A AL MAGAZZINO E ALLE CONSEGNE",
+              "company": "Cambielli",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aakctxmzpcwx"
+            },
+            {
+              "title": "Spa Concierge - stagione 2027",
+              "company": "Rosewood Hotel Group",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aazpjkztttm2"
+            },
+            {
+              "title": "Consulente del Credito Arezzo",
+              "company": "SIGNORPRESTITO SPA",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aakm7grvpjg4"
+            },
+            {
+              "title": "Responsabile Operativo – Soft Facility Management (Pulizie e Facchinaggio) | Toscana",
+              "company": "CONSORZIO STABILE LGA SERVICE",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aaf6v7wllg7w"
+            },
+            {
+              "title": "FRONT OFFICE MANAGER",
+              "company": "Alti Profili",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aajkmljyvbn4"
+            },
+            {
+              "title": "segretari",
+              "company": "WEBCOM-TLC SRL",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aarn7gdf7zjd"
+            },
+            {
+              "title": "Addetto/a Delivery Area Centro (Lazio/Toscana/Umbria/Marche)",
+              "company": "Open Fiber",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aalwhry62dxt"
+            },
+            {
+              "title": "Consulente Commerciale - Arezzo",
+              "company": "Verisure",
+              "location": "Arezzo, Toscana",
+              "url": "https://to.indeed.com/aarr8vlwwzc8"
+            }
+          ],
+          "notes": "Due nuove pubblicate, Naboo già presente. Esclusi Foiano della Chiana, trasferte e ruoli con inglese avanzato. Conteggi totalAvailable non sommabili per duplicati."
         },
         "linkedinProbe": {
           "status": "partial",
@@ -13155,14 +13843,34 @@
             "site:linkedin.com (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
             "site:linkedin.com (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
           ],
-          "individualPagesAttempted": 4,
-          "individualPagesVerified": 0,
+          "individualPagesAttempted": 7,
+          "individualPagesVerified": 1,
           "errors": [
             "NKD reindirizza a indice",
             "Ali Bucine errore lettura, ripetuto",
             "1913 Group errore lettura"
           ],
-          "pendingDirectRetry": true
+          "pendingDirectRetry": false,
+          "verifiedUrls": [
+            "https://it.linkedin.com/jobs/view/sales-assistant-ovs-firenze-panzani-at-ovs-s-p-a-4458892409"
+          ],
+          "completedAt": "2026-12-12T14:31:58.054Z"
+        },
+        "completedAt": "2026-12-12T14:31:58.054Z",
+        "delaySeconds": 0,
+        "startOffsetSeconds": -22,
+        "portalsAttempted": 10,
+        "portalsVerified": 10,
+        "portalsUnavailable": 0,
+        "newJobIds": [
+          "indeed-ef10d3311867a8dc",
+          "indeed-5f7fbec20fdd19cf",
+          "randstad-1251768f-a1ee-452a-8b90-fa02fb214662"
+        ],
+        "publication": {
+          "status": "pending",
+          "pagesVerified": false,
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
         }
       }
     },
