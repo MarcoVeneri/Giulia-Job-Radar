@@ -12998,7 +12998,7 @@
         "status": "running",
         "scheduledFor": "2026-12-12T15:30:00+01:00",
         "startedAt": "2026-12-12T14:29:37.951Z",
-        "heartbeatAt": "2026-12-12T14:29:37.951Z",
+        "heartbeatAt": "2026-12-12T14:30:58.942Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
         "sourceChecks": [],
@@ -13008,7 +13008,162 @@
         "checkpoints": [],
         "notes": [
           "Slot identificato dall'orario pianificato del task, avviato anticipatamente dal servizio."
-        ]
+        ],
+        "indeedConnector": {
+          "status": "partial",
+          "country": "IT",
+          "location": "Arezzo",
+          "radius": 0,
+          "queries": [
+            {
+              "query": "addetto vendita",
+              "returned": 10,
+              "totalAvailable": 30,
+              "error": false
+            },
+            {
+              "query": "commessa",
+              "returned": 10,
+              "totalAvailable": 22,
+              "error": false
+            },
+            {
+              "query": "cassiere",
+              "returned": 1,
+              "totalAvailable": 1,
+              "error": false
+            },
+            {
+              "query": "supermercato",
+              "returned": 10,
+              "totalAvailable": 23,
+              "error": false
+            },
+            {
+              "query": "GDO",
+              "returned": 10,
+              "totalAvailable": 23,
+              "error": false
+            },
+            {
+              "query": "alimentari",
+              "returned": 10,
+              "totalAvailable": 17,
+              "error": false
+            },
+            {
+              "query": "surgelati",
+              "returned": 2,
+              "totalAvailable": 2,
+              "error": false
+            },
+            {
+              "query": "banco gastronomia",
+              "returned": 1,
+              "totalAvailable": 2,
+              "error": false
+            },
+            {
+              "query": "barista",
+              "returned": 6,
+              "totalAvailable": 7,
+              "error": false
+            },
+            {
+              "query": "banconista",
+              "returned": 10,
+              "totalAvailable": 14,
+              "error": false
+            },
+            {
+              "query": "ristorazione",
+              "returned": 10,
+              "totalAvailable": 90,
+              "error": false
+            },
+            {
+              "query": "addetto mensa",
+              "returned": 0,
+              "totalAvailable": 0,
+              "error": false
+            },
+            {
+              "query": "porzionamento pasti",
+              "returned": 0,
+              "totalAvailable": 0,
+              "error": false
+            },
+            {
+              "query": "distribuzione pasti",
+              "returned": 3,
+              "totalAvailable": 7,
+              "error": false
+            },
+            {
+              "query": "confezionamento",
+              "returned": 1,
+              "totalAvailable": 4,
+              "error": false
+            },
+            {
+              "query": "pelletteria",
+              "returned": 0,
+              "totalAvailable": 0,
+              "error": false
+            },
+            {
+              "query": "operaio produzione",
+              "returned": 10,
+              "totalAvailable": 23,
+              "error": false
+            },
+            {
+              "query": "magazziniere",
+              "returned": 3,
+              "totalAvailable": 7,
+              "error": false
+            },
+            {
+              "query": "ricevimento merci",
+              "returned": 1,
+              "totalAvailable": 1,
+              "error": false
+            },
+            {
+              "query": "smistamento merci",
+              "returned": 0,
+              "totalAvailable": 0,
+              "error": false
+            },
+            {
+              "query": "servizi operativi",
+              "returned": 10,
+              "totalAvailable": 64,
+              "error": false
+            }
+          ],
+          "entriesRead": 108,
+          "uniqueResults": 68,
+          "pagination": "Massimo 10 risultati per query, nessun cursore esposto. Altri comuni ricercati via web.",
+          "completedAt": "2026-12-12T14:30:58.942Z"
+        },
+        "linkedinProbe": {
+          "status": "partial",
+          "queries": [
+            "site:linkedin.com (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello)",
+            "site:linkedin.com (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR Firenze)",
+            "site:linkedin.com (confezionamento OR pelletteria OR \"operaio produzione\") (\"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Arezzo)",
+            "site:linkedin.com (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR \"Laterina Pergine Valdarno\" OR Reggello OR Firenze OR Arezzo)"
+          ],
+          "individualPagesAttempted": 4,
+          "individualPagesVerified": 0,
+          "errors": [
+            "NKD reindirizza a indice",
+            "Ali Bucine errore lettura, ripetuto",
+            "1913 Group errore lettura"
+          ],
+          "pendingDirectRetry": true
+        }
       }
     },
     "history": {
