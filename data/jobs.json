@@ -11447,19 +11447,826 @@
         "status": "running",
         "scheduledFor": "2026-12-12T09:30:00+01:00",
         "startedAt": "2026-12-12T08:30:39.168Z",
-        "heartbeatAt": "2026-12-12T09:16:58.471Z",
+        "heartbeatAt": "2026-12-12T09:19:33.999Z",
         "requiredSourcesTotal": 10,
         "newJobs": 1,
         "indeedConnector": {
-          "status": "unavailable",
+          "status": "partial",
           "country": "IT",
           "location": "Firenze",
-          "query": "addetto vendita",
-          "attempts": 7,
-          "entriesRead": 0,
-          "error": "Rate limit exceeded; limiti account 60/ora, 100/giorno. Ripetuti tentativi oltre il reset dichiarato senza successo.",
-          "fallback": "Ricerca web e tre schede Indeed individuali lette",
-          "verifiedDetails": 3
+          "radius": 0,
+          "checkedAt": "2026-12-12T09:19:33.999Z",
+          "attempts": 21,
+          "successfulQueries": 21,
+          "entriesRead": 140,
+          "uniqueResults": 100,
+          "pagination": "Nessun parametro di paginazione disponibile. Massimo 10 risultati per query, copertura limitata a Firenze.",
+          "previousFailure": {
+            "status": "unavailable",
+            "country": "IT",
+            "location": "Firenze",
+            "query": "addetto vendita",
+            "attempts": 7,
+            "entriesRead": 0,
+            "error": "Rate limit exceeded; limiti account 60/ora, 100/giorno. Ripetuti tentativi oltre il reset dichiarato senza successo.",
+            "fallback": "Ricerca web e tre schede Indeed individuali lette",
+            "verifiedDetails": 3
+          },
+          "queries": [
+            {
+              "query": "addetto mensa",
+              "resultsShown": 2,
+              "totalAvailable": 6
+            },
+            {
+              "query": "addetto vendita",
+              "resultsShown": 10,
+              "totalAvailable": 104
+            },
+            {
+              "query": "commessa",
+              "resultsShown": 10,
+              "totalAvailable": 95
+            },
+            {
+              "query": "cassiere",
+              "resultsShown": 6,
+              "totalAvailable": 8
+            },
+            {
+              "query": "supermercato",
+              "resultsShown": 10,
+              "totalAvailable": 37
+            },
+            {
+              "query": "GDO",
+              "resultsShown": 10,
+              "totalAvailable": 37
+            },
+            {
+              "query": "alimentari",
+              "resultsShown": 10,
+              "totalAvailable": 52
+            },
+            {
+              "query": "surgelati",
+              "resultsShown": 1,
+              "totalAvailable": 1
+            },
+            {
+              "query": "banco gastronomia",
+              "resultsShown": 3,
+              "totalAvailable": 3
+            },
+            {
+              "query": "barista",
+              "resultsShown": 10,
+              "totalAvailable": 46
+            },
+            {
+              "query": "banconista",
+              "resultsShown": 10,
+              "totalAvailable": 44
+            },
+            {
+              "query": "ristorazione",
+              "resultsShown": 10,
+              "totalAvailable": 261
+            },
+            {
+              "query": "porzionamento pasti",
+              "resultsShown": 0,
+              "totalAvailable": 0
+            },
+            {
+              "query": "distribuzione pasti",
+              "resultsShown": 4,
+              "totalAvailable": 11
+            },
+            {
+              "query": "confezionamento",
+              "resultsShown": 2,
+              "totalAvailable": 9
+            },
+            {
+              "query": "pelletteria",
+              "resultsShown": 9,
+              "totalAvailable": 12
+            },
+            {
+              "query": "operaio produzione",
+              "resultsShown": 10,
+              "totalAvailable": 18
+            },
+            {
+              "query": "magazziniere",
+              "resultsShown": 10,
+              "totalAvailable": 16
+            },
+            {
+              "query": "ricevimento merci",
+              "resultsShown": 3,
+              "totalAvailable": 3
+            },
+            {
+              "query": "smistamento merci",
+              "resultsShown": 0,
+              "totalAvailable": 0
+            },
+            {
+              "query": "servizi operativi",
+              "resultsShown": 10,
+              "totalAvailable": 188
+            }
+          ],
+          "candidates": [
+            {
+              "title": "Sales Assistant",
+              "company": "FLAVIO CASTELLANI",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aanvjc2k7djj",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Senior Sales Assistant",
+              "company": "Loretta Caponi Srl ",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaj9p6jstykx",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto alle vendite",
+              "company": "NENCINI SPORT SPA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadhgc62xc9y",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetta/o alle vendite",
+              "company": "Bottega Del Giglio",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aab2yxshphz7",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto/Addetta alle vendite",
+              "company": "Cube srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa7fvpf6m6tc",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto e a alle Vendite e Gestione Operativa (Market)",
+              "company": "Fortune Group",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aartv9xt2fkk",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto/a vendita - Firenze (FI)",
+              "company": "Gottardo",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aatspt8dwxwn",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Commesso/a addetto/a alle vendite",
+              "company": "duesse srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aazy82fq6zgj",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Venditore",
+              "company": "osm partner firenze",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aalkkhq8ybqy",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Commesso/a per Lavanderia",
+              "company": "LAVANDERIA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa4kdv69z44p",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto/a Vendita - Commesso/a PAM Local",
+              "company": "Gruppo PAM",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaw8lgnsp72r",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Sales Assistant OVS (Firenze - Panzani)",
+              "company": "OVS",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa2zrcy29dxv",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Sales Assistant OVS (Firenze. Talenti)",
+              "company": "OVS",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aajwbj48296s",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Cerchiamo commesse/i per mercatino di natale a Gigli - Firenze",
+              "company": "Weger SNC",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aavct2br4hxv",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Sales Assistant OVS (Firenze - Dalmazia)",
+              "company": "OVS",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa2qnryfkdtg",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "ADDETTO ALLE VENDITE/RIFORNIMENTO SCAFFALI/CASSA",
+              "company": "I negozini srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadvrb9rk49g",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto/a al banco e cassa – Mason's Lobster Rolls Firenze",
+              "company": "masons famous lobster roll",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aacqzfww4zgm",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Infopoint Stand Concerti - Collaboratori PERIODO INVERNALE",
+              "company": "D•ONE Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aamhhdwzyhgb",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto Addetta FULL TIME [FIRENZE] con o senza esperienza",
+              "company": "D•ONE Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aamscktrnptt",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Cassiere biglietterie",
+              "company": "Midland Global Sport",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aamh46fz4qjc",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "ADDETTO/A VENDITE - Categoria Protetta L.68/99",
+              "company": "Synergie",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aad9wv8tytqj",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "ADDETTO/ A BANCO",
+              "company": "ETJCA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa9my22qm224",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Merchandiser Firenze",
+              "company": "Adecco",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aazc9rh48jl2",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Capo Reparto/Specialista Ortofrutta",
+              "company": "Gruppo PAM",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aalbxsmzvbxp",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Capo Reparto/Specialista Forno/Panetteria",
+              "company": "Gruppo PAM",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aad7kb87t9z9",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Capo Reparto/Specialista Gastronomia",
+              "company": "Gruppo PAM",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aavfhrc48c6w",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "CAPO NEGOZIO – Punti Vendita Provincia di FIRENZE (FI)",
+              "company": "Eurospin",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aamvvkqycprm",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Impiegato Junior Contabilità Merci",
+              "company": "Unicoop Firenze Sc",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aacgxn8wnkd7",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "COORDINATORE/TRICE OPERATIVO/A",
+              "company": "Alia Servizi Ambientali",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa2kf7xd9pjv",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Operatore Ecologico",
+              "company": "Alia Servizi Ambientali",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aapyh6xsgl6b",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "ADDETTO/A SALA COLAZIONI",
+              "company": "Casa Santo Nome di Gesù",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aar266rs94zb",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Account Manager Horeca Firenze",
+              "company": "The HEINEKEN Company",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aac97d6zyzrk",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "ADDETTO/A ALLA RISTORAZIONE VELOCE - FIRENZE (FI)",
+              "company": "E-work",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aakzgrv8bwbz",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Chef De Rang",
+              "company": "Strategica Servizi",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aalkp44v9wfs",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Pastaio per produzione artigianale di pasta fresca",
+              "company": "DallosteGroup",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa4d4v722wgd",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Consulente Commerciale depurazione acqua",
+              "company": "FONTENOVA LA CLINICA DELL'ACQUA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aajgr9bskm7w",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "EXPORT MANAGER",
+              "company": "Ständler International",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aaxf2bq8hssg",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Responsabile bar",
+              "company": "Letrec Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aakj7746ysrd",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Barman / Barista Hotel – Firenze",
+              "company": "YESWEWORK BV",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaszdfnqb7dy",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Bar Lady / Bartender",
+              "company": "Osteria Belle Donne",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aapkjc6pl7pb",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Barista - Part time 30h",
+              "company": "Eataly",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aawfl8nqbwcc",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Bar - Barista - Barman per \"nuova apertura\"",
+              "company": "Menchetti Firenze",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa9fjyhky6c6",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Barista",
+              "company": "Pasticceria Dolce Morso",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa9wlqcyqgn6",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "BARISTA - Bar Sirio (FI)",
+              "company": "Sirio Spa",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aamh78hlffq8",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "barista cameriere",
+              "company": "Bardoni",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aalxhhxbt4sy",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "barista banconiera",
+              "company": "Da Dà Firenze",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aavg2tx4yntk",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "barman barista",
+              "company": "K2srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa89gfnmwqtg",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "CAMERIERE/A - BANCONISTA",
+              "company": "FREE TIME SRL",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadtqpsfkvf4",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "GELATAIO/A BANCHISTA",
+              "company": "start up 2013 srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaglhlyhgvyx",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Aiuto banconista",
+              "company": "Avocado srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadymdr29bvj",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Manager Melaleuca Bakery + Bistrot",
+              "company": "Pilgrim Srls",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aatwwpvtrbs8",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Pasticceria panificazione",
+              "company": "Accademia piglia e vai",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aatfshbxdkdk",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Cameriere di Sala - (Preparazioni Aperitivi)",
+              "company": "David Michelangelo Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaj6qm6q9b42",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "CERCASI CAMERIERI PER RISTORANTE IN CENTRO FIRENZE",
+              "company": "Mangiafoco",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aamf89bb2mzc",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Shift Manager Smashie - Firenze Novoli",
+              "company": "CIGIERRE Compagnia Generale Ristorazione SpA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aax9jqfqrclr",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Store Manager",
+              "company": "Queen Store",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa67mjm4s96j",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Aiuto cuoco/a - BRUNCH (part time 30 ore, Valù bakery & cakes Firenze)",
+              "company": "Valú SRLS",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa6xrd7cnvf6",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "STORE MANAGER PIZZERIA FIRENZE SANTA CROCE",
+              "company": "Berberè S.r.l.",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa96gqsklcgn",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Chef",
+              "company": "Osteria Belle Donne",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa2m2qkdbn4k",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Manutentore/Manutentrice itinerante - Firenze",
+              "company": "CVing per CBRE",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aatcbjk69bpg",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Manutentore termoidraulico",
+              "company": "ENGIE",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aav84pmp8q2w",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto/a manutenzione edile - infissi e serramenti",
+              "company": "CPL Concordia",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaqkpmsc2sfn",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "GUARDIA PARTICOLARE GIURATA - GPG - FIRENZE",
+              "company": "Coopservice Soc.Coop.p.A.",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaythmgn296z",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetti confezionamento pacchetti di Natale",
+              "company": "Atlantis Company Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aak9d8gcwsyg",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto logistica magazzino",
+              "company": "azienda agricola cammelli di cammelli luciano e c.",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aam687jgvbb2",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "ADDETTA/O ALLA MACCHINA DA CUCIRE",
+              "company": "KUOYO LAB SRL ",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aah9tq6zd9pq",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "MACCHINISTA DI PICCOLA PELLETTERIA",
+              "company": "Openjobmetis",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aagfv48mnfyf",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "RIFINITURA",
+              "company": "Ali Lavoro",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa8bxdb8zrxr",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "MERCHANDISING MANAGER",
+              "company": "Reverse",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa72dlcsqpxq",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "BALENCIAGA - Line Operator",
+              "company": "BALENCIAGA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aabr7hv7hm47",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "ADDETTO TAGLIO PELLAME - CATEGORIA PROTETTA (L. 68/99)",
+              "company": "Umana",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa6mvl42zqk4",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "TAGLIATORE PELLE A TRANCIA",
+              "company": "Attal Group",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aacbhmdzv789",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "MODELLISTA CAD – MOZART",
+              "company": "Openjobmetis",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa2hrszk9w9y",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Referente Controllo Qualità Pellami (F/M)",
+              "company": "Louis Vuitton",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaykwlxtgxyw",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Operaio/a esperto per taglio pelli - SCANDICCI - FIRENZE",
+              "company": "Love For Work- Agenzia per il Lavoro",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaqs69d2bdll",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "ADDETTI ALLE MACCHINE DA CUCIRE",
+              "company": "ETJCA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aat7fhr2nsdk",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "ADDETTO / ADDETTA MONTAGGIO",
+              "company": "Ali Lavoro",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aavwzc6nwvc4",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Operaio/a per reparto taglio pelli - Cat. Prot. (L.68/99) - FIRENZE",
+              "company": "Love For Work- Agenzia per il Lavoro",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aasvcyvk9hrg",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "OPERAIO/A METALMECCANICO/A JUNIOR – APPRENDISTATO",
+              "company": "ETJCA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aawwcnjrzczn",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Magazziniere",
+              "company": "Av Service spa",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaflqfrhft9m",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetti/e alla produzione, controllo qualità e logistica – categorie protette L.68/99",
+              "company": "Openjobmetis",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aab96yydlkmn",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "magazziniere",
+              "company": "Evolve consorzio stabile",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa2kggqhbzt8",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Magazziniere - Max Mara - Firenze",
+              "company": "Max Mara Fashion Group",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aawv6786927p",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto al Magazzino e al Controllo Qualità (F/M)",
+              "company": "Louis Vuitton",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aalby7bm2fyn",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetta/o alla Logistica",
+              "company": "Bricocenter Italia",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aagsgpzfchhr",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "MAGAZZINIERE/A FALCONERI OUTLET CC.LE THE MALL FIRENZE",
+              "company": "ONIVERSE",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aanvc8x6npt2",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "magazziniere consegnatario",
+              "company": "Horeca Express Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaz8mbz96yct",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "MAGAZZINIERE/A OUTLET BARBERINO DI MUGELLO (FI)",
+              "company": "ONIVERSE",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aatj46q7xtt9",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Cuoco",
+              "company": "Osteria de peccatori",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa6d2jg4fngh",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Spa Concierge - stagione 2027",
+              "company": "Rosewood Hotel Group",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aa89vqyrpjvs",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Guardia Giurata – Firenze",
+              "company": "Sicuritalia S.p.a",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aabc2nrmgtw8",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Addetto/a Delivery Area Centro (Lazio/Toscana/Umbria/Marche)",
+              "company": "Open Fiber",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aap74yl8f6rd",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Impiegato/a commerciale",
+              "company": "VISCONTI S.R.L.",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa2wvnvfhvvg",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "L’Addetto all’Organizzazione Servizi e Funzioni Generali",
+              "company": "Silva srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aawsph747qdb",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Store Manager - Restaurant Leader Firenze",
+              "company": "Gruppo La Piadineria",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadhvj9vzrmq",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Operator* portierato e reception",
+              "company": "COLSER SOCIETÀ COOPERATIVA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aasd22w9j42m",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "APPRENDISTA PROPERTY MANAGER - FIRENZE",
+              "company": "Fair winds Milan",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aajzbkpvykhp",
+              "status": "pending_original_verification"
+            },
+            {
+              "title": "Store Manager",
+              "company": "Pizzium",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa7fjqn2bzyk",
+              "status": "pending_original_verification"
+            }
+          ]
         },
         "linkedinProbe": {
           "status": "partial",
