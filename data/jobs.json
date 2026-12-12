@@ -12737,11 +12737,11 @@
         "completedAt": "2026-12-12T09:20:57.795Z",
         "delaySeconds": 39,
         "publication": {
-          "status": "pending",
-          "commit": "450659f595e1344c322a5f3baae74de3d28e7871",
-          "blobSha": "8311379a5fc888d7f3526dc1c8834a6488e48855",
-          "pagesVerified": false,
-          "pagesVerifiedAt": "2026-12-12T08:35:32.454Z",
+          "status": "verified",
+          "commit": "5640f6d411092cb33af52cfe1afc526e2feb1ac8",
+          "blobSha": "d81c3346fc2ba81a62bbf985065fe5787cc67392",
+          "pagesVerified": true,
+          "pagesVerifiedAt": "2026-12-12T14:29:37.951Z",
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
           "method": "SHA-1 Git blob identico fra Pages e main",
           "previousVerifiedPublication": {
@@ -12993,6 +12993,22 @@
           "delaySeconds": 2818,
           "notes": "Indeed API ripristinata: 21 query per Firenze. Risultati limitati senza paginazione. Restano comuni aggiuntivi, candidati e paginazioni da verificare. Nessuna chiusura applicata."
         }
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-12T15:30:00+01:00",
+        "startedAt": "2026-12-12T14:29:37.951Z",
+        "heartbeatAt": "2026-12-12T14:29:37.951Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "sourceChecks": [],
+        "newJobs": null,
+        "verifiedNewJobs": 0,
+        "activeJobs": 381,
+        "checkpoints": [],
+        "notes": [
+          "Slot identificato dall'orario pianificato del task, avviato anticipatamente dal servizio."
+        ]
       }
     },
     "history": {
