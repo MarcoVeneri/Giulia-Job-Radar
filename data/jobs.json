@@ -1,7 +1,51 @@
 {
-  "generatedAt": "2026-12-11T15:18:28.585Z",
+  "generatedAt": "2026-12-12T03:29:12.930027+01:00",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "portal-76b441715cc6cfa8",
+      "date": "20260518T1",
+      "company": "Manpower",
+      "title": "BARISTA PART TIME - ADS ARNO OVEST ( FI )  - REGGELLO (FI)",
+      "location": "Firenze",
+      "workMode": "Non dichiarato",
+      "contract": "Non dichiarato",
+      "salary": "Non dichiarato",
+      "category": "Ristorazione",
+      "score": 8,
+      "source": "Manpower Italia",
+      "url": "https://www.manpower.it/it/annuncio-lavoro/horeca/ospitalita-e-turismo/baristaparttimeadsarnoovestfireggellofi/949928",
+      "summary": "BARISTA PART TIME - ADS ARNO OVEST ( FI )  - REGGELLO (FI) presso Manpower, Firenze.",
+      "checks": [
+        "Scheda individuale verificata 2026-12-12T03:28:22.496840+01:00"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-12T03:28:22.496840+01:00",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "portal-bfd022aaf820e329",
+      "date": "20260101T0",
+      "company": "Manpower",
+      "title": "BARISTA STAZIONE SANTA MARIA NOVELLA PART TIME - FIRENZE",
+      "location": "Firenze",
+      "workMode": "Non dichiarato",
+      "contract": "Non dichiarato",
+      "salary": "Non dichiarato",
+      "category": "Ristorazione",
+      "score": 8,
+      "source": "Manpower Italia",
+      "url": "https://www.manpower.it/it/annuncio-lavoro/horeca/ospitalita-e-turismo/barista-stazione-santa-maria-novella-part-time-firenze/949940",
+      "summary": "BARISTA STAZIONE SANTA MARIA NOVELLA PART TIME - FIRENZE presso Manpower, Firenze.",
+      "checks": [
+        "Scheda individuale verificata 2026-12-12T03:28:22.496840+01:00"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-12T03:28:22.496840+01:00",
+      "firstSeenRun": "09:30"
+    },
     {
       "id": "indeed-fa7073dee149b840",
       "date": "2026-12-11",
@@ -15552,7 +15596,8 @@
             "arti-fi306906"
           ],
           "pagination": "Una pagina aggiuntiva per portale dove accessibile. Toscana Lavoro: prima pagina per cinque nuove ricerche native."
-        }
+        },
+        "employerRecoveryKey": "2026-12-11/09:30"
       },
       "15:30": {
         "scheduledFor": "2026-12-11T15:30:00+01:00",
@@ -46765,10 +46810,35 @@
       },
       "2026-12-11/09:30": {
         "startedAt": "2026-12-12T03:28:22.496840+01:00",
-        "status": "running",
-        "newJobs": null,
-        "sourcesChecked": [],
-        "errors": {}
+        "status": "partial",
+        "newJobs": 2,
+        "sourcesChecked": [
+          "LinkedIn Jobs",
+          "Randstad Italia",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia"
+        ],
+        "errors": {
+          "Gi Group": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+          "Openjobmetis": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+        },
+        "entriesRead": {
+          "LinkedIn Jobs": 3,
+          "Randstad Italia": 4,
+          "Adecco Italia": 3,
+          "Manpower Italia": 4,
+          "Synergie Italia": 4
+        },
+        "completedAt": "2026-12-12T03:29:12.930027+01:00",
+        "verifiedNewJobs": 2,
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 5,
+        "activeJobs": 374,
+        "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale."
       }
     }
   }
