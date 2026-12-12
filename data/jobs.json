@@ -14880,13 +14880,13 @@
           "linkedin-4440967076"
         ],
         "publication": {
-          "status": "pending",
-          "pagesVerified": false,
+          "status": "verified",
+          "pagesVerified": true,
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
-          "commit": "bdb94881ebf3c0c245fdc401cc3e00e6fb2e56ed",
-          "blobSha": "c153ae68c9f09edd8cf6d4d3b9ccbc491fffeb06",
-          "pagesVerifiedAt": "2026-12-12T14:32:54.919Z",
-          "method": "Confronto SHA-1 del blob Git tra commit riletto e JSON distribuito"
+          "commit": "f7f38e37f487f799f9bf9d561c614f648d344e50",
+          "blobSha": "0e6aaf1af97bdec3e4e31fd7197961bcef3aad72",
+          "pagesVerifiedAt": "2026-12-12T15:20:10.672Z",
+          "method": "Commit riletto e confronto SHA-1 del blob Git con il JSON distribuito"
         },
         "recovery": {
           "status": "partial",
@@ -14901,7 +14901,7 @@
             "linkedin-4440967076"
           ],
           "portalsAttempted": 10,
-          "portalsVerified": 7,
+          "portalsVerified": 6,
           "portalsUnavailable": 0,
           "sourceChecks": [
             {
@@ -15074,7 +15074,16 @@
             "LinkedIn Dolce Coop 4222686012 chiusa, esclusa. Omnivolt verificata direttamente.",
             "Canu cuoco, Randstad Figline, due Manpower e Openjobmetis 144143 già presenti. Synergie 368894 unita per posizione equivalente.",
             "Michael Page restituisce prevalentemente ruoli direttivi. Copertura dei comuni e paginazione ancora incompleta."
-          ]
+          ],
+          "publication": {
+            "status": "verified",
+            "pagesVerified": true,
+            "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+            "commit": "f7f38e37f487f799f9bf9d561c614f648d344e50",
+            "blobSha": "0e6aaf1af97bdec3e4e31fd7197961bcef3aad72",
+            "pagesVerifiedAt": "2026-12-12T15:20:10.672Z",
+            "method": "Commit riletto e confronto SHA-1 del blob Git con il JSON distribuito"
+          }
         }
       }
     },
