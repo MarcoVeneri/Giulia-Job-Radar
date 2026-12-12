@@ -11661,10 +11661,13 @@
         "completedAt": "2026-12-12T08:34:22.489Z",
         "delaySeconds": 39,
         "publication": {
-          "status": "commit_verified",
-          "verifiedAt": "2026-12-12T08:34:22.489Z",
-          "commit": "5c8e85ce78b13cd235dfc5798d2f076e977844e0",
-          "pagesVerified": false
+          "status": "verified",
+          "commit": "450659f595e1344c322a5f3baae74de3d28e7871",
+          "blobSha": "8311379a5fc888d7f3526dc1c8834a6488e48855",
+          "pagesVerified": true,
+          "pagesVerifiedAt": "2026-12-12T08:35:32.454Z",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "SHA-1 Git blob identico fra Pages e main"
         }
       }
     },
