@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:43:20.935184+01:00",
+  "generatedAt": "2026-12-12T08:34:22.489Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -11444,10 +11444,10 @@
     "date": "2026-12-12",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-12T09:30:00+01:00",
         "startedAt": "2026-12-12T08:30:39.168Z",
-        "heartbeatAt": "2026-12-12T08:34:04.503Z",
+        "heartbeatAt": "2026-12-12T08:34:22.489Z",
         "requiredSourcesTotal": 10,
         "newJobs": 1,
         "indeedConnector": {
@@ -11657,7 +11657,15 @@
           "Indeed Job Search API"
         ],
         "updatedExistingJobs": 6,
-        "notes": "Ricerca parziale con tutte le 21 parole chiave raggruppate per famiglia e comuni consentiti. Otto portali con lettura individuale; copertura e paginazione non esaurite. Synergie mensa 365350 esclusa: Campi Bisenzio. LinkedIn 4222686012 chiuso, assente dal dataset. Duplicati di posizione riconciliati con gli ID esistenti. Indeed API indisponibile per limite account, tre schede verificate tramite web."
+        "notes": "Ricerca parziale con tutte le 21 parole chiave raggruppate per famiglia e comuni consentiti. Otto portali con lettura individuale; copertura e paginazione non esaurite. Synergie mensa 365350 esclusa: Campi Bisenzio. LinkedIn 4222686012 chiuso, assente dal dataset. Duplicati di posizione riconciliati con gli ID esistenti. Indeed API indisponibile per limite account, tre schede verificate tramite web.",
+        "completedAt": "2026-12-12T08:34:22.489Z",
+        "delaySeconds": 39,
+        "publication": {
+          "status": "commit_verified",
+          "verifiedAt": "2026-12-12T08:34:22.489Z",
+          "commit": "5c8e85ce78b13cd235dfc5798d2f076e977844e0",
+          "pagesVerified": false
+        }
       }
     },
     "history": {
