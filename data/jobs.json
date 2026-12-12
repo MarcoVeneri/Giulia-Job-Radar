@@ -11414,9 +11414,32 @@
         "status": "running",
         "scheduledFor": "2026-12-12T09:30:00+01:00",
         "startedAt": "2026-12-12T08:30:39.168Z",
-        "heartbeatAt": "2026-12-12T08:30:39.169Z",
+        "heartbeatAt": "2026-12-12T08:33:03.229Z",
         "requiredSourcesTotal": 10,
-        "newJobs": null
+        "newJobs": null,
+        "indeedConnector": {
+          "status": "unavailable",
+          "country": "IT",
+          "location": "Firenze",
+          "query": "addetto vendita",
+          "attempts": 7,
+          "entriesRead": 0,
+          "error": "Rate limit exceeded; limiti account 60/ora, 100/giorno. Ripetuti tentativi oltre il reset dichiarato senza successo.",
+          "fallback": "Ricerca web e tre schede Indeed individuali lette",
+          "verifiedDetails": 3
+        },
+        "linkedinProbe": {
+          "status": "partial",
+          "queries": [
+            "site:linkedin.com (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+            "site:linkedin.com (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+            "site:linkedin.com (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+            "site:linkedin.com (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+          ],
+          "individualPages": 4,
+          "verifiedDetails": 3,
+          "closed": 1
+        }
       }
     },
     "history": {
