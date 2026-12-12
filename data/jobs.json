@@ -3,6 +3,29 @@
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
+      "id": "openjobmetis-142717",
+      "date": "2026-12-12",
+      "title": "Magazziniere/a mulettista",
+      "company": "Azienda produttiva tramite Openjobmetis",
+      "location": "Terranuova Bracciolini",
+      "category": "Magazzino",
+      "contract": "Somministrazione a tempo determinato, finalizzata all’inserimento stabile",
+      "salary": "23.000 € annui",
+      "summary": "Carico, scarico, movimentazione con muletto e preparazione delle spedizioni. Richiesti patentino valido ed esperienza anche minima. Orario lunedì–venerdì 8–17.",
+      "score": 7,
+      "source": "Openjobmetis",
+      "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-mulettista-142717",
+      "originalUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-mulettista-142717",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "checks": [
+        "Sede, mansioni e requisiti verificati nella scheda individuale il 2026-12-12T08:34:04.503Z. Patentino non confermato nel profilo."
+      ],
+      "firstSeenAt": "2026-12-12T08:34:04.503Z",
+      "firstSeenRun": "09:30"
+    },
+    {
       "id": "portal-76b441715cc6cfa8",
       "date": "20260518T1",
       "company": "Manpower",
@@ -1141,12 +1164,13 @@
       "score": 9,
       "source": "Indeed Italia",
       "url": "https://it.indeed.com/viewjob?jk=4ecae181d3345daf",
-      "originalUrl": "https://lavoro.gottardospa.it/job/view-job.php?id=6872-addetto-a-vendita-firenze-fi-firenze&language=en",
+      "originalUrl": "https://it.linkedin.com/jobs/view/addetto-a-vendita-firenze-fi-at-gottardo-spa-4498372021",
       "active": true,
       "remote": false,
       "workMode": "In presenza",
       "checks": [
-        "Scheda individuale verificata il 10 dicembre 2026."
+        "Scheda individuale verificata il 10 dicembre 2026.",
+        "Scheda della posizione verificata il 2026-12-12T08:34:04.503Z: https://it.linkedin.com/jobs/view/addetto-a-vendita-firenze-fi-at-gottardo-spa-4498372021"
       ],
       "firstSeenAt": "2026-12-10T08:34:29.662Z",
       "firstSeenRun": "09:30"
@@ -1509,12 +1533,13 @@
       "score": 9.2,
       "source": "Indeed Italia",
       "url": "https://it.indeed.com/viewjob?jk=cb3d675dfe418845",
-      "originalUrl": "https://it.indeed.com/viewjob?jk=cb3d675dfe418845",
+      "originalUrl": "https://www.adecco.com/it-it/cerca-lavoro/commesso-a-negozio-di-abbigliamento-arezzo-arezzo-arezzo/831a197b-9cd1-464e-88fe-235dae412799",
       "active": true,
       "remote": false,
       "workMode": "In presenza",
       "checks": [
-        "Scheda individuale aperta e verificata il 5 dicembre 2026."
+        "Scheda individuale aperta e verificata il 5 dicembre 2026.",
+        "Scheda della posizione verificata il 2026-12-12T08:34:04.503Z: https://www.adecco.com/it-it/cerca-lavoro/commesso-a-negozio-di-abbigliamento-arezzo-arezzo-arezzo/831a197b-9cd1-464e-88fe-235dae412799"
       ],
       "firstSeenAt": "2026-12-05T15:21:28.007Z",
       "firstSeenRun": "15:30"
@@ -5805,12 +5830,14 @@
       "checks": [
         "Esperienza minima confezionamento richiesta",
         "Provenienza alimentare/pelletteria valutata",
-        "Disponibilità al lavoro notturno richiesta"
+        "Disponibilità al lavoro notturno richiesta",
+        "Scheda della posizione verificata il 2026-12-12T08:34:04.503Z: https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4485203110"
       ],
       "remote": false,
       "active": true,
       "firstSeenAt": "2026-10-01T15:08:25+02:00",
-      "firstSeenRun": "15:00"
+      "firstSeenRun": "15:00",
+      "originalUrl": "https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4485203110"
     },
     {
       "id": "chefexpress-arno-ovest-addetto-ristorazione",
@@ -7147,12 +7174,14 @@
         "Sede a Firenze",
         "Annuncio Gi Group 1379499",
         "Dieci posizioni disponibili",
-        "Richiesto diploma tecnico e disponibilità a notti e fine settimana"
+        "Richiesto diploma tecnico e disponibilità a notti e fine settimana",
+        "Scheda della posizione verificata il 2026-12-12T08:34:04.503Z: https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-operatore-trice-di-produzione-farmaceutica/1414301/"
       ],
       "remote": false,
       "active": true,
       "firstSeenAt": "2026-10-07T15:08:30+02:00",
-      "firstSeenRun": "15:00"
+      "firstSeenRun": "15:00",
+      "originalUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-operatore-trice-di-produzione-farmaceutica/1414301/"
     },
     {
       "id": "gigroup-firenze-pacchetti-black-friday-1379829",
@@ -8780,12 +8809,14 @@
         "Sede Arezzo verificata",
         "Part-time 24 ore settimanali",
         "Richiesta esperienza anche breve in GDO o vendita",
-        "Disponibilità a turni, weekend e festivi"
+        "Disponibilità a turni, weekend e festivi",
+        "Scheda della posizione verificata il 2026-12-12T08:34:04.503Z: https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendite-pt-24-h-arezzo-arezzo-arezzo/1870-1081"
       ],
       "remote": false,
       "active": true,
       "firstSeenAt": "2026-10-26T08:10:45+01:00",
-      "firstSeenRun": "08:00"
+      "firstSeenRun": "08:00",
+      "originalUrl": "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-vendite-pt-24-h-arezzo-arezzo-arezzo/1870-1081"
     },
     {
       "id": "decathlon-figline-sales-assistant-ecd76cd7d7d03b2e",
@@ -9896,12 +9927,14 @@
         "Sede Incisa Valdarno nel perimetro ammesso",
         "Pubblicazione del 2 novembre 2026 confermata da fonte incrociata",
         "Gradita esperienza su linee o macchine automatizzate",
-        "Richeste patente B e disponibilità dal lunedì al sabato"
+        "Richeste patente B e disponibilità dal lunedì al sabato",
+        "Scheda della posizione verificata il 2026-12-12T08:34:04.503Z: https://it.indeed.com/viewjob?jk=fd7f36252eb0dcf4"
       ],
       "remote": false,
       "active": true,
       "firstSeenAt": "2026-11-07T08:00:00+01:00",
-      "firstSeenRun": "08:00"
+      "firstSeenRun": "08:00",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=fd7f36252eb0dcf4"
     },
     {
       "id": "manpower-terranuova-academy-pelletteria-1041181",
@@ -11414,9 +11447,9 @@
         "status": "running",
         "scheduledFor": "2026-12-12T09:30:00+01:00",
         "startedAt": "2026-12-12T08:30:39.168Z",
-        "heartbeatAt": "2026-12-12T08:33:03.229Z",
+        "heartbeatAt": "2026-12-12T08:34:04.503Z",
         "requiredSourcesTotal": 10,
-        "newJobs": null,
+        "newJobs": 1,
         "indeedConnector": {
           "status": "unavailable",
           "country": "IT",
@@ -11439,7 +11472,192 @@
           "individualPages": 4,
           "verifiedDetails": 3,
           "closed": 1
-        }
+        },
+        "sourceChecks": [
+          {
+            "name": "LinkedIn Jobs",
+            "status": "partial",
+            "queries": [
+              "site:linkedin.com (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 48,
+            "individualPagesAttempted": 4,
+            "individualPagesVerified": 3,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "coverageComplete": false,
+            "errors": []
+          },
+          {
+            "name": "Randstad Italia",
+            "status": "partial",
+            "queries": [
+              "site:randstad.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:randstad.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:randstad.it (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:randstad.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 35,
+            "individualPagesAttempted": 4,
+            "individualPagesVerified": 4,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "coverageComplete": false,
+            "errors": []
+          },
+          {
+            "name": "Gi Group",
+            "status": "partial",
+            "queries": [
+              "site:gigroup.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:gigroup.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:gigroup.it (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:gigroup.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 43,
+            "individualPagesAttempted": 2,
+            "individualPagesVerified": 1,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "coverageComplete": false,
+            "errors": []
+          },
+          {
+            "name": "Indeed Italia",
+            "status": "partial",
+            "queries": [
+              "site:it.indeed.com/viewjob (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com/viewjob (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com/viewjob (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com/viewjob (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 48,
+            "individualPagesAttempted": 3,
+            "individualPagesVerified": 3,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "coverageComplete": false,
+            "errors": [
+              "Connettore rate limited dopo 7 tentativi; fallback web verificato"
+            ]
+          },
+          {
+            "name": "Adecco Italia",
+            "status": "partial",
+            "queries": [
+              "site:adecco.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:adecco.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:adecco.it (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:adecco.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 0,
+            "individualPagesAttempted": 3,
+            "individualPagesVerified": 2,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "coverageComplete": false,
+            "errors": []
+          },
+          {
+            "name": "Manpower Italia",
+            "status": "partial",
+            "queries": [
+              "site:manpower.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:manpower.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:manpower.it (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:manpower.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 45,
+            "individualPagesAttempted": 2,
+            "individualPagesVerified": 2,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "coverageComplete": false,
+            "errors": []
+          },
+          {
+            "name": "Synergie Italia",
+            "status": "partial",
+            "queries": [
+              "site:synergie-italia.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:synergie-italia.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:synergie-italia.it (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:synergie-italia.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 30,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "coverageComplete": false,
+            "errors": []
+          },
+          {
+            "name": "Openjobmetis",
+            "status": "partial",
+            "queries": [
+              "site:openjobmetis.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:openjobmetis.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:openjobmetis.it (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:openjobmetis.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 38,
+            "individualPagesAttempted": 5,
+            "individualPagesVerified": 2,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "coverageComplete": false,
+            "errors": [
+              "Tre URL individuali non accessibili; due schede lette"
+            ]
+          },
+          {
+            "name": "Michael Page Italia",
+            "status": "unverified",
+            "queries": [
+              "site:michaelpage.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:michaelpage.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:michaelpage.it (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:michaelpage.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 27,
+            "individualPagesAttempted": 0,
+            "individualPagesVerified": 0,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "coverageComplete": false,
+            "errors": [
+              "Risultati di indice senza schede individuali verificate"
+            ]
+          },
+          {
+            "name": "Lavoro per Te Toscana",
+            "status": "unverified",
+            "queries": [
+              "site:lavoro.regione.toscana.it (\"addetto vendita\" OR commessa OR cassiere OR supermercato OR GDO OR alimentari OR surgelati OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:lavoro.regione.toscana.it (barista OR banconista OR ristorazione OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:lavoro.regione.toscana.it (confezionamento OR pelletteria OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:lavoro.regione.toscana.it (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 24,
+            "individualPagesAttempted": 2,
+            "individualPagesVerified": 0,
+            "pagination": "Prima pagina del motore per ogni famiglia. Paginazione nativa non completata.",
+            "coverageComplete": false,
+            "errors": [
+              "FI306906 non accessibile dopo ripetizione; AR302968 restituisce nessuna offerta"
+            ]
+          }
+        ],
+        "verifiedNewJobs": 1,
+        "newJobIds": [
+          "openjobmetis-142717"
+        ],
+        "activeJobs": 375,
+        "requiredSourcesChecked": 8,
+        "portalsAttempted": 10,
+        "portalsVerified": 8,
+        "portalsUnavailable": 1,
+        "portalsUnverified": 2,
+        "unavailableChannels": [
+          "Indeed Job Search API"
+        ],
+        "updatedExistingJobs": 6,
+        "notes": "Ricerca parziale con tutte le 21 parole chiave raggruppate per famiglia e comuni consentiti. Otto portali con lettura individuale; copertura e paginazione non esaurite. Synergie mensa 365350 esclusa: Campi Bisenzio. LinkedIn 4222686012 chiuso, assente dal dataset. Duplicati di posizione riconciliati con gli ID esistenti. Indeed API indisponibile per limite account, tre schede verificate tramite web."
       }
     },
     "history": {
