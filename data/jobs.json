@@ -13868,9 +13868,13 @@
           "randstad-1251768f-a1ee-452a-8b90-fa02fb214662"
         ],
         "publication": {
-          "status": "pending",
-          "pagesVerified": false,
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+          "status": "verified",
+          "pagesVerified": true,
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "commit": "bdb94881ebf3c0c245fdc401cc3e00e6fb2e56ed",
+          "blobSha": "c153ae68c9f09edd8cf6d4d3b9ccbc491fffeb06",
+          "pagesVerifiedAt": "2026-12-12T14:32:54.919Z",
+          "method": "Confronto SHA-1 del blob Git tra commit riletto e JSON distribuito"
         }
       }
     },
