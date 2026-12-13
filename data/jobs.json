@@ -14111,12 +14111,204 @@
         "status": "running",
         "scheduledFor": "2026-12-13T15:30:00+01:00",
         "startedAt": "2026-12-13T14:28:20.928Z",
-        "heartbeatAt": "2026-12-13T14:28:20.928Z",
+        "heartbeatAt": "2026-12-13T14:29:57.678Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
         "newJobs": null,
         "verifiedNewJobs": 0,
-        "sourceResults": {},
+        "sourceResults": {
+          "Indeed Italia": {
+            "status": "partial",
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 30
+              },
+              {
+                "query": "commessa",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 23
+              },
+              {
+                "query": "cassiere",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "supermercato",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 24
+              },
+              {
+                "query": "GDO",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 24
+              },
+              {
+                "query": "alimentari",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 17
+              },
+              {
+                "query": "surgelati",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 2,
+                "totalAvailable": 2
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 2
+              },
+              {
+                "query": "barista",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 6,
+                "totalAvailable": 7
+              },
+              {
+                "query": "banconista",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 14
+              },
+              {
+                "query": "ristorazione",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 104
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 5,
+                "totalAvailable": 8
+              },
+              {
+                "query": "confezionamento",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 4
+              },
+              {
+                "query": "pelletteria",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 9,
+                "totalAvailable": 20
+              },
+              {
+                "query": "magazziniere",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 4,
+                "totalAvailable": 7
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 67
+              }
+            ],
+            "entriesRead": 110,
+            "uniquePositions": 75,
+            "individualVerified": 2,
+            "notes": "McDonald’s Arezzo verificato, rosticceria esclusa per conflitto con sede Subbiano. Paginazione non esposta dal connettore."
+          },
+          "LinkedIn Jobs": {
+            "status": "partial",
+            "queries": [
+              "site:linkedin.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:linkedin.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:linkedin.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:linkedin.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
+            ],
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076"
+            ],
+            "notes": "Posizione già presente, copertura e paginazione incomplete."
+          }
+        },
         "notes": "Avvio anticipato dello slot pianificato 15:30 Europe/Rome."
       }
     },
