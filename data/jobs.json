@@ -15009,8 +15009,16 @@
           "Lavoro per Te Toscana"
         ],
         "activeJobs": 389,
-        "publicationStatus": "pending",
-        "catalogSha": "0cf46a8481afe4b0654fe1fef80d640e2f568ac2"
+        "publicationStatus": "verified",
+        "catalogSha": "0cf46a8481afe4b0654fe1fef80d640e2f568ac2",
+        "publication": {
+          "status": "verified",
+          "verifiedAt": "2026-12-13T14:32:59.081Z",
+          "commitSha": "41a6a510cd407af213218348152d746c58fbdc57",
+          "blobSha": "6a3ddefa2ff3cef7c8374918a2998825559b3da7",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "verification": "Exact Git blob SHA match for distributed JSON"
+        }
       }
     },
     "history": {
