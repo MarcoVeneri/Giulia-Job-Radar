@@ -12677,9 +12677,13 @@
         "portalsVerified": 10,
         "portalsUnavailable": 0,
         "publication": {
-          "status": "pending",
-          "pagesVerified": false,
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+          "status": "verified",
+          "pagesVerified": true,
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "commit": "915c2b7885c60c357f394dd87636bf69790325fe",
+          "blobSha": "31781ef82befc868cf173eb904a8a4b0480adbfa",
+          "pagesVerifiedAt": "2026-12-13T08:34:13.767Z",
+          "method": "Commit riletto e SHA-1 del blob Git uguale al JSON distribuito"
         }
       }
     },
