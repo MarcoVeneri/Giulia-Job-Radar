@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T06:58:15.593813+01:00",
+  "generatedAt": "2026-12-13T08:33:15.985Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -11687,18 +11687,1000 @@
     "date": "2026-12-13",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-13T09:30:00+01:00",
         "startedAt": "2026-12-13T08:31:17.939Z",
-        "heartbeatAt": "2026-12-13T08:31:17.939Z",
+        "heartbeatAt": "2026-12-13T08:33:15.985Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 0,
-        "sourceChecks": [],
+        "requiredSourcesChecked": 10,
+        "sourceChecks": [
+          {
+            "name": "LinkedIn Jobs",
+            "status": "partial",
+            "queries": [
+              "site:linkedin.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 48,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4485203110"
+            ],
+            "errors": [],
+            "notes": "AxL Figline già presente, stesso ruolo e URL originale.",
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
+          },
+          {
+            "name": "Randstad Italia",
+            "status": "partial",
+            "queries": [
+              "site:randstad.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:randstad.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:randstad.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:randstad.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 37,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_figline-e-incisa-valdarno_be00d337-812e-4f3d-96aa-91f53cd42715/"
+            ],
+            "errors": [],
+            "notes": "Magazziniere Figline già presente.",
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
+          },
+          {
+            "name": "Gi Group",
+            "status": "partial",
+            "queries": [
+              "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:gigroup.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:gigroup.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:gigroup.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 42,
+            "individualPagesAttempted": 2,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-operatore-trice-di-produzione-farmaceutica/1414965/"
+            ],
+            "errors": [
+              "Scheda caffetteria 1407759 reindirizzata a indice. Verificata invece 1414965."
+            ],
+            "notes": "Esclusa produzione farmaceutica con diploma tecnico richiesto.",
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
+          },
+          {
+            "name": "Indeed Italia",
+            "status": "partial",
+            "queries": [
+              "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 47,
+            "individualPagesAttempted": 2,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=dcf167aa92ca5b3a"
+            ],
+            "errors": [
+              "Atlantis shortlink non accessibile, ripetuto via web e HTTP diretto 403. Scheda Sodexo leggibile."
+            ],
+            "notes": "Sodexo Firenze già presente. Atlantis da verificare individualmente.",
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
+          },
+          {
+            "name": "Adecco Italia",
+            "status": "partial",
+            "queries": [
+              "site:adecco.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:adecco.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:adecco.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:adecco.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 23,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3"
+            ],
+            "errors": [],
+            "notes": "Magazziniere Terranuova già presente.",
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
+          },
+          {
+            "name": "Manpower Italia",
+            "status": "partial",
+            "queries": [
+              "site:manpower.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:manpower.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:manpower.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:manpower.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 37,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.manpower.it/it/annuncio-lavoro/food-e-beverage/produzione/addettie-al-confezionamento-alimentare/945781"
+            ],
+            "errors": [],
+            "notes": "Confezionamento Reggello già presente.",
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
+          },
+          {
+            "name": "Synergie Italia",
+            "status": "partial",
+            "queries": [
+              "site:synergie-italia.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:synergie-italia.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:synergie-italia.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:synergie-italia.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 29,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-confezionamento-alimentare-368894"
+            ],
+            "errors": [],
+            "notes": "Confezionamento Reggello già presente.",
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
+          },
+          {
+            "name": "Openjobmetis",
+            "status": "partial",
+            "queries": [
+              "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:openjobmetis.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 41,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://openjobmetis.it/it/candidati/offerte-di-lavoro/magazziniere-mulettista-142717"
+            ],
+            "errors": [],
+            "notes": "Mulettista Terranuova già presente.",
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
+          },
+          {
+            "name": "Michael Page Italia",
+            "status": "partial",
+            "queries": [
+              "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:michaelpage.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:michaelpage.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:michaelpage.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 34,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139"
+            ],
+            "errors": [],
+            "notes": "Escluso ruolo direttivo, inglese e competenze avanzate richiesti.",
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
+          },
+          {
+            "name": "Lavoro per Te Toscana",
+            "status": "partial",
+            "queries": [
+              "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:lavoro.regione.toscana.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+              "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+            ],
+            "searchResultsRead": 20,
+            "individualPagesAttempted": 1,
+            "individualPagesVerified": 1,
+            "verifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306405"
+            ],
+            "errors": [
+              "Errore web FI306405 recuperato tramite HTTP diretto."
+            ],
+            "notes": "Escluso portiere notturno FI306405, inglese B1 richiesto.",
+            "coverageComplete": false,
+            "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
+          }
+        ],
         "newJobs": null,
         "verifiedNewJobs": 0,
         "activeJobs": 385,
-        "checkpoints": [],
-        "notes": []
+        "checkpoints": [
+          {
+            "status": "running",
+            "heartbeatAt": "2026-12-13T08:31:17.939Z",
+            "startedAt": "2026-12-13T08:31:17.939Z"
+          }
+        ],
+        "notes": [
+          "Tutte le fonti con almeno una scheda individuale verificata, comprese schede escluse per requisiti. Copertura parziale delle ricerche e della paginazione.",
+          "Nessuna nuova posizione aggiunta. Le posizioni idonee verificate sono già presenti. Candidata Atlantis ancora non verificabile su scheda individuale.",
+          "Profilo utilizzato dal catalogo. Lettura curriculum Indeed non autorizzata, ricerca Indeed autorizzata riuscita."
+        ],
+        "indeedConnector": {
+          "status": "partial",
+          "country": "IT",
+          "location": "Firenze",
+          "radius": 0,
+          "queries": [
+            {
+              "query": "addetto vendita",
+              "returned": 10,
+              "totalAvailable": 106,
+              "error": false
+            },
+            {
+              "query": "commessa",
+              "returned": 10,
+              "totalAvailable": 98,
+              "error": false
+            },
+            {
+              "query": "cassiere",
+              "returned": 4,
+              "totalAvailable": 7,
+              "error": false
+            },
+            {
+              "query": "supermercato",
+              "returned": 10,
+              "totalAvailable": 36,
+              "error": false
+            },
+            {
+              "query": "GDO",
+              "returned": 10,
+              "totalAvailable": 37,
+              "error": false
+            },
+            {
+              "query": "alimentari",
+              "returned": 10,
+              "totalAvailable": 52,
+              "error": false
+            },
+            {
+              "query": "surgelati",
+              "returned": 1,
+              "totalAvailable": 1,
+              "error": false
+            },
+            {
+              "query": "banco gastronomia",
+              "returned": 3,
+              "totalAvailable": 3,
+              "error": false
+            },
+            {
+              "query": "barista",
+              "returned": 10,
+              "totalAvailable": 43,
+              "error": false
+            },
+            {
+              "query": "banconista",
+              "returned": 10,
+              "totalAvailable": 38,
+              "error": false
+            },
+            {
+              "query": "ristorazione",
+              "returned": 10,
+              "totalAvailable": 283,
+              "error": false
+            },
+            {
+              "query": "addetto mensa",
+              "returned": 2,
+              "totalAvailable": 6,
+              "error": false
+            },
+            {
+              "query": "porzionamento pasti",
+              "returned": 0,
+              "totalAvailable": 0,
+              "error": false
+            },
+            {
+              "query": "distribuzione pasti",
+              "returned": 7,
+              "totalAvailable": 14,
+              "error": false
+            },
+            {
+              "query": "confezionamento",
+              "returned": 3,
+              "totalAvailable": 9,
+              "error": false
+            },
+            {
+              "query": "pelletteria",
+              "returned": 9,
+              "totalAvailable": 12,
+              "error": false
+            },
+            {
+              "query": "operaio produzione",
+              "returned": 8,
+              "totalAvailable": 17,
+              "error": false
+            },
+            {
+              "query": "magazziniere",
+              "returned": 10,
+              "totalAvailable": 16,
+              "error": false
+            },
+            {
+              "query": "ricevimento merci",
+              "returned": 3,
+              "totalAvailable": 3,
+              "error": false
+            },
+            {
+              "query": "smistamento merci",
+              "returned": 0,
+              "totalAvailable": 0,
+              "error": false
+            },
+            {
+              "query": "servizi operativi",
+              "returned": 10,
+              "totalAvailable": 182,
+              "error": false
+            }
+          ],
+          "entriesRead": 140,
+          "uniqueResults": 97,
+          "verifiedDetails": 1,
+          "verifiedUrls": [
+            "https://it.indeed.com/viewjob?jk=dcf167aa92ca5b3a"
+          ],
+          "errors": [
+            "Atlantis shortlink non accessibile, ripetuto via web e HTTP diretto 403. Scheda Sodexo leggibile."
+          ],
+          "pagination": "Massimo 10 risultati per query, nessun cursore esposto. Altri comuni ricercati via web.",
+          "retry": {
+            "query": "mensa magazzino",
+            "returned": 1,
+            "totalAvailable": 2
+          },
+          "candidates": [
+            {
+              "title": "Sales Assistant",
+              "company": "FLAVIO CASTELLANI",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aamhm7p4pmt6"
+            },
+            {
+              "title": "Senior Sales Assistant",
+              "company": "Loretta Caponi Srl ",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aay48zj7lkqg"
+            },
+            {
+              "title": "Commesso/a addetto/a alle vendite",
+              "company": "duesse srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa9ldt766w9m"
+            },
+            {
+              "title": "Addetto/Addetta alle vendite",
+              "company": "Cube srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aakdq8r9vjhg"
+            },
+            {
+              "title": "Commesso/a per Lavanderia",
+              "company": "LAVANDERIA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aad2pmhgjtp7"
+            },
+            {
+              "title": "Cerchiamo commesse/i per mercatino di natale a Gigli - Firenze",
+              "company": "Weger SNC",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aappw4ppsmqm"
+            },
+            {
+              "title": "Addetto/a vendita - Firenze (FI)",
+              "company": "Gottardo",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaqg9xj4fgxs"
+            },
+            {
+              "title": "Venditore",
+              "company": "osm partner firenze",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aawldttlk2lc"
+            },
+            {
+              "title": "Addetto alle vendite",
+              "company": "NENCINI SPORT SPA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aapgyhrcvvfx"
+            },
+            {
+              "title": "Addetta/o alle vendite",
+              "company": "Bottega Del Giglio",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaqf7yhymcq4"
+            },
+            {
+              "title": "Addetto/a Vendita - Commesso/a PAM Local",
+              "company": "Gruppo PAM",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaxskdtktbkj"
+            },
+            {
+              "title": "Addetto/a alle vendite Nuovo store - FIRENZE",
+              "company": "Acqua&Sapone",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aas4rsvfndsj"
+            },
+            {
+              "title": "Addetto/a alle vendite PiùMe Firenze",
+              "company": "PiùMe",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadltgvxfpm7"
+            },
+            {
+              "title": "Addetti/e Vendita Firenze Novoli",
+              "company": "MediaWorld",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaskd7wqtszx"
+            },
+            {
+              "title": "ADDETTO ALLE VENDITE/RIFORNIMENTO SCAFFALI/CASSA",
+              "company": "I negozini srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aabyvllyc9bk"
+            },
+            {
+              "title": "Sales Assistant OVS (Firenze - Panzani)",
+              "company": "OVS",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aad7fqw6dsk6"
+            },
+            {
+              "title": "Addetto Addetta FULL TIME [FIRENZE] con o senza esperienza",
+              "company": "D•ONE Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa4x7kzlkr8m"
+            },
+            {
+              "title": "Infopoint Stand Concerti - Collaboratori PERIODO INVERNALE",
+              "company": "D•ONE Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aanjpfjfvyst"
+            },
+            {
+              "title": "Cassiere biglietterie",
+              "company": "Midland Global Sport",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa8lrfhhkcsq"
+            },
+            {
+              "title": "Addetto e a alle Vendite e Gestione Operativa (Market)",
+              "company": "Fortune Group",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aavwtlvg7fcf"
+            },
+            {
+              "title": "Merchandiser Firenze",
+              "company": "Adecco",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaklhvvtghdy"
+            },
+            {
+              "title": "Capo Reparto/Specialista Gastronomia",
+              "company": "Gruppo PAM",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aarf44lhq9gv"
+            },
+            {
+              "title": "STORE MANAGER - FIRENZE",
+              "company": "Acqua&Sapone",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa7yjyt2sjgl"
+            },
+            {
+              "title": "ADDETTO/ A BANCO",
+              "company": "ETJCA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aavjz9tb2tpv"
+            },
+            {
+              "title": "CAPO NEGOZIO – Punti Vendita Provincia di FIRENZE (FI)",
+              "company": "Eurospin",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aatsdfm7pbls"
+            },
+            {
+              "title": "Capo Reparto/Specialista Ortofrutta",
+              "company": "Gruppo PAM",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aabnn4bk9hyh"
+            },
+            {
+              "title": "Capo Reparto/Specialista Forno/Panetteria",
+              "company": "Gruppo PAM",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aakqjwrcvwvs"
+            },
+            {
+              "title": "Pastaio per produzione artigianale di pasta fresca",
+              "company": "DallosteGroup",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aam7rynwjwpq"
+            },
+            {
+              "title": "Consulente Commerciale depurazione acqua",
+              "company": "FONTENOVA LA CLINICA DELL'ACQUA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aalgq4jv7z9n"
+            },
+            {
+              "title": "COORDINATORE/TRICE OPERATIVO/A",
+              "company": "Alia Servizi Ambientali",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aact77jdzzgf"
+            },
+            {
+              "title": "Account Manager Horeca Firenze",
+              "company": "The HEINEKEN Company",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aas8zthpj694"
+            },
+            {
+              "title": "ADDETTO/A SALA COLAZIONI",
+              "company": "Casa Santo Nome di Gesù",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaqmb49z4mjy"
+            },
+            {
+              "title": "Operatore Ecologico",
+              "company": "Alia Servizi Ambientali",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aal9r4q8bgxl"
+            },
+            {
+              "title": "Area Manager Food and Beverage - Toscana | Bontal Commerciale SpA",
+              "company": "Sinapsi Group Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa96dnldjjhj"
+            },
+            {
+              "title": "ADDETTO/A VENDITE - FIRENZE - Nino & friends ITALY",
+              "company": "Nino and Friends Italia a Socio Unico SRL",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadky8sjysxz"
+            },
+            {
+              "title": "EXPORT MANAGER",
+              "company": "Ständler International",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aakdc7lz2dlt"
+            },
+            {
+              "title": "Responsabile bar",
+              "company": "Letrec Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aap6cpf9nnwc"
+            },
+            {
+              "title": "Bar Lady / Bartender",
+              "company": "Osteria Belle Donne",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aagv4xdqvcrf"
+            },
+            {
+              "title": "barista banconiera",
+              "company": "Da Dà Firenze",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa92xcxjnzd6"
+            },
+            {
+              "title": "Barista - Part time 30h",
+              "company": "Eataly",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaqm84bnllfw"
+            },
+            {
+              "title": "CAMERIERE/A - BANCONISTA",
+              "company": "FREE TIME SRL",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaz7wb926lq7"
+            },
+            {
+              "title": "Bar - Barista - Barman per \"nuova apertura\"",
+              "company": "Menchetti Firenze",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aal2x7d6wxbd"
+            },
+            {
+              "title": "Barista",
+              "company": "Pasticceria Dolce Morso",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa9nb8nsjgb9"
+            },
+            {
+              "title": "CAMERIERE/A - BARISTA",
+              "company": "Brunch Republic",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aagv7gcm2c9y"
+            },
+            {
+              "title": "BARISTA - Bar Sirio (FI)",
+              "company": "Sirio Spa",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aajcvfqqc2d9"
+            },
+            {
+              "title": "barista cameriere",
+              "company": "Bardoni",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aag2qlzf22xn"
+            },
+            {
+              "title": "Barman / Barista Hotel – Firenze",
+              "company": "YESWEWORK BV",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaqy49rtrwcn"
+            },
+            {
+              "title": "GELATAIO/A BANCHISTA",
+              "company": "start up 2013 srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aad8mbmlrfmr"
+            },
+            {
+              "title": "Aiuto banconista",
+              "company": "Avocado srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aacrxlbvlyd4"
+            },
+            {
+              "title": "Manager Melaleuca Bakery + Bistrot",
+              "company": "Pilgrim Srls",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aah9lnrwg6p6"
+            },
+            {
+              "title": "Cameriere di Sala - (Preparazioni Aperitivi)",
+              "company": "David Michelangelo Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadztdqztddn"
+            },
+            {
+              "title": "Aiuto cuoco/a - BRUNCH (part time 30 ore, Valù bakery & cakes Firenze)",
+              "company": "Valú SRLS",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaq6h9w67f9b"
+            },
+            {
+              "title": "Addetto/a Ristorazione - Crew",
+              "company": "McDonald's",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaqjfbcwv6qq"
+            },
+            {
+              "title": "Addetto/a alla ristorazione part-time | Aeroporto di Firenze",
+              "company": "Lagardère Travel Retail",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aalgyxlq89lq"
+            },
+            {
+              "title": "ADDETTO/A MENSA",
+              "company": "Sodexo",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aajtt2qxyj42"
+            },
+            {
+              "title": "ADDETTO/A ALLA RISTORAZIONE VELOCE - FIRENZE (FI)",
+              "company": "E-work",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aanjzh2jyt7r"
+            },
+            {
+              "title": "Chef/Docente Italian Gastronomy",
+              "company": "Istituto Lorenzo de’ Medici",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa2fmdgn6r8p"
+            },
+            {
+              "title": "CATEGORIE PROTETTE ART. 18 L. 68/99 - ADDETTI/E AI SERVIZI MENSA",
+              "company": "E-work",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaftqytyy4mg"
+            },
+            {
+              "title": "Informatore/trice per mercato B2B",
+              "company": "Mobile 1",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aajmt6pp4tz8"
+            },
+            {
+              "title": "Manutentore termoidraulico",
+              "company": "ENGIE",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aapjpk7knyf9"
+            },
+            {
+              "title": "Manutentore/Manutentrice itinerante - Firenze",
+              "company": "CVing per CBRE",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaphcq8jgn7w"
+            },
+            {
+              "title": "Addetto/a manutenzione edile - infissi e serramenti",
+              "company": "CPL Concordia",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aajhpxd8gr9v"
+            },
+            {
+              "title": "GUARDIA PARTICOLARE GIURATA - GPG - FIRENZE",
+              "company": "Coopservice Soc.Coop.p.A.",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa6pf8cx89gf"
+            },
+            {
+              "title": "Customer Delight per i Social Media - Italiano e Inglese a Portogallo on Pacchetto di Relocation",
+              "company": "TP",
+              "location": "Italia",
+              "url": "https://to.indeed.com/aaxhwq94kdxt"
+            },
+            {
+              "title": "Magazziniere",
+              "company": "Av Service spa",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aahwmhz2jvb2"
+            },
+            {
+              "title": "Addetti confezionamento pacchetti di Natale",
+              "company": "Atlantis Company Srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aahrp4762m4n"
+            },
+            {
+              "title": "Addetto logistica magazzino",
+              "company": "azienda agricola cammelli di cammelli luciano e c.",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aabkrzpgqpby"
+            },
+            {
+              "title": "ADDETTA/O ALLA MACCHINA DA CUCIRE",
+              "company": "KUOYO LAB SRL ",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aafbfwnw7tff"
+            },
+            {
+              "title": "RIFINITURA",
+              "company": "Ali Lavoro",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aafmsd9drlc6"
+            },
+            {
+              "title": "BALENCIAGA - Line Operator",
+              "company": "BALENCIAGA",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aankdjksmhtp"
+            },
+            {
+              "title": "MERCHANDISING MANAGER",
+              "company": "Reverse",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa6tsq8yxbhz"
+            },
+            {
+              "title": "Referente Controllo Qualità Pellami (F/M)",
+              "company": "Louis Vuitton",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aamxh7ns4rys"
+            },
+            {
+              "title": "MACCHINISTA DI PICCOLA PELLETTERIA",
+              "company": "Openjobmetis",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa4c6d99yz96"
+            },
+            {
+              "title": "TAGLIATORE PELLE A TRANCIA",
+              "company": "Attal Group",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaptr27kqm6p"
+            },
+            {
+              "title": "MODELLISTA CAD – MOZART",
+              "company": "Openjobmetis",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaydgcnjrvsl"
+            },
+            {
+              "title": "ADDETTO TAGLIO PELLAME - CATEGORIA PROTETTA (L. 68/99)",
+              "company": "Umana",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aat97ycfwblp"
+            },
+            {
+              "title": "Operaio/a esperto per taglio pelli - SCANDICCI - FIRENZE",
+              "company": "Love For Work- Agenzia per il Lavoro",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa2pybptd88d"
+            },
+            {
+              "title": "Operaio/a per reparto taglio pelli - Cat. Prot. (L.68/99) - FIRENZE",
+              "company": "Love For Work- Agenzia per il Lavoro",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaykfw8ws6d9"
+            },
+            {
+              "title": "ADDETTO / ADDETTA MONTAGGIO",
+              "company": "Ali Lavoro",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aamncbxsc478"
+            },
+            {
+              "title": "AIUTO MAGAZZINO e SALTUARIA CONSEGNA MERCE",
+              "company": "Adecco",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aahm9d9blrky"
+            },
+            {
+              "title": "Magazziniere - Max Mara - Firenze",
+              "company": "Max Mara Fashion Group",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aanbmqdcszfn"
+            },
+            {
+              "title": "Addetto al Magazzino e al Controllo Qualità (F/M)",
+              "company": "Louis Vuitton",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadw2tvfbyk8"
+            },
+            {
+              "title": "MAGAZZINIERE/A FALCONERI OUTLET CC.LE THE MALL FIRENZE",
+              "company": "ONIVERSE",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aad62p94kwnl"
+            },
+            {
+              "title": "MAGAZZINIERE/A OUTLET BARBERINO DI MUGELLO (FI)",
+              "company": "ONIVERSE",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aaw8tggpkmky"
+            },
+            {
+              "title": "magazziniere",
+              "company": "Evolve consorzio stabile",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa9xyz6sdccz"
+            },
+            {
+              "title": "Warehouse Supervisor (F/M)",
+              "company": "Louis Vuitton",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aabckcd2nl9v"
+            },
+            {
+              "title": "Addetta/o alla Logistica",
+              "company": "Bricocenter Italia",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa2smlvmgbjv"
+            },
+            {
+              "title": "Cuoco",
+              "company": "Osteria de peccatori",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa8h8fwtpnpm"
+            },
+            {
+              "title": "Spa Concierge - stagione 2027",
+              "company": "Rosewood Hotel Group",
+              "location": "Toscana",
+              "url": "https://to.indeed.com/aag4c47tp4sq"
+            },
+            {
+              "title": "Guardia Giurata – Firenze",
+              "company": "Sicuritalia S.p.a",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa8blyg66df7"
+            },
+            {
+              "title": "Store Manager",
+              "company": "Queen Store",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aazk8mttyd8r"
+            },
+            {
+              "title": "Operatore della Sosta - Toscana",
+              "company": "Ferrovie dello Stato Italiane",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aa8db6fz2dkr"
+            },
+            {
+              "title": "RESPONSABILE TEAM E COORDINATORE GENERALE",
+              "company": "Nido Verde",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aahshq8pt7ts"
+            },
+            {
+              "title": "Home Delivery Operator",
+              "company": "Rhenus Logistics S.p.A.",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadvkqslmf9f"
+            },
+            {
+              "title": "Maintenance Manager - Radisson Blu Florence",
+              "company": "Radisson Hotel Group",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aamd8bvx4njz"
+            },
+            {
+              "title": "Front Office Supervisor - Radisson Blu Hotel, Firenze",
+              "company": "Radisson Hotel Group",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aadqlvz8bxpp"
+            },
+            {
+              "title": "Help Desk",
+              "company": "Mtf srl",
+              "location": "Firenze, Toscana",
+              "url": "https://to.indeed.com/aartkcb4rb7d"
+            }
+          ],
+          "completedAt": "2026-12-13T08:33:15.985Z"
+        },
+        "linkedinProbe": {
+          "name": "LinkedIn Jobs",
+          "status": "partial",
+          "queries": [
+            "site:linkedin.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+            "site:linkedin.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+            "site:linkedin.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
+            "site:linkedin.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
+          ],
+          "searchResultsRead": 48,
+          "individualPagesAttempted": 1,
+          "individualPagesVerified": 1,
+          "verifiedUrls": [
+            "https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4485203110"
+          ],
+          "errors": [],
+          "notes": "AxL Figline già presente, stesso ruolo e URL originale.",
+          "coverageComplete": false,
+          "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate.",
+          "completedAt": "2026-12-13T08:33:15.985Z"
+        },
+        "completedAt": "2026-12-13T08:33:15.985Z",
+        "delaySeconds": 78,
+        "portalsAttempted": 10,
+        "portalsVerified": 10,
+        "portalsUnavailable": 0,
+        "publication": {
+          "status": "pending",
+          "pagesVerified": false,
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+        }
       }
     },
     "history": {
