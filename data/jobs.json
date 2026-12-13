@@ -14106,6 +14106,18 @@
           "indeed-4a82e7220c21eda4",
           "indeed-779da500185a662e"
         ]
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-13T15:30:00+01:00",
+        "startedAt": "2026-12-13T14:28:20.928Z",
+        "heartbeatAt": "2026-12-13T14:28:20.928Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "newJobs": null,
+        "verifiedNewJobs": 0,
+        "sourceResults": {},
+        "notes": "Avvio anticipato dello slot pianificato 15:30 Europe/Rome."
       }
     },
     "history": {
