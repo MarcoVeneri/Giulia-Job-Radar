@@ -3,6 +3,54 @@
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
+      "id": "indeed-591f241380f29886",
+      "date": "2026-11-30",
+      "title": "Operaio/a di produzione orafa con formazione iniziale",
+      "company": "Italpreziosi S.p.A.",
+      "location": "Arezzo – San Zeno",
+      "category": "Produzione",
+      "contract": "Tempo determinato finalizzato all’indeterminato, full-time su due turni diurni",
+      "salary": "RAL indicativa 24.000–28.000 €",
+      "score": 7.5,
+      "url": "https://to.indeed.com/aapt296ky6yx",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=591f241380f29886",
+      "summary": "Inserimento in produzione con formazione iniziale. Esperienza orafa preferenziale. Richiesti disponibilità al lavoro fisico, straordinari e due turni senza notte.",
+      "checks": [
+        "Scheda individuale Indeed letta il 13/12/2026 dopo un primo errore 403 e ripetizione riuscita.",
+        "Sede San Zeno nel comune di Arezzo confermata dal sito ufficiale https://www.italpreziosi.it/contatti/"
+      ],
+      "source": "Indeed Italia",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-13T14:31:20.172Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-e4261daa687fda39",
+      "date": "2026-12-08",
+      "title": "Aiuto cuoco/a in hotel",
+      "company": "Hotel Le Capanne",
+      "location": "Arezzo – località Il Matto",
+      "category": "Ristorazione",
+      "contract": "Tempo indeterminato, tempo pieno",
+      "salary": "1.400–1.600 €/mese, lordo/netto non dichiarato",
+      "score": 9,
+      "url": "https://to.indeed.com/aab9r6ykszhv",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=e4261daa687fda39",
+      "summary": "Supporto alla cucina del ristorante in hotel, turno serale e anche pranzo la domenica e nei festivi. Richiesta auto propria. Alloggio non previsto.",
+      "checks": [
+        "Scheda individuale Indeed letta il 13/12/2026, mansione distinta dalla posizione di cuoco e cameriere già presenti.",
+        "Località Il Matto 42/44 verificata nel piano di protezione civile del Comune di Arezzo."
+      ],
+      "source": "Indeed Italia",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-13T14:31:20.172Z",
+      "firstSeenRun": "15:30"
+    },
+    {
       "id": "indeed-779da500185a662e",
       "date": "2026-12-03",
       "company": "Attal Group",
@@ -14111,188 +14159,32 @@
         "status": "running",
         "scheduledFor": "2026-12-13T15:30:00+01:00",
         "startedAt": "2026-12-13T14:28:20.928Z",
-        "heartbeatAt": "2026-12-13T14:29:57.678Z",
+        "heartbeatAt": "2026-12-13T14:31:20.172Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
-        "newJobs": null,
-        "verifiedNewJobs": 0,
+        "newJobs": 2,
+        "verifiedNewJobs": 2,
         "sourceResults": {
           "Indeed Italia": {
             "status": "partial",
             "queries": [
-              {
-                "query": "addetto vendita",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 10,
-                "totalAvailable": 30
-              },
-              {
-                "query": "commessa",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 10,
-                "totalAvailable": 23
-              },
-              {
-                "query": "cassiere",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 1,
-                "totalAvailable": 1
-              },
-              {
-                "query": "supermercato",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 10,
-                "totalAvailable": 24
-              },
-              {
-                "query": "GDO",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 10,
-                "totalAvailable": 24
-              },
-              {
-                "query": "alimentari",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 10,
-                "totalAvailable": 17
-              },
-              {
-                "query": "surgelati",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 2,
-                "totalAvailable": 2
-              },
-              {
-                "query": "banco gastronomia",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 1,
-                "totalAvailable": 2
-              },
-              {
-                "query": "barista",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 6,
-                "totalAvailable": 7
-              },
-              {
-                "query": "banconista",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 10,
-                "totalAvailable": 14
-              },
-              {
-                "query": "ristorazione",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 10,
-                "totalAvailable": 104
-              },
-              {
-                "query": "addetto mensa",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 0,
-                "totalAvailable": 0
-              },
-              {
-                "query": "porzionamento pasti",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 0,
-                "totalAvailable": 0
-              },
-              {
-                "query": "distribuzione pasti",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 5,
-                "totalAvailable": 8
-              },
-              {
-                "query": "confezionamento",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 1,
-                "totalAvailable": 4
-              },
-              {
-                "query": "pelletteria",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 0,
-                "totalAvailable": 0
-              },
-              {
-                "query": "operaio produzione",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 9,
-                "totalAvailable": 20
-              },
-              {
-                "query": "magazziniere",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 4,
-                "totalAvailable": 7
-              },
-              {
-                "query": "ricevimento merci",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 1,
-                "totalAvailable": 1
-              },
-              {
-                "query": "smistamento merci",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 0,
-                "totalAvailable": 0
-              },
-              {
-                "query": "servizi operativi",
-                "location": "Arezzo",
-                "country": "IT",
-                "radius": 0,
-                "resultsShown": 10,
-                "totalAvailable": 67
-              }
+              "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:it.indeed.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:it.indeed.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
             ],
             "entriesRead": 110,
             "uniquePositions": 75,
-            "individualVerified": 2,
-            "notes": "McDonald’s Arezzo verificato, rosticceria esclusa per conflitto con sede Subbiano. Paginazione non esposta dal connettore."
+            "individualVerified": 5,
+            "notes": "5 schede individuali. McDonald's e cameriere Hotel Le Capanne già presenti. Rosticceria esclusa per conflitto Arezzo/Subbiano. Italpreziosi iniziale403 recuperato. Nuovi Italpreziosi e aiuto cuoco Le Capanne. Risultati fuori comune e specialistici esclusi. Connettore limitato a 10 risultati per query, cursore non esposto.",
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=b6905d48caa0d3b1",
+              "https://it.indeed.com/viewjob?jk=586cf56a67e573f3",
+              "https://it.indeed.com/viewjob?jk=591f241380f29886",
+              "https://it.indeed.com/viewjob?jk=e4261daa687fda39",
+              "https://it.indeed.com/viewjob?jk=9ff5bd740ee33c22"
+            ],
+            "paginationExhausted": false
           },
           "LinkedIn Jobs": {
             "status": "partial",
@@ -14302,11 +14194,133 @@
               "site:linkedin.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
               "site:linkedin.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
             ],
-            "individualVerified": 1,
+            "individualVerified": 2,
             "verifiedUrls": [
-              "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076"
+              "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076",
+              "https://it.linkedin.com/jobs/view/magazziniere-e-controllo-qualit%C3%A0-at-ali-lavoro-4495312825"
             ],
-            "notes": "Posizione già presente, copertura e paginazione incomplete."
+            "notes": "Omnivolt già presente. Ali escluso Sesto Fiorentino. Dolce 4222686012 letto solo parzialmente, errore alla rilettura. Spezierie 4410609113 errore web e HTTP404 alla ripetizione.",
+            "paginationExhausted": false
+          },
+          "Randstad Italia": {
+            "status": "partial",
+            "queries": [
+              "site:randstad.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:randstad.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:randstad.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:randstad.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
+            ],
+            "verifiedUrls": [
+              "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_figline-e-incisa-valdarno_be00d337-812e-4f3d-96aa-91f53cd42715/"
+            ],
+            "individualVerified": 1,
+            "notes": "Già presente. Vendita Firenze 09dc2ba6 errore web, HTTP410 alla ripetizione diretta.",
+            "paginationExhausted": false
+          },
+          "Gi Group": {
+            "status": "partial",
+            "queries": [
+              "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:gigroup.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:gigroup.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:gigroup.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
+            ],
+            "verifiedUrls": [
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-personale-a-chiamata-per-eventi-festivita/1416025/"
+            ],
+            "individualVerified": 1,
+            "notes": "Escluso inglese ottimo obbligatorio. 1399175 reindirizza a indice. Indice Firenze pagine 1 e 2 aperte, 7 pagine indicate, copertura non esaurita.",
+            "paginationExhausted": false
+          },
+          "Adecco Italia": {
+            "status": "partial",
+            "queries": [
+              "site:adecco.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:adecco.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:adecco.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:adecco.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
+            ],
+            "verifiedUrls": [
+              "https://www.adecco.com/it-it/cerca-lavoro/addetto-a-resi-settore-pelletteria-abbigliamento_-montevarchi-montevarchi-arezzo/50132724-509b-4c98-a9c0-a5ff9529f61e"
+            ],
+            "individualVerified": 1,
+            "notes": "Ricerca adecco.it vuota, recupero dominio ufficiale adecco.com. Resi Montevarchi già presente.",
+            "paginationExhausted": false
+          },
+          "Manpower Italia": {
+            "status": "partial",
+            "queries": [
+              "site:manpower.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:manpower.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:manpower.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:manpower.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
+            ],
+            "verifiedUrls": [
+              "https://www.manpower.it/it/annuncio-lavoro/trasporti-e-logistica/logistica/magazziniere-mulettista/1072179"
+            ],
+            "individualVerified": 1,
+            "notes": "1072179 già presente. 1071303 escluso Castiglion Fiorentino (comune fuori perimetro).",
+            "paginationExhausted": false
+          },
+          "Synergie Italia": {
+            "status": "partial",
+            "queries": [
+              "site:synergie-italia.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:synergie-italia.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:synergie-italia.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:synergie-italia.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
+            ],
+            "verifiedUrls": [
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-confezionamento-alimentare-368894"
+            ],
+            "individualVerified": 1,
+            "notes": "Confezionamento Reggello già presente, nessuna esperienza richiesta.",
+            "paginationExhausted": false
+          },
+          "Openjobmetis": {
+            "status": "partial",
+            "queries": [
+              "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:openjobmetis.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
+            ],
+            "verifiedUrls": [
+              "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-magazzino-144143"
+            ],
+            "individualVerified": 1,
+            "notes": "144143 Levane già presente. Errori web 138586 e142717, risposte dirette 142717 e144166 vuote, nessuna verifica attribuita a HTTP200.",
+            "paginationExhausted": false
+          },
+          "Michael Page Italia": {
+            "status": "partial",
+            "queries": [
+              "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:michaelpage.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:michaelpage.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:michaelpage.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
+            ],
+            "verifiedUrls": [
+              "https://www.michaelpage.it/job-detail/direttore-di-produzione-firenze/ref/jn-112026-7153139"
+            ],
+            "individualVerified": 1,
+            "notes": "Escluso ruolo direttivo, competenze ERP/MES e coordinamento avanzato.",
+            "paginationExhausted": false
+          },
+          "Lavoro per Te Toscana": {
+            "status": "partial",
+            "queries": [
+              "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:lavoro.regione.toscana.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
+              "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
+            ],
+            "verifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306405"
+            ],
+            "individualVerified": 1,
+            "notes": "Errore web recuperato con lettura diretta completa. Escluso inglese B1 obbligatorio.",
+            "paginationExhausted": false
           }
         },
         "notes": "Avvio anticipato dello slot pianificato 15:30 Europe/Rome."
