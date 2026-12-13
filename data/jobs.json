@@ -13895,12 +13895,12 @@
         "portalsVerified": 10,
         "portalsUnavailable": 0,
         "publication": {
-          "status": "pending",
-          "pagesVerified": false,
+          "status": "verified",
+          "pagesVerified": true,
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
-          "commit": "915c2b7885c60c357f394dd87636bf69790325fe",
-          "blobSha": "31781ef82befc868cf173eb904a8a4b0480adbfa",
-          "pagesVerifiedAt": "2026-12-13T08:34:13.767Z",
+          "commit": "70c3103873a47aad79d20f908abc3ee4b241ffa8",
+          "blobSha": "b3b5e27f40c2a71c512d2cf614e26c1a63ee8c44",
+          "pagesVerifiedAt": "2026-12-13T09:20:37.403Z",
           "method": "Commit riletto e SHA-1 del blob Git uguale al JSON distribuito"
         },
         "recovery": {
@@ -14091,7 +14091,16 @@
             "Conservate tutte le verifiche originali delle 09:30. Ricerche aggiuntive nei sei comuni minori, connettore Indeed su Reggello.",
             "Atlantis recuperata. Ali Bucine e Il Borro aiuto cuoco già presenti. Gi Group Cavriglia richiede almeno tre anni di esperienza.",
             "Paginazione e copertura esaustiva restano incomplete."
-          ]
+          ],
+          "publication": {
+            "status": "verified",
+            "pagesVerified": true,
+            "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+            "commit": "70c3103873a47aad79d20f908abc3ee4b241ffa8",
+            "blobSha": "b3b5e27f40c2a71c512d2cf614e26c1a63ee8c44",
+            "pagesVerifiedAt": "2026-12-13T09:20:37.403Z",
+            "method": "Commit riletto e SHA-1 del blob Git uguale al JSON distribuito"
+          }
         },
         "newJobIds": [
           "indeed-4a82e7220c21eda4",
