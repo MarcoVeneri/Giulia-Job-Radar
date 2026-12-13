@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-13T08:33:15.985Z",
+  "generatedAt": "2026-12-13T09:19:39.882Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "indeed-779da500185a662e",
+      "date": "2026-12-03",
+      "company": "Attal Group",
+      "title": "Operatori bar e fast food part-time",
+      "location": "Reggello",
+      "category": "Ristorazione",
+      "contract": "Tempo determinato, part-time 24–30 ore, turni anche notturni e festivi",
+      "salary": "800–1.200 € lordi al mese",
+      "score": 8.5,
+      "url": "https://to.indeed.com/aa8tmq77cmwc",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=779da500185a662e",
+      "summary": "Servizio bar e ristorazione veloce in area autostradale indicata a Reggello. Richiesta esperienza nella ristorazione veloce e disponibilità ai turni. Preferibile auto propria. CCNL Turismo livello 5 o 6.",
+      "source": "Indeed Italia",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-13T09:19:39.882Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale aperta tramite link del connettore e contenuto completo verificato il 13/12/2026.",
+        "Verificati comune, mansioni, condizioni e assenza di duplicato per ID, URL e posizione."
+      ]
+    },
+    {
+      "id": "indeed-4a82e7220c21eda4",
+      "date": "2026-09-22",
+      "company": "Atlantis Company S.r.l.",
+      "title": "Addetto/a confezionamento pacchetti di Natale",
+      "location": "Firenze",
+      "category": "Servizi",
+      "contract": "Collaborazione occasionale, dicembre 2026",
+      "salary": "250 € lordi per il periodo 18–24 dicembre, oppure da 550 € secondo giornate concordate",
+      "score": 8,
+      "url": "https://to.indeed.com/aahrp4762m4n",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=4a82e7220c21eda4",
+      "summary": "Confezionamento regali nelle profumerie partner, presidio del banchetto, raccolta fondi e rendiconti. Impegno indicativo di 8 ore al giorno. La descrizione specifica collaborazione occasionale e compenso complessivo, da chiarire rispetto alle etichette automatiche della scheda.",
+      "source": "Indeed Italia",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2026-12-13T09:19:39.882Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale aperta tramite link del connettore e contenuto completo verificato il 13/12/2026.",
+        "Verificati comune, mansioni, condizioni e assenza di duplicato per ID, URL e posizione."
+      ]
+    },
     {
       "id": "linkedin-4440967076",
       "date": "2026-12-12",
@@ -11687,10 +11735,10 @@
     "date": "2026-12-13",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-13T09:30:00+01:00",
         "startedAt": "2026-12-13T08:31:17.939Z",
-        "heartbeatAt": "2026-12-13T09:18:11.520Z",
+        "heartbeatAt": "2026-12-13T09:19:39.882Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 10,
         "sourceChecks": [
@@ -11901,9 +11949,9 @@
             "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate."
           }
         ],
-        "newJobs": null,
-        "verifiedNewJobs": 0,
-        "activeJobs": 385,
+        "newJobs": 2,
+        "verifiedNewJobs": 2,
+        "activeJobs": 387,
         "checkpoints": [
           {
             "status": "running",
@@ -12907,7 +12955,8 @@
         "notes": [
           "Tutte le fonti con almeno una scheda individuale verificata, comprese schede escluse per requisiti. Copertura parziale delle ricerche e della paginazione.",
           "Nessuna nuova posizione aggiunta. Le posizioni idonee verificate sono già presenti. Candidata Atlantis ancora non verificabile su scheda individuale.",
-          "Profilo utilizzato dal catalogo. Lettura curriculum Indeed non autorizzata, ricerca Indeed autorizzata riuscita."
+          "Profilo utilizzato dal catalogo. Lettura curriculum Indeed non autorizzata, ricerca Indeed autorizzata riuscita.",
+          "Recuperate e pubblicate due offerte Indeed. Conservata la copertura originaria 10/10 fonti, ancora parziale per paginazione e comuni."
         ],
         "indeedConnector": {
           "status": "partial",
@@ -13641,7 +13690,162 @@
               "url": "https://to.indeed.com/aartkcb4rb7d"
             }
           ],
-          "completedAt": "2026-12-13T08:33:15.985Z"
+          "completedAt": "2026-12-13T08:33:15.985Z",
+          "recoveries": [
+            {
+              "status": "partial",
+              "country": "IT",
+              "location": "Reggello",
+              "radius": 0,
+              "queries": [
+                {
+                  "query": "addetto vendita",
+                  "returned": 10,
+                  "totalAvailable": 13,
+                  "error": false
+                },
+                {
+                  "query": "commessa",
+                  "returned": 3,
+                  "totalAvailable": 7,
+                  "error": false
+                },
+                {
+                  "query": "cassiere",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "supermercato",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "GDO",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "alimentari",
+                  "returned": 7,
+                  "totalAvailable": 11,
+                  "error": false
+                },
+                {
+                  "query": "surgelati",
+                  "returned": 1,
+                  "totalAvailable": 1,
+                  "error": false
+                },
+                {
+                  "query": "banco gastronomia",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "barista",
+                  "returned": 4,
+                  "totalAvailable": 5,
+                  "error": false
+                },
+                {
+                  "query": "banconista",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "ristorazione",
+                  "returned": 10,
+                  "totalAvailable": 91,
+                  "error": false
+                },
+                {
+                  "query": "addetto mensa",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "porzionamento pasti",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "distribuzione pasti",
+                  "returned": 1,
+                  "totalAvailable": 1,
+                  "error": false
+                },
+                {
+                  "query": "confezionamento",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "pelletteria",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "operaio produzione",
+                  "returned": 2,
+                  "totalAvailable": 5,
+                  "error": false
+                },
+                {
+                  "query": "magazziniere",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "ricevimento merci",
+                  "returned": 1,
+                  "totalAvailable": 1,
+                  "error": false
+                },
+                {
+                  "query": "smistamento merci",
+                  "returned": 0,
+                  "totalAvailable": 0,
+                  "error": false
+                },
+                {
+                  "query": "servizi operativi",
+                  "returned": 10,
+                  "totalAvailable": 42,
+                  "error": false
+                }
+              ],
+              "entriesRead": 49,
+              "uniqueResults": 41,
+              "verifiedDetails": 4,
+              "verifiedUrls": [
+                "https://it.indeed.com/viewjob?jk=4a82e7220c21eda4",
+                "https://it.indeed.com/viewjob?jk=779da500185a662e",
+                "https://it.indeed.com/viewjob?jk=b4bf39a5f3d0849d",
+                "https://it.indeed.com/viewjob?jk=c2a237ef5675445b"
+              ],
+              "newJobIds": [
+                "indeed-4a82e7220c21eda4",
+                "indeed-779da500185a662e"
+              ],
+              "pagination": "Massimo 10 risultati per query, nessun cursore esposto. Risultati regionali e nazionali filtrati.",
+              "retry": {
+                "query": "ristorazione bar",
+                "returned": 4
+              },
+              "completedAt": "2026-12-13T09:19:39.882Z"
+            }
+          ]
         },
         "linkedinProbe": {
           "name": "LinkedIn Jobs",
@@ -13662,16 +13866,37 @@
           "notes": "AxL Figline già presente, stesso ruolo e URL originale.",
           "coverageComplete": false,
           "pagination": "Prima pagina del motore per ogni famiglia di mansioni. Paginazione nativa e copertura esaustiva dei comuni non completate.",
-          "completedAt": "2026-12-13T08:33:15.985Z"
+          "completedAt": "2026-12-13T08:33:15.985Z",
+          "recoveries": [
+            {
+              "name": "LinkedIn Jobs",
+              "status": "partial",
+              "queries": [
+                "site:linkedin.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:linkedin.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:linkedin.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:linkedin.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 46,
+              "individualPagesAttempted": 1,
+              "individualPagesVerified": 0,
+              "pagination": "Prima pagina ricerca mirata nei sei comuni minori. Paginazione non esaurita.",
+              "coverageComplete": false,
+              "errors": [
+                "Ali Bucine non leggibile via web, retry HTTP429. Verificata offerta equivalente su Indeed."
+              ],
+              "completedAt": "2026-12-13T09:19:39.882Z"
+            }
+          ]
         },
-        "completedAt": "2026-12-13T08:33:15.985Z",
+        "completedAt": "2026-12-13T09:19:39.882Z",
         "delaySeconds": 78,
         "portalsAttempted": 10,
         "portalsVerified": 10,
         "portalsUnavailable": 0,
         "publication": {
-          "status": "verified",
-          "pagesVerified": true,
+          "status": "pending",
+          "pagesVerified": false,
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
           "commit": "915c2b7885c60c357f394dd87636bf69790325fe",
           "blobSha": "31781ef82befc868cf173eb904a8a4b0480adbfa",
@@ -13679,11 +13904,199 @@
           "method": "Commit riletto e SHA-1 del blob Git uguale al JSON distribuito"
         },
         "recovery": {
-          "status": "running",
+          "status": "partial",
           "scheduledFor": "2026-12-13T09:30:00+01:00",
           "startedAt": "2026-12-13T09:18:11.520Z",
-          "heartbeatAt": "2026-12-13T09:18:11.520Z"
-        }
+          "heartbeatAt": "2026-12-13T09:19:39.882Z",
+          "completedAt": "2026-12-13T09:19:39.882Z",
+          "newJobs": 2,
+          "verifiedNewJobs": 2,
+          "newJobIds": [
+            "indeed-4a82e7220c21eda4",
+            "indeed-779da500185a662e"
+          ],
+          "activeJobs": 387,
+          "portalsAttempted": 10,
+          "portalsVerified": 2,
+          "portalsUnavailable": 0,
+          "sourceChecks": [
+            {
+              "name": "LinkedIn Jobs",
+              "status": "partial",
+              "queries": [
+                "site:linkedin.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:linkedin.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:linkedin.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:linkedin.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 46,
+              "individualPagesAttempted": 1,
+              "individualPagesVerified": 0,
+              "pagination": "Prima pagina ricerca mirata nei sei comuni minori. Paginazione non esaurita.",
+              "coverageComplete": false,
+              "errors": [
+                "Ali Bucine non leggibile via web, retry HTTP429. Verificata offerta equivalente su Indeed."
+              ]
+            },
+            {
+              "name": "Randstad Italia",
+              "status": "partial",
+              "queries": [
+                "site:randstad.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:randstad.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:randstad.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:randstad.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 30,
+              "individualPagesAttempted": 0,
+              "individualPagesVerified": 0,
+              "pagination": "Pagina 2 tentata, errore di lettura.",
+              "coverageComplete": false,
+              "errors": [
+                "Errore lettura pagina 2 Castelfranco Piandiscò."
+              ]
+            },
+            {
+              "name": "Gi Group",
+              "status": "partial",
+              "queries": [
+                "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:gigroup.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:gigroup.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:gigroup.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 41,
+              "individualPagesAttempted": 1,
+              "individualPagesVerified": 1,
+              "pagination": "Prima pagina ricerca mirata nei sei comuni minori. Paginazione non esaurita.",
+              "coverageComplete": false,
+              "errors": []
+            },
+            {
+              "name": "Indeed Italia",
+              "status": "partial",
+              "queries": [
+                "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:it.indeed.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:it.indeed.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 47,
+              "individualPagesAttempted": 4,
+              "individualPagesVerified": 4,
+              "pagination": "Prima pagina ricerca mirata nei sei comuni minori. Paginazione non esaurita.",
+              "coverageComplete": false,
+              "errors": [
+                "Shortlink non leggibili via web, recuperate schede individuali tramite HTTP diretto."
+              ]
+            },
+            {
+              "name": "Adecco Italia",
+              "status": "partial",
+              "queries": [
+                "site:adecco.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:adecco.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:adecco.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:adecco.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 0,
+              "individualPagesAttempted": 0,
+              "individualPagesVerified": 0,
+              "pagination": "Prima pagina ricerca mirata nei sei comuni minori. Paginazione non esaurita.",
+              "coverageComplete": false,
+              "errors": []
+            },
+            {
+              "name": "Manpower Italia",
+              "status": "partial",
+              "queries": [
+                "site:manpower.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:manpower.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:manpower.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:manpower.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 31,
+              "individualPagesAttempted": 0,
+              "individualPagesVerified": 0,
+              "pagination": "Prima pagina ricerca mirata nei sei comuni minori. Paginazione non esaurita.",
+              "coverageComplete": false,
+              "errors": []
+            },
+            {
+              "name": "Synergie Italia",
+              "status": "partial",
+              "queries": [
+                "site:synergie-italia.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:synergie-italia.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:synergie-italia.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:synergie-italia.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 20,
+              "individualPagesAttempted": 0,
+              "individualPagesVerified": 0,
+              "pagination": "Prima pagina ricerca mirata nei sei comuni minori. Paginazione non esaurita.",
+              "coverageComplete": false,
+              "errors": []
+            },
+            {
+              "name": "Openjobmetis",
+              "status": "partial",
+              "queries": [
+                "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:openjobmetis.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 5,
+              "individualPagesAttempted": 0,
+              "individualPagesVerified": 0,
+              "pagination": "Prima pagina ricerca mirata nei sei comuni minori. Paginazione non esaurita.",
+              "coverageComplete": false,
+              "errors": []
+            },
+            {
+              "name": "Michael Page Italia",
+              "status": "partial",
+              "queries": [
+                "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:michaelpage.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:michaelpage.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:michaelpage.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 0,
+              "individualPagesAttempted": 0,
+              "individualPagesVerified": 0,
+              "pagination": "Prima pagina ricerca mirata nei sei comuni minori. Paginazione non esaurita.",
+              "coverageComplete": false,
+              "errors": []
+            },
+            {
+              "name": "Lavoro per Te Toscana",
+              "status": "partial",
+              "queries": [
+                "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:lavoro.regione.toscana.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")",
+                "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Bucine OR Cavriglia OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\" OR \"Rignano sull'Arno\")"
+              ],
+              "searchResultsRead": 3,
+              "individualPagesAttempted": 0,
+              "individualPagesVerified": 0,
+              "pagination": "Prima pagina ricerca mirata nei sei comuni minori. Paginazione non esaurita.",
+              "coverageComplete": false,
+              "errors": []
+            }
+          ],
+          "notes": [
+            "Conservate tutte le verifiche originali delle 09:30. Ricerche aggiuntive nei sei comuni minori, connettore Indeed su Reggello.",
+            "Atlantis recuperata. Ali Bucine e Il Borro aiuto cuoco già presenti. Gi Group Cavriglia richiede almeno tre anni di esperienza.",
+            "Paginazione e copertura esaustiva restano incomplete."
+          ]
+        },
+        "newJobIds": [
+          "indeed-4a82e7220c21eda4",
+          "indeed-779da500185a662e"
+        ]
       }
     },
     "history": {
