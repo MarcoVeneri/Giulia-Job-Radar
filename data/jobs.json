@@ -12328,10 +12328,10 @@
         }
       },
       "15:30": {
-        "status": "partial",
+        "status": "running",
         "scheduledFor": "2026-12-14T15:30:00+01:00",
         "startedAt": "2026-12-14T14:26:36.701Z",
-        "heartbeatAt": "2026-12-14T14:29:53.383Z",
+        "heartbeatAt": "2026-12-14T15:19:58.877Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 9,
         "sourceResults": {
@@ -12759,6 +12759,29 @@
           "blobSha": "b133dab47263743cae298d6cd7d4c98e6991e275",
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
           "verification": "Exact Git blob SHA match for distributed JSON"
+        },
+        "checkpoints": [
+          {
+            "recordedAt": "2026-12-14T15:19:58.877Z",
+            "status": "partial",
+            "publication": {
+              "status": "verified",
+              "verifiedAt": "2026-12-14T14:30:57.681Z",
+              "commitSha": "21ba08e26dbd0a3ec024575a7d85ac033cc77b82",
+              "blobSha": "b133dab47263743cae298d6cd7d4c98e6991e275",
+              "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+              "verification": "Exact Git blob SHA match for distributed JSON"
+            },
+            "newJobs": 1,
+            "verifiedNewJobs": 1
+          }
+        ],
+        "recovery": {
+          "status": "running",
+          "scheduledFor": "2026-12-14T15:30:00+01:00",
+          "startedAt": "2026-12-14T15:19:58.877Z",
+          "heartbeatAt": "2026-12-14T15:19:58.877Z",
+          "sourceResults": {}
         }
       }
     },
