@@ -11855,10 +11855,10 @@
     "date": "2026-12-14",
     "runs": {
       "09:30": {
-        "status": "partial",
+        "status": "running",
         "scheduledFor": "2026-12-14T09:30:00+01:00",
         "startedAt": "2026-12-14T08:33:47.065Z",
-        "heartbeatAt": "2026-12-14T08:36:53.962Z",
+        "heartbeatAt": "2026-12-14T09:12:05.506Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 10,
         "sourceResults": {
@@ -12264,7 +12264,30 @@
           "verification": "Exact Git blob SHA match for distributed JSON"
         },
         "notes": "10 portali tentati e 10 con almeno una scheda individuale letta, incluse offerte escluse. Copertura parziale, combinazioni mansione/comune e paginazione non esaurite. Indeed connettore IT Firenze, 21 parole chiave e retry mensa magazzino. Tre nuove offerte compatibili verificate. Esiti e storico conservati.",
-        "catalogSha": "0cf46a8481afe4b0654fe1fef80d640e2f568ac2"
+        "catalogSha": "0cf46a8481afe4b0654fe1fef80d640e2f568ac2",
+        "checkpoints": [
+          {
+            "recordedAt": "2026-12-14T09:12:05.506Z",
+            "status": "partial",
+            "publication": {
+              "status": "verified",
+              "verifiedAt": "2026-12-14T08:38:16.161Z",
+              "commitSha": "4a3f8350e07724aaaadee956948d6d706cfc2107",
+              "blobSha": "1307d6e68e6ca8db8e0b5b96f2da9d0ee6d7b4ef",
+              "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+              "verification": "Exact Git blob SHA match for distributed JSON"
+            },
+            "newJobs": 3,
+            "verifiedNewJobs": 3
+          }
+        ],
+        "recovery": {
+          "status": "running",
+          "scheduledFor": "2026-12-14T09:30:00+01:00",
+          "startedAt": "2026-12-14T09:12:05.506Z",
+          "heartbeatAt": "2026-12-14T09:12:05.506Z",
+          "sourceResults": {}
+        }
       }
     },
     "history": {
