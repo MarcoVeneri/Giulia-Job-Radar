@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-14T06:41:20.928292+01:00",
+  "generatedAt": "2026-12-14T08:36:53.962Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-14T08:36:31.044Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale letta il 14/12/2026",
+        "Comune e mansioni verificati rispetto al profilo Giulia"
+      ],
+      "id": "indeed-649c20e28f0e72bd",
+      "date": "2026-12-14",
+      "company": "Job Italia",
+      "title": "Addetto/a mensa – part-time",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "score": 9,
+      "url": "https://to.indeed.com/aavljffrd6f6",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=649c20e28f0e72bd",
+      "source": "Indeed",
+      "contract": "Part-time 15 ore settimanali",
+      "salary": "8,50 € lordi/ora",
+      "summary": "Distribuzione pasti, supporto operativo e riordino presso Istituto di Scienze Militari Aeronautiche di Firenze. Turni dal lunedì alla domenica. Data di pubblicazione non disponibile, data indicata riferita alla verifica."
+    },
+    {
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-14T08:36:31.044Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale letta il 14/12/2026",
+        "Comune e mansioni verificati rispetto al profilo Giulia"
+      ],
+      "id": "randstad-8c7162e2-8927-4b7b-9ba1-3a4694c9cab9",
+      "date": "2026-12-11",
+      "company": "Randstad Italia",
+      "title": "Addetto/a mensa",
+      "location": "Figline e Incisa Valdarno",
+      "category": "Ristorazione",
+      "score": 9,
+      "url": "https://www.randstad.it/offerte-lavoro/addetto-mensa-mfnb_figline-e-incisa-valdarno_8c7162e2-8927-4b7b-9ba1-3a4694c9cab9/",
+      "source": "Randstad",
+      "contract": "Tempo determinato in somministrazione, part-time pausa pranzo",
+      "salary": "10.000–15.000 € lordi annui",
+      "summary": "Gestione scorte, servizio clienti e riordino della mensa. Esperienza non richiesta, HACCP preferibile. Scadenza 30/01/2027.",
+      "originalUrl": "https://www.randstad.it/offerte-lavoro/addetto-mensa-mfnb_figline-e-incisa-valdarno_8c7162e2-8927-4b7b-9ba1-3a4694c9cab9/"
+    },
+    {
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-14T08:36:31.044Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale letta il 14/12/2026",
+        "Comune e mansioni verificati rispetto al profilo Giulia"
+      ],
+      "id": "synergie-368082",
+      "date": "2026-12-02",
+      "company": "Synergie Italia",
+      "title": "Addetto/a gastronomia e forneria – supermercato",
+      "location": "Arezzo",
+      "category": "Vendita",
+      "score": 9,
+      "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-gastronomia-e-forneria-supermercato-368082",
+      "source": "Synergie",
+      "contract": "Somministrazione, part-time 20 ore con ore aggiuntive",
+      "salary": "1.638,38 € lordi/mese riferiti al full-time, da riproporzionare",
+      "summary": "Servizio al banco, porzionatura e confezionamento alimenti. Esperienza preferibile. Turni anche spezzati, festivi e periodo natalizio.",
+      "originalUrl": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-gastronomia-e-forneria-supermercato-368082"
+    },
     {
       "id": "indeed-591f241380f29886",
       "date": "2026-11-30",
@@ -11783,12 +11855,12 @@
     "date": "2026-12-14",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-14T09:30:00+01:00",
         "startedAt": "2026-12-14T08:33:47.065Z",
-        "heartbeatAt": "2026-12-14T08:35:46.154Z",
+        "heartbeatAt": "2026-12-14T08:36:53.962Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 0,
+        "requiredSourcesChecked": 10,
         "sourceResults": {
           "LinkedIn Jobs": {
             "status": "partial",
@@ -12114,8 +12186,8 @@
           "Openjobmetis": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
-            "unavailable": true,
+            "verified": true,
+            "unavailable": false,
             "queries": [
               "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
               "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12123,16 +12195,18 @@
               "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
             ],
             "searchResultsReturned": 41,
-            "individualVerified": 0,
-            "verifiedUrls": [],
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-magazzino-144143"
+            ],
             "paginationExhausted": false,
             "coverageComplete": false,
-            "notes": "137585 errore web, retry diretto HTTP200 con corpo vuoto. Scheda non verificata."
+            "notes": "137585 errore web, retry diretto HTTP200 con corpo vuoto. Scheda non verificata. Recuperata scheda 144143 Levane, già presente."
           },
           "Michael Page Italia": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12141,16 +12215,19 @@
               "site:michaelpage.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
             ],
             "searchResultsReturned": 35,
-            "individualVerified": 0,
-            "verifiedUrls": [],
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://www.michaelpage.it/job-detail/customer-service-wholesale-specialist-firenze/ref/jn-102026-7116670"
+            ],
             "paginationExhausted": false,
             "coverageComplete": false,
-            "notes": "Soli indici, pagina Logistics 2 letta. Nessuna scheda individuale verificata."
+            "notes": "Scheda Customer Service esclusa per laurea, inglese C1/C2 ed esperienza specialistica. Indici Logistics pagina 2 e Firenze pagina 1 letti.",
+            "pagesOpened": 2
           },
           "Lavoro per Te Toscana": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12159,15 +12236,31 @@
               "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")"
             ],
             "searchResultsReturned": 23,
-            "individualVerified": 0,
-            "verifiedUrls": [],
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307001"
+            ],
             "paginationExhausted": false,
             "coverageComplete": false,
-            "notes": "AR302968 restituisce nessuna offerta, nessuna scheda individuale verificata."
+            "notes": "FI307001 recuperata con lettura diretta dopo errore web. Esclusa per inglese B1 obbligatorio. AR302968 restituisce nessuna offerta."
           }
         },
-        "newJobs": null,
-        "verifiedNewJobs": 0
+        "newJobs": 3,
+        "verifiedNewJobs": 3,
+        "completedAt": "2026-12-14T08:36:53.962Z",
+        "actualRunAt": "2026-12-14T08:33:47.065Z",
+        "delayMinutes": 3.7844166666666665,
+        "portalsAttempted": 10,
+        "portalsVerified": 10,
+        "portalsUnavailable": 0,
+        "activeJobs": 392,
+        "publicationStatus": "pending",
+        "publication": {
+          "status": "pending",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+        },
+        "notes": "10 portali tentati e 10 con almeno una scheda individuale letta, incluse offerte escluse. Copertura parziale, combinazioni mansione/comune e paginazione non esaurite. Indeed connettore IT Firenze, 21 parole chiave e retry mensa magazzino. Tre nuove offerte compatibili verificate. Esiti e storico conservati.",
+        "catalogSha": "0cf46a8481afe4b0654fe1fef80d640e2f568ac2"
       }
     },
     "history": {
