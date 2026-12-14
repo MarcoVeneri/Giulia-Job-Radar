@@ -12288,6 +12288,17 @@
           "heartbeatAt": "2026-12-14T09:12:05.506Z",
           "sourceResults": {}
         }
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-14T15:30:00+01:00",
+        "startedAt": "2026-12-14T14:26:36.701Z",
+        "heartbeatAt": "2026-12-14T14:26:36.701Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "sourceResults": {},
+        "newJobs": null,
+        "verifiedNewJobs": 0
       }
     },
     "history": {
