@@ -11880,7 +11880,7 @@
     "date": "2026-12-14",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-14T09:30:00+01:00",
         "startedAt": "2026-12-14T08:33:47.065Z",
         "heartbeatAt": "2026-12-14T09:12:05.506Z",
@@ -12304,14 +12304,27 @@
             },
             "newJobs": 3,
             "verifiedNewJobs": 3
+          },
+          {
+            "recordedAt": "2026-12-14T14:30:57.681Z",
+            "status": "running",
+            "recovery": {
+              "status": "running",
+              "scheduledFor": "2026-12-14T09:30:00+01:00",
+              "startedAt": "2026-12-14T09:12:05.506Z",
+              "heartbeatAt": "2026-12-14T09:12:05.506Z",
+              "sourceResults": {}
+            }
           }
         ],
         "recovery": {
-          "status": "running",
+          "status": "failed",
           "scheduledFor": "2026-12-14T09:30:00+01:00",
           "startedAt": "2026-12-14T09:12:05.506Z",
           "heartbeatAt": "2026-12-14T09:12:05.506Z",
-          "sourceResults": {}
+          "sourceResults": {},
+          "completedAt": "2026-12-14T14:30:57.681Z",
+          "notes": "Recupero precedente interrotto con heartbeat fermo alle 10:12. Esiti della scansione mattutina e pubblicazione verificata conservati."
         }
       },
       "15:30": {
@@ -12738,9 +12751,14 @@
         "activeJobs": 393,
         "catalogSha": "0cf46a8481afe4b0654fe1fef80d640e2f568ac2",
         "notes": "Ricerca parziale con tutte le 21 parole chiave su 10 fonti. 9 fonti con schede individuali verificate, Openjobmetis indisponibile. Indeed connettore IT Arezzo. Combinazioni geografiche e paginazione non esaurite.",
-        "publicationStatus": "pending",
+        "publicationStatus": "verified",
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2026-12-14T14:30:57.681Z",
+          "commitSha": "21ba08e26dbd0a3ec024575a7d85ac033cc77b82",
+          "blobSha": "b133dab47263743cae298d6cd7d4c98e6991e275",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "verification": "Exact Git blob SHA match for distributed JSON"
         }
       }
     },
