@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:36:53.962Z",
+  "generatedAt": "2026-12-14T14:29:53.383Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -11849,6 +11849,31 @@
       "active": true,
       "firstSeenAt": "2026-11-27T09:13:21+01:00",
       "firstSeenRun": "08:00"
+    },
+    {
+      "id": "indeed-b3162eab0752e8f9",
+      "date": "2026-02-28",
+      "company": "Gruppo PAM",
+      "title": "Addetto/a vendita – Commesso/a PAM",
+      "location": "Arezzo",
+      "contract": "Full-time o part-time, anche apprendistato",
+      "salary": "Full-time 1.690 € lordi per 14 mensilità. Apprendistato con importi progressivi.",
+      "score": 8,
+      "url": "https://to.indeed.com/aap88p6hrkbp",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=b3162eab0752e8f9",
+      "summary": "Assistenza clienti, rifornimento reparto e supporto ai banchi freschi con formazione. Considerata esclusivamente la sede Arezzo dell'annuncio multisede.",
+      "workMode": "In presenza",
+      "category": "Vendita",
+      "source": "Indeed Italia",
+      "checks": [
+        "Scheda individuale e link originale verificati il 14 dicembre 2026.",
+        "Annuncio include Arezzo e Sansepolcro. Ricerca limitata alla sede Arezzo.",
+        "Formula contrattuale e requisiti per apprendistato da verificare con il datore."
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-14T14:29:53.383Z",
+      "firstSeenRun": "15:30"
     }
   ],
   "audit": {
@@ -12290,17 +12315,17 @@
         }
       },
       "15:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-14T15:30:00+01:00",
         "startedAt": "2026-12-14T14:26:36.701Z",
-        "heartbeatAt": "2026-12-14T14:28:16.853Z",
+        "heartbeatAt": "2026-12-14T14:29:53.383Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 0,
+        "requiredSourcesChecked": 9,
         "sourceResults": {
           "LinkedIn Jobs": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:linkedin.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12311,12 +12336,19 @@
             "searchResultsReturned": 47,
             "paginationExhausted": false,
             "coverageComplete": false,
-            "individualVerified": 0
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://it.linkedin.com/jobs/view/operatori-di-confezionamento-farmaceutico-at-fareva-4487163606"
+            ],
+            "errors": [
+              "4410609113 e 4494759681 errore web. Retry 4410609113 HTTP429. Ricerca alternativa segnala chiusura di 4410609113, nessuna disattivazione applicata sulla sola indicizzazione."
+            ],
+            "notes": "FAREVA verificata. Possibile stessa posizione di Gi Group 1400397 già presente, inserimento sospeso per evitare duplicato."
           },
           "Randstad Italia": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:randstad.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12327,12 +12359,22 @@
             "searchResultsReturned": 35,
             "paginationExhausted": false,
             "coverageComplete": false,
-            "individualVerified": 0
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://www.randstad.it/offerte-lavoro/magazziniere-mfnb_figline-e-incisa-valdarno_be00d337-812e-4f3d-96aa-91f53cd42715/"
+            ],
+            "errors": [
+              "09dc2ba6 errore web, retry HTTP410. Identità con precedente annuncio non certa, nessuna disattivazione."
+            ],
+            "pagesOpened": [
+              "https://www.randstad.it/offerte-lavoro/re-toscana/ci-reggello/page-2/"
+            ],
+            "notes": "Magazziniere Figline già presente. Pagina 2 restituisce anche Firenze e altri comuni, controllo geografico necessario."
           },
           "Gi Group": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12343,12 +12385,23 @@
             "searchResultsReturned": 44,
             "paginationExhausted": false,
             "coverageComplete": false,
-            "individualVerified": 0
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-operatore-trice-di-produzione-farmaceutica/1414965/"
+            ],
+            "errors": [
+              "1396547 e 1399175 reindirizzano a indice",
+              "Pagina 2 Firenze errore al secondo accesso"
+            ],
+            "pagesOpened": [
+              "https://www.gigroup.it/offerte-lavoro/toscana-re/firenze-pr/firenze-ci/?npage=2"
+            ],
+            "notes": "1414965 escluso per diploma tecnico richiesto."
           },
           "Indeed Italia": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12359,7 +12412,7 @@
             "searchResultsReturned": 47,
             "paginationExhausted": false,
             "coverageComplete": false,
-            "individualVerified": 0,
+            "individualVerified": 2,
             "connectorQueries": [
               {
                 "query": "addetto vendita",
@@ -12541,12 +12594,19 @@
                 "resultsShown": 10
               }
             ],
-            "notes": "Connettore IT Arezzo. Massimo 10 risultati per query, cursore assente. Sedi effettive controllate nel testo."
+            "notes": "Connettore IT Arezzo. Massimo 10 risultati per query, cursore assente. Sedi effettive controllate nel testo. PAM nuova, solo sede Arezzo. Rosticceria esclusa per riferimento Carrefour Subbiano. E-work Badia al Pino fuori comune. Goldenpoint inglese superiore ad A1.",
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=b3162eab0752e8f9",
+              "https://it.indeed.com/viewjob?jk=586cf56a67e573f3"
+            ],
+            "errors": [
+              "Link abbreviati PAM, Rosticceria, Gamelife e Goldenpoint non accessibili via web. PAM e Rosticceria recuperati con lettura HTTP diretta."
+            ]
           },
           "Adecco Italia": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:adecco.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12557,12 +12617,16 @@
             "searchResultsReturned": 26,
             "paginationExhausted": false,
             "coverageComplete": false,
-            "individualVerified": 0
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://www.adecco.com/it-it/cerca-lavoro/aiuto-magazzino-e-saltuaria-consegna-merce-firenze-firenze/0301-4130"
+            ],
+            "notes": "Aiuto magazzino Firenze stessa posizione già presente, codice precedente 0301-4104."
           },
           "Manpower Italia": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:manpower.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12573,12 +12637,16 @@
             "searchResultsReturned": 42,
             "paginationExhausted": false,
             "coverageComplete": false,
-            "individualVerified": 0
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://www.manpower.it/it/annuncio-lavoro/trasporti-e-logistica/logistica/magazziniere-mulettista/1072179"
+            ],
+            "notes": "1072179 già presente, patentino obbligatorio."
           },
           "Synergie Italia": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:synergie-italia.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12589,13 +12657,17 @@
             "searchResultsReturned": 28,
             "paginationExhausted": false,
             "coverageComplete": false,
-            "individualVerified": 0
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-confezionamento-alimentare-368894"
+            ],
+            "notes": "368894 già presente."
           },
           "Openjobmetis": {
-            "status": "partial",
+            "status": "unavailable",
             "attempted": true,
             "verified": false,
-            "unavailable": false,
+            "unavailable": true,
             "queries": [
               "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
               "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12605,12 +12677,18 @@
             "searchResultsReturned": 41,
             "paginationExhausted": false,
             "coverageComplete": false,
-            "individualVerified": 0
+            "individualVerified": 0,
+            "errors": [
+              "138586 errore web e retry diretto HTTP200 con corpo vuoto",
+              "136621 errore web",
+              "144143 retry diretto HTTP200 con corpo vuoto"
+            ],
+            "notes": "Nessuna scheda individuale verificabile in questo slot."
           },
           "Michael Page Italia": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12621,12 +12699,16 @@
             "searchResultsReturned": 35,
             "paginationExhausted": false,
             "coverageComplete": false,
-            "individualVerified": 0
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://www.michaelpage.it/job-detail/site-services-e-facility-manager/ref/jn-112026-7146219"
+            ],
+            "notes": "Facility manager escluso per esperienza specialistica e inglese B2."
           },
           "Lavoro per Te Toscana": {
             "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "unavailable": false,
             "queries": [
               "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\")",
@@ -12637,11 +12719,29 @@
             "searchResultsReturned": 22,
             "paginationExhausted": false,
             "coverageComplete": false,
-            "individualVerified": 0
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306267"
+            ],
+            "notes": "FI306267 richiede appartenenza art.18 L68/99 non confermata nel profilo, esclusa. Recuperata scheda via HTTP dopo errore web."
           }
         },
-        "newJobs": null,
-        "verifiedNewJobs": 0
+        "newJobs": 1,
+        "verifiedNewJobs": 1,
+        "completedAt": "2026-12-14T14:29:53.383Z",
+        "actualRunAt": "2026-12-14T14:26:36.701Z",
+        "delayMinutes": 0,
+        "startOffsetMinutes": -3.388316666666667,
+        "portalsAttempted": 10,
+        "portalsVerified": 9,
+        "portalsUnavailable": 1,
+        "activeJobs": 393,
+        "catalogSha": "0cf46a8481afe4b0654fe1fef80d640e2f568ac2",
+        "notes": "Ricerca parziale con tutte le 21 parole chiave su 10 fonti. 9 fonti con schede individuali verificate, Openjobmetis indisponibile. Indeed connettore IT Arezzo. Combinazioni geografiche e paginazione non esaurite.",
+        "publicationStatus": "pending",
+        "publication": {
+          "status": "pending"
+        }
       }
     },
     "history": {
