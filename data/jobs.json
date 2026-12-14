@@ -12971,9 +12971,14 @@
         "activeJobs": 393,
         "catalogSha": "0cf46a8481afe4b0654fe1fef80d640e2f568ac2",
         "notes": "10 portali con almeno una scheda individuale verificata nello slot e recupero. Openjobmetis recuperato. Una nuova offerta nello slot iniziale, zero nuove nel recupero. Copertura geografica e paginazione incomplete.",
-        "publicationStatus": "pending",
+        "publicationStatus": "verified",
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2026-12-14T15:22:37.877Z",
+          "commitSha": "e4e6f7a0071d52d7f334877bfeb6f4eadb6b67b5",
+          "blobSha": "57fb109e4622da38023cd2a95907c49602d19ac6",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "verification": "Exact Git blob SHA match for distributed JSON"
         },
         "checkpoints": [
           {
