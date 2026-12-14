@@ -12254,10 +12254,14 @@
         "portalsVerified": 10,
         "portalsUnavailable": 0,
         "activeJobs": 392,
-        "publicationStatus": "pending",
+        "publicationStatus": "verified",
         "publication": {
-          "status": "pending",
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+          "status": "verified",
+          "verifiedAt": "2026-12-14T08:38:16.161Z",
+          "commitSha": "4a3f8350e07724aaaadee956948d6d706cfc2107",
+          "blobSha": "1307d6e68e6ca8db8e0b5b96f2da9d0ee6d7b4ef",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "verification": "Exact Git blob SHA match for distributed JSON"
         },
         "notes": "10 portali tentati e 10 con almeno una scheda individuale letta, incluse offerte escluse. Copertura parziale, combinazioni mansione/comune e paginazione non esaurite. Indeed connettore IT Firenze, 21 parole chiave e retry mensa magazzino. Tre nuove offerte compatibili verificate. Esiti e storico conservati.",
         "catalogSha": "0cf46a8481afe4b0654fe1fef80d640e2f568ac2"
