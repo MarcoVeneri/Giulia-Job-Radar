@@ -12442,8 +12442,12 @@
         "activeJobs": 397,
         "notes": "Tutte le 21 parole chiave cercate in quattro famiglie con i 13 comuni consentiti. Dieci fonti con scheda individuale letta. Copertura parziale, paginazione non esaurita. Connettore Indeed limitato a Montevarchi e massimo 10 risultati per query, senza cursore. Duplicati esclusi per ID, URL e posizione. Possibili duplicati anonimi Synergie e Toscana trattenuti per approfondimento.",
         "publication": {
-          "status": "pending",
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+          "status": "verified",
+          "verifiedAt": "2026-12-17T08:33:36.858Z",
+          "commitSha": "143a6119b6ca9e20a470e8941cd086a9063218a6",
+          "contentSha": "dfb6ad903655c5c832c2d40d546b58e285c7bdef",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Rilettura del commit e confronto SHA-1 Git del JSON distribuito, identici byte per byte"
         }
       }
     },
