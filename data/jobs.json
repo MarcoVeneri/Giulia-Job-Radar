@@ -1,7 +1,103 @@
 {
-  "generatedAt": "2026-12-16T23:38:49.178531+01:00",
+  "generatedAt": "2026-12-17T08:32:48.940Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-17T08:32:48.129Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale letta il 17/12/2026",
+        "Comune e mansioni verificati rispetto al profilo Giulia"
+      ],
+      "date": "2026-12-17",
+      "id": "linkedin-4500277399",
+      "company": "Primadonna S.p.A.",
+      "title": "Addetto/a alle vendite – Firenze Stazione",
+      "location": "Firenze",
+      "category": "Vendita",
+      "score": 8,
+      "url": "https://it.linkedin.com/jobs/view/addetto-a-alle-vendite-firenze-stazione-at-primadonna-s-p-a-4500277399",
+      "source": "LinkedIn Jobs",
+      "contract": "Tempo determinato, part-time 20 ore",
+      "salary": "Da 832 € lordi/mese",
+      "summary": "Assistenza clienti, cassa, riassortimento e allestimento nel settore moda. Richiesta esperienza nella vendita, inglese di base preferenziale. CCNL Commercio V livello. Data indicata riferita alla verifica.",
+      "originalUrl": "https://it.linkedin.com/jobs/view/addetto-a-alle-vendite-firenze-stazione-at-primadonna-s-p-a-4500277399"
+    },
+    {
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-17T08:32:48.129Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale letta il 17/12/2026",
+        "Comune e mansioni verificati rispetto al profilo Giulia"
+      ],
+      "date": "2026-12-15",
+      "id": "manpower-1074551",
+      "company": "Azienda cliente tramite Manpower",
+      "title": "Magazziniere/a – preparazione ordini",
+      "location": "Terranuova Bracciolini",
+      "category": "Magazzino",
+      "score": 8,
+      "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/logistica/magazzinierea-addettoa-alla-preparazione-ordini/1074551",
+      "source": "Manpower",
+      "contract": "Tempo determinato, full-time",
+      "salary": "23.000–25.000 € lordi/anno",
+      "summary": "Preparazione ordini e attività di magazzino. Competenze base di PC ed email, patentino muletto preferenziale. Orario indicativo 7:00/7:30–16:00/16:30. Inserimento da metà gennaio 2027, scadenza annuncio 31/01/2027.",
+      "originalUrl": "https://www.manpower.it/it/annuncio-lavoro/engineering/logistica/magazzinierea-addettoa-alla-preparazione-ordini/1074551"
+    },
+    {
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-17T08:32:48.129Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale letta il 17/12/2026",
+        "Comune e mansioni verificati rispetto al profilo Giulia"
+      ],
+      "date": "2026-12-17",
+      "id": "gigroup-1420855",
+      "company": "Azienda retail tramite Gi Group",
+      "title": "Addetto/a vendita – reparto abbigliamento",
+      "location": "Arezzo",
+      "category": "Vendita",
+      "score": 8,
+      "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/arezzo-addetto-a-vendita/1420855/",
+      "source": "Gi Group",
+      "contract": "Tempo determinato in somministrazione, periodi spot",
+      "salary": "CCNL Commercio V livello, riferimento full-time 1.691,70 € lordi/mese",
+      "summary": "Riassortimento, sistemazione degli spazi espositivi e assistenza clienti. Esperienza preferibile, non indispensabile. Turno indicato 24 dicembre 10:00–14:00, inserimenti spot tra dicembre e gennaio. Retribuzione da riproporzionare alle ore effettive. Data indicata riferita alla verifica.",
+      "originalUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/arezzo-addetto-a-vendita/1420855/"
+    },
+    {
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-17T08:32:48.129Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale letta il 17/12/2026",
+        "Comune e mansioni verificati rispetto al profilo Giulia"
+      ],
+      "date": "2026-12-17",
+      "id": "openjobmetis-144865",
+      "company": "Azienda cartotecnica tramite Openjobmetis",
+      "title": "Addetto/a assemblaggio e montaggio manuale",
+      "location": "Figline e Incisa Valdarno",
+      "category": "Produzione",
+      "score": 8,
+      "url": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettaaddetto-assemblaggio-e-montaggio-manuale-144865",
+      "source": "Openjobmetis / Indeed",
+      "contract": "Tempo determinato, full-time dal lunedì al venerdì",
+      "salary": "20.000–23.000 € lordi/anno",
+      "summary": "Assemblaggio manuale di scatole in cartone, confezionamento e controllo qualità. Manualità ed esperienza produttiva preferibile. Annuncio verificato anche su Indeed, pubblicato una sola volta. Data indicata riferita alla verifica.",
+      "originalUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettaaddetto-assemblaggio-e-montaggio-manuale-144865"
+    },
     {
       "workMode": "In presenza",
       "remote": false,
@@ -11880,12 +11976,12 @@
     "date": "2026-12-17",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-17T09:30:00+01:00",
         "startedAt": "2026-12-17T08:29:32.323Z",
-        "heartbeatAt": "2026-12-17T08:30:42.807Z",
+        "heartbeatAt": "2026-12-17T08:32:48.940Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 9,
+        "requiredSourcesChecked": 10,
         "sourceResults": {
           "LinkedIn Jobs": {
             "attempted": true,
@@ -11904,11 +12000,18 @@
             "verifiedUrls": [
               "https://it.linkedin.com/jobs/view/addetto-a-alle-vendite-firenze-stazione-at-primadonna-s-p-a-4500277399"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "pagination": {
+              "searchResponseBatches": 4,
+              "additionalPagesOpened": 0,
+              "exhausted": false,
+              "note": "Ricerche per famiglia su indice web, paginazione dei portali non esaurita."
+            },
+            "errors": []
           },
           "Gi Group": {
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "status": "partial",
             "queries": [
               "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
@@ -11918,7 +12021,22 @@
             ],
             "searchResultsReturned": 42,
             "paginationExhausted": false,
-            "coverageComplete": false
+            "coverageComplete": false,
+            "unavailable": false,
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/arezzo-addetto-a-vendita/1420855/"
+            ],
+            "errors": [
+              "Due aperture tramite ricerca web fallite. Recupero diretto riuscito con lettura integrale di mansioni, sede, contratto e orario."
+            ],
+            "retryCount": 2,
+            "pagination": {
+              "searchResponseBatches": 4,
+              "additionalPagesOpened": 0,
+              "exhausted": false,
+              "note": "Ricerche per famiglia su indice web, paginazione dei portali non esaurita."
+            }
           },
           "Adecco Italia": {
             "attempted": true,
@@ -11937,7 +12055,15 @@
             "verifiedUrls": [
               "https://www.adecco.com/it-it/cerca-lavoro/aiuto-magazzino-e-saltuaria-consegna-merce-firenze-firenze/0301-4130"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Aiuto magazzino Firenze già presente come posizione, nessuna duplicazione.",
+            "pagination": {
+              "searchResponseBatches": 4,
+              "additionalPagesOpened": 0,
+              "exhausted": false,
+              "note": "Ricerche per famiglia su indice web, paginazione dei portali non esaurita."
+            },
+            "errors": []
           },
           "Manpower Italia": {
             "attempted": true,
@@ -11956,7 +12082,14 @@
             "verifiedUrls": [
               "https://www.manpower.it/it/annuncio-lavoro/engineering/logistica/magazzinierea-addettoa-alla-preparazione-ordini/1074551"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "pagination": {
+              "searchResponseBatches": 4,
+              "additionalPagesOpened": 0,
+              "exhausted": false,
+              "note": "Ricerche per famiglia su indice web, paginazione dei portali non esaurita."
+            },
+            "errors": []
           },
           "Synergie Italia": {
             "attempted": true,
@@ -11975,7 +12108,15 @@
             "verifiedUrls": [
               "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-montaggio-scatole-368835"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Montaggio scatole verificato. Possibile stessa posizione anonima Openjobmetis 144865, pubblicata una sola posizione di assemblaggio manuale.",
+            "pagination": {
+              "searchResponseBatches": 4,
+              "additionalPagesOpened": 0,
+              "exhausted": false,
+              "note": "Ricerche per famiglia su indice web, paginazione dei portali non esaurita."
+            },
+            "errors": []
           },
           "Indeed Italia": {
             "attempted": true,
@@ -12172,7 +12313,14 @@
                 "resultsShown": 10
               }
             ],
-            "notes": "Limite 10 per query senza cursore. Risultati fuori comune e ruoli specialistici esclusi. Assemblaggio Openjobmetis verificato su fonte originale, duplicato tra portali."
+            "notes": "Limite 10 per query senza cursore. Risultati fuori comune e ruoli specialistici esclusi. Assemblaggio Openjobmetis verificato su fonte originale, duplicato tra portali.",
+            "pagination": {
+              "searchResponseBatches": 4,
+              "additionalPagesOpened": 0,
+              "exhausted": false,
+              "note": "Ricerche per famiglia su indice web, paginazione dei portali non esaurita."
+            },
+            "errors": []
           },
           "Randstad Italia": {
             "attempted": true,
@@ -12191,7 +12339,15 @@
             "verifiedUrls": [
               "https://www.randstad.it/offerte-lavoro/addetto-alle-vendite-gdo-mfnb-arezzo-ar_arezzo_c6ab2275-e50b-4367-bab2-8dd7eb37cd34/"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Vendita GDO Arezzo già presente, nessuna duplicazione.",
+            "pagination": {
+              "searchResponseBatches": 4,
+              "additionalPagesOpened": 0,
+              "exhausted": false,
+              "note": "Ricerche per famiglia su indice web, paginazione dei portali non esaurita."
+            },
+            "errors": []
           },
           "Michael Page Italia": {
             "attempted": true,
@@ -12210,7 +12366,15 @@
             "verifiedUrls": [
               "https://www.michaelpage.it/job-detail/site-services-e-facility-manager/ref/jn-112026-7146219"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Scheda letta ed esclusa per mansioni manageriali specialistiche e comune non confermato.",
+            "pagination": {
+              "searchResponseBatches": 4,
+              "additionalPagesOpened": 0,
+              "exhausted": false,
+              "note": "Ricerche per famiglia su indice web, paginazione dei portali non esaurita."
+            },
+            "errors": []
           },
           "Lavoro per Te Toscana": {
             "attempted": true,
@@ -12229,7 +12393,15 @@
             "verifiedUrls": [
               "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=AR306008"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "AR306008 verificata, scadenza 17/12/2026. Potenziale sovrapposizione con preparazione ordini Manpower a Terranuova, trattenuta per verifica del datore. Retribuzione numericamente anomala esclusa.",
+            "pagination": {
+              "searchResponseBatches": 4,
+              "additionalPagesOpened": 0,
+              "exhausted": false,
+              "note": "Ricerche per famiglia su indice web, paginazione dei portali non esaurita."
+            },
+            "errors": []
           },
           "Openjobmetis": {
             "attempted": true,
@@ -12248,11 +12420,31 @@
             "verifiedUrls": [
               "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettaaddetto-assemblaggio-e-montaggio-manuale-144865"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "pagination": {
+              "searchResponseBatches": 4,
+              "additionalPagesOpened": 0,
+              "exhausted": false,
+              "note": "Ricerche per famiglia su indice web, paginazione dei portali non esaurita."
+            },
+            "errors": []
           }
         },
-        "newJobs": null,
-        "verifiedNewJobs": 0
+        "newJobs": 4,
+        "verifiedNewJobs": 4,
+        "completedAt": "2026-12-17T08:32:48.940Z",
+        "actualRunAt": "2026-12-17T08:29:32.323Z",
+        "delaySeconds": 0,
+        "startOffsetSeconds": -27.677,
+        "portalsAttempted": 10,
+        "portalsVerified": 10,
+        "portalsUnavailable": 0,
+        "activeJobs": 397,
+        "notes": "Tutte le 21 parole chiave cercate in quattro famiglie con i 13 comuni consentiti. Dieci fonti con scheda individuale letta. Copertura parziale, paginazione non esaurita. Connettore Indeed limitato a Montevarchi e massimo 10 risultati per query, senza cursore. Duplicati esclusi per ID, URL e posizione. Possibili duplicati anonimi Synergie e Toscana trattenuti per approfondimento.",
+        "publication": {
+          "status": "pending",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+        }
       }
     },
     "history": {
