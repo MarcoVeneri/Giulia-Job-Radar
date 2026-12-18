@@ -1,7 +1,32 @@
 {
-  "generatedAt": "2026-12-18T08:39:05.659Z",
+  "generatedAt": "2026-12-18T09:22:26.242Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-18T09:22:26.242Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale Indeed verificata il 18/12/2026",
+        "Firenze città, mansioni di cassa, scaffali e assistenza clienti",
+        "Richiesto un anno di esperienza nella vendita, da verificare"
+      ],
+      "id": "indeed-f64571e0aca7a3bb",
+      "date": "2026-12-04",
+      "company": "SAPORI ARTIGIANALI SRL / ODStore",
+      "title": "Addetto/a alle vendite – ODStore Firenze",
+      "location": "Firenze",
+      "category": "Vendita",
+      "score": 8,
+      "url": "https://to.indeed.com/aag72gzkjj2r",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=f64571e0aca7a3bb",
+      "source": "Indeed",
+      "contract": "Part-time, tempo determinato",
+      "salary": "576,97–2.099,88 € al mese, come indicato nell'annuncio",
+      "summary": "Cassa, riempimento scaffali, controllo scadenze e assistenza clienti. Disponibilità dal lunedì alla domenica e flessibilità oraria. Richiesto un anno di esperienza nella vendita."
+    },
     {
       "workMode": "In presenza",
       "remote": false,
@@ -12024,12 +12049,12 @@
     "date": "2026-12-18",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-18T09:30:00+01:00",
         "startedAt": "2026-12-18T08:36:43.565Z",
-        "heartbeatAt": "2026-12-18T09:19:20.590Z",
+        "heartbeatAt": "2026-12-18T09:22:26.242Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 9,
+        "requiredSourcesChecked": 10,
         "sourceResults": {
           "LinkedIn Jobs": {
             "attempted": true,
@@ -12042,7 +12067,7 @@
               "site:linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 48,
-            "individualVerified": 1,
+            "individualVerified": 2,
             "pagination": {
               "additionalPagesOpened": 0,
               "exhausted": false
@@ -12053,10 +12078,12 @@
               "Tentativo diretto AxL concluso con HTTP 429."
             ],
             "verifiedUrls": [
-              "https://it.linkedin.com/jobs/view/addetto-a-vendita-firenze-fi-at-gottardo-spa-4498372021"
+              "https://it.linkedin.com/jobs/view/addetto-a-vendita-firenze-fi-at-gottardo-spa-4498372021",
+              "https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4503229382"
             ],
             "unavailable": false,
-            "notes": "Tigotà verificata, posizione già presente. AxL in attesa di verifica individuale."
+            "notes": "Recupero diretto riuscito della scheda AxL Figline e Incisa. Posizione già presente, preservata.",
+            "recoveredAt": "2026-12-18T09:22:26.242Z"
           },
           "Randstad Italia": {
             "attempted": true,
@@ -12117,7 +12144,7 @@
               "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 48,
-            "individualVerified": 2,
+            "individualVerified": 3,
             "pagination": {
               "additionalPagesOpened": 0,
               "exhausted": false
@@ -12128,7 +12155,8 @@
             ],
             "verifiedUrls": [
               "https://it.indeed.com/viewjob?jk=026c5bafcf8892e5",
-              "https://it.indeed.com/viewjob?jk=f282518465eb2a6d"
+              "https://it.indeed.com/viewjob?jk=f282518465eb2a6d",
+              "https://it.indeed.com/viewjob?jk=f64571e0aca7a3bb"
             ],
             "unavailable": false,
             "connectorQueries": [
@@ -12299,9 +12327,177 @@
                 "radius": 0,
                 "resultsShown": 10,
                 "totalAvailable": 62
+              },
+              {
+                "query": "addetto vendita",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 117
+              },
+              {
+                "query": "commessa",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 103
+              },
+              {
+                "query": "cassiere",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 5,
+                "totalAvailable": 7
+              },
+              {
+                "query": "supermercato",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 39
+              },
+              {
+                "query": "GDO",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 43
+              },
+              {
+                "query": "alimentari",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 56
+              },
+              {
+                "query": "surgelati",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 3,
+                "totalAvailable": 4
+              },
+              {
+                "query": "barista",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 43
+              },
+              {
+                "query": "banconista",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 40
+              },
+              {
+                "query": "ristorazione",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 293
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 6
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 7,
+                "totalAvailable": 15
+              },
+              {
+                "query": "confezionamento",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 2,
+                "totalAvailable": 7
+              },
+              {
+                "query": "pelletteria",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 7,
+                "totalAvailable": 10
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 8,
+                "totalAvailable": 15
+              },
+              {
+                "query": "magazziniere",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 17
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 3,
+                "totalAvailable": 3
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 212
               }
             ],
-            "notes": "Connettore limitato a una località per esecuzione e massimo 10 risultati per query, senza cursore. Query web comprendono tutti i comuni.",
+            "notes": "Connettore limitato a una località per esecuzione e massimo 10 risultati per query, senza cursore. Query web comprendono tutti i comuni. Recupero su Firenze con tutte le 21 parole chiave. ODStore verificato anche sulla scheda originale. Mason e Bottega del Giglio esclusi per inglese obbligatorio.",
             "additionalQueries": [
               "site:it.indeed.com/viewjob \"Gruppo Impera\" \"Banconista\" Arezzo",
               "site:it.indeed.com/viewjob \"GOLDENPOINT\" \"AREZZO\" \"20H\""
@@ -12431,7 +12627,7 @@
           },
           "Lavoro per Te Toscana": {
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "status": "partial",
             "queries": [
               "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
@@ -12440,7 +12636,7 @@
               "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 14,
-            "individualVerified": 0,
+            "individualVerified": 1,
             "pagination": {
               "additionalPagesOpened": 0,
               "exhausted": false
@@ -12450,26 +12646,32 @@
               "AR306008 scaduta il 17/12, apertura restituisce elenco vuoto. Nessuna scheda attiva verificata finora.",
               "Scheda FI307459 non accessibile in due tentativi. Elenco consultato, verifica individuale incompleta."
             ],
-            "unavailable": true
+            "unavailable": false,
+            "verifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307459"
+            ],
+            "notes": "Scheda FI307459 letta integralmente tramite accesso diretto. Scarnitore a Reggello, scadenza 23/12/2026. Escluso per richiesta di esperienza specialistica recente di 2–3 anni.",
+            "recoveredAt": "2026-12-18T09:22:26.242Z"
           }
         },
-        "newJobs": 2,
-        "verifiedNewJobs": 2,
-        "completedAt": "2026-12-18T08:39:05.659Z",
+        "newJobs": 3,
+        "verifiedNewJobs": 3,
+        "completedAt": "2026-12-18T09:22:26.242Z",
         "actualRunAt": "2026-12-18T08:36:43.565Z",
         "delaySeconds": 404,
         "portalsAttempted": 10,
-        "portalsVerified": 9,
-        "portalsUnavailable": 1,
-        "activeJobs": 399,
-        "notes": "Tutte le 21 parole chiave cercate per famiglia e comuni consentiti su 10 portali. Schede individuali verificate su 9 fonti. Toscana Lavoro con elenco leggibile ma schede individuali non recuperate. Paginazione non esaurita. Connettore Indeed su Arezzo, massimo 10 risultati per query, nessun cursore. Annunci fuori comune, ruoli specialistici e requisiti linguistici incompatibili esclusi. Duplicati per ID, URL e posizione esclusi.",
+        "portalsVerified": 10,
+        "portalsUnavailable": 0,
+        "activeJobs": 400,
+        "notes": "Tutte le 21 parole chiave cercate per famiglia e comuni consentiti su 10 portali. Schede individuali verificate su 9 fonti. Toscana Lavoro con elenco leggibile ma schede individuali non recuperate. Paginazione non esaurita. Connettore Indeed su Arezzo, massimo 10 risultati per query, nessun cursore. Annunci fuori comune, ruoli specialistici e requisiti linguistici incompatibili esclusi. Duplicati per ID, URL e posizione esclusi. Recupero completato: schede individuali consultate su tutte le 10 fonti. Copertura ancora parziale per paginazione non esaurita e limiti del connettore Indeed.",
         "publication": {
-          "status": "verified",
+          "status": "pending",
           "verifiedAt": "2026-12-18T08:40:15.790Z",
           "commitSha": "cb3a9dcacd843e6a8b4ab0a649b97ab81a6fc3d0",
           "contentSha": "ff28dc3433c7cf3d2c1a72b4999e095a601178ea",
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
-          "method": "Rilettura del commit e confronto SHA-1 Git del JSON distribuito identici byte per byte"
+          "method": "Rilettura del commit e confronto SHA-1 Git del JSON distribuito identici byte per byte",
+          "previousVerifiedAt": "2026-12-18T08:40:15.790Z"
         },
         "checkpoints": [
           {
@@ -12923,11 +13125,214 @@
           }
         ],
         "recovery": {
-          "status": "running",
+          "status": "partial",
           "scheduledFor": "2026-12-18T09:30:00+01:00",
           "startedAt": "2026-12-18T09:19:20.590Z",
-          "heartbeatAt": "2026-12-18T09:19:20.590Z",
-          "sourceResults": {}
+          "heartbeatAt": "2026-12-18T09:22:26.242Z",
+          "sourceResults": {
+            "Indeed Italia": {
+              "queries": [
+                {
+                  "query": "addetto vendita",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 117
+                },
+                {
+                  "query": "commessa",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 103
+                },
+                {
+                  "query": "cassiere",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 5,
+                  "totalAvailable": 7
+                },
+                {
+                  "query": "supermercato",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 39
+                },
+                {
+                  "query": "GDO",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 43
+                },
+                {
+                  "query": "alimentari",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 56
+                },
+                {
+                  "query": "surgelati",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 1,
+                  "totalAvailable": 1
+                },
+                {
+                  "query": "banco gastronomia",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 3,
+                  "totalAvailable": 4
+                },
+                {
+                  "query": "barista",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 43
+                },
+                {
+                  "query": "banconista",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 40
+                },
+                {
+                  "query": "ristorazione",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 293
+                },
+                {
+                  "query": "addetto mensa",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 1,
+                  "totalAvailable": 6
+                },
+                {
+                  "query": "porzionamento pasti",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0
+                },
+                {
+                  "query": "distribuzione pasti",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 7,
+                  "totalAvailable": 15
+                },
+                {
+                  "query": "confezionamento",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 2,
+                  "totalAvailable": 7
+                },
+                {
+                  "query": "pelletteria",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 7,
+                  "totalAvailable": 10
+                },
+                {
+                  "query": "operaio produzione",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 8,
+                  "totalAvailable": 15
+                },
+                {
+                  "query": "magazziniere",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 17
+                },
+                {
+                  "query": "ricevimento merci",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 3,
+                  "totalAvailable": 3
+                },
+                {
+                  "query": "smistamento merci",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0
+                },
+                {
+                  "query": "servizi operativi",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 212
+                }
+              ],
+              "resultsReturned": 137,
+              "verifiedUrls": [
+                "https://it.indeed.com/viewjob?jk=f64571e0aca7a3bb"
+              ],
+              "newJobs": 1,
+              "pagination": {
+                "exhausted": false,
+                "cursorAvailable": false,
+                "limit": 10
+              }
+            },
+            "LinkedIn Jobs": {
+              "verifiedUrls": [
+                "https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4503229382"
+              ],
+              "newJobs": 0
+            },
+            "Lavoro per Te Toscana": {
+              "verifiedUrls": [
+                "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307459"
+              ],
+              "newJobs": 0,
+              "excluded": 1
+            }
+          },
+          "completedAt": "2026-12-18T09:22:26.242Z",
+          "delaySeconds": 2961,
+          "newJobs": 1,
+          "verifiedNewJobs": 1,
+          "portalsAttempted": 3,
+          "portalsVerified": 3,
+          "portalsUnavailable": 0
         }
       }
     },
