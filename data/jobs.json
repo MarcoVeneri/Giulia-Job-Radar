@@ -13812,8 +13812,12 @@
         "activeJobs": 401,
         "notes": "Ricercate tutte le 21 parole chiave per quattro famiglie e tutti i comuni ammessi sui 10 portali. Schede individuali consultate su tutte le fonti. Copertura parziale: paginazione non esaurita, risultati web limitati e connettore Indeed su Montevarchi. Duplicati per URL, ID e posizione confrontati con le offerte esistenti. Conservati storico e stati personali.",
         "publication": {
-          "status": "pending",
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+          "status": "verified",
+          "verifiedAt": "2026-12-18T14:36:15.461Z",
+          "commitSha": "67de44e60a6efcd10fe8396b59fcc3784b1fa99c",
+          "contentSha": "4618ee99a4ccf044a93a39bc49dcde00456a7375",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Rilettura del commit e confronto SHA-1 Git dei byte del JSON Pages"
         }
       }
     },
