@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-17T20:45:11.757821+01:00",
+  "generatedAt": "2026-12-18T08:39:05.659Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-18T08:39:05.659Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale letta il 18/12/2026",
+        "Comune e mansioni verificati rispetto al profilo Giulia"
+      ],
+      "category": "Ristorazione",
+      "score": 9,
+      "source": "Indeed",
+      "id": "indeed-f282518465eb2a6d",
+      "date": "2026-12-14",
+      "company": "Gruppo Impera Srl – franchising Menchetti",
+      "title": "Banconista bar e caffetteria",
+      "location": "Arezzo",
+      "url": "https://to.indeed.com/aa4fhbrk66rj",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=f282518465eb2a6d",
+      "contract": "Tempo determinato, full-time",
+      "salary": "Fino a 20.915,02 € lordi/anno",
+      "summary": "Servizio al banco presso punto vendita Menchetti. Gradita minima esperienza in bar e caffetteria. Disponibilità immediata anche nei weekend. Affiancamento iniziale, CCNL Pubblici Esercizi VI livello, inserimento finalizzato all'assunzione diretta."
+    },
+    {
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-18T08:39:05.659Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale letta il 18/12/2026",
+        "Comune e mansioni verificati rispetto al profilo Giulia"
+      ],
+      "category": "Ristorazione",
+      "score": 9,
+      "source": "Indeed",
+      "id": "indeed-026c5bafcf8892e5",
+      "date": "2026-12-18",
+      "company": "Leggendario Srl",
+      "title": "Barista – caffetteria e cocktail",
+      "location": "Terranuova Bracciolini",
+      "url": "https://it.indeed.com/viewjob?jk=026c5bafcf8892e5",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=026c5bafcf8892e5",
+      "contract": "Full-time o part-time, tipologia da concordare",
+      "salary": "1.200–1.600 € al mese",
+      "summary": "Caffetteria, preparazione bevande, servizio al banco e ai tavoli, cura del locale e scorte. Sede in Via Lungarno 599. Richiesta esperienza in bar o ristoranti e disponibilità a turni, weekend e festivi. Data riferita alla verifica."
+    },
     {
       "workMode": "In presenza",
       "remote": false,
@@ -11976,12 +12024,12 @@
     "date": "2026-12-18",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-18T09:30:00+01:00",
         "startedAt": "2026-12-18T08:36:43.565Z",
-        "heartbeatAt": "2026-12-18T08:37:41.407Z",
+        "heartbeatAt": "2026-12-18T08:39:05.659Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 8,
+        "requiredSourcesChecked": 9,
         "sourceResults": {
           "LinkedIn Jobs": {
             "attempted": true,
@@ -12001,12 +12049,14 @@
             },
             "coverageComplete": false,
             "errors": [
-              "Scheda AxL 4503229382 non accessibile in due tentativi."
+              "Scheda AxL 4503229382 non accessibile in due tentativi.",
+              "Tentativo diretto AxL concluso con HTTP 429."
             ],
             "verifiedUrls": [
               "https://it.linkedin.com/jobs/view/addetto-a-vendita-firenze-fi-at-gottardo-spa-4498372021"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Tigotà verificata, posizione già presente. AxL in attesa di verifica individuale."
           },
           "Randstad Italia": {
             "attempted": true,
@@ -12029,7 +12079,8 @@
             "verifiedUrls": [
               "https://www.randstad.it/offerte-lavoro/barista-mfnb_san-giovanni-valdarno_1251768f-a1ee-452a-8b90-fa02fb214662/"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Scheda letta, posizione già presente. Identificativi e prima rilevazione preservati."
           },
           "Gi Group": {
             "attempted": true,
@@ -12052,7 +12103,8 @@
             "verifiedUrls": [
               "https://www.gigroup.it/offerte-lavoro-dettaglio/reggello-firenze-addetti-e-confezionamento-farmaceutico/1420959/"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Scheda letta, posizione già presente. Identificativi e prima rilevazione preservati."
           },
           "Indeed Italia": {
             "attempted": true,
@@ -12065,15 +12117,18 @@
               "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 48,
-            "individualVerified": 1,
+            "individualVerified": 2,
             "pagination": {
               "additionalPagesOpened": 0,
               "exhausted": false
             },
             "coverageComplete": false,
-            "errors": [],
+            "errors": [
+              "Due short link non accessibili tramite web, recupero diretto riuscito per Menchetti. Goldenpoint escluso per requisito buona conoscenza inglese e scheda diretta incompleta."
+            ],
             "verifiedUrls": [
-              "https://it.indeed.com/viewjob?jk=026c5bafcf8892e5"
+              "https://it.indeed.com/viewjob?jk=026c5bafcf8892e5",
+              "https://it.indeed.com/viewjob?jk=f282518465eb2a6d"
             ],
             "unavailable": false,
             "connectorQueries": [
@@ -12246,11 +12301,15 @@
                 "totalAvailable": 62
               }
             ],
-            "notes": "Connettore limitato a una località per esecuzione e massimo 10 risultati per query, senza cursore. Query web comprendono tutti i comuni."
+            "notes": "Connettore limitato a una località per esecuzione e massimo 10 risultati per query, senza cursore. Query web comprendono tutti i comuni.",
+            "additionalQueries": [
+              "site:it.indeed.com/viewjob \"Gruppo Impera\" \"Banconista\" Arezzo",
+              "site:it.indeed.com/viewjob \"GOLDENPOINT\" \"AREZZO\" \"20H\""
+            ]
           },
           "Adecco Italia": {
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "status": "partial",
             "queries": [
               "site:adecco.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
@@ -12259,7 +12318,7 @@
               "site:adecco.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 23,
-            "individualVerified": 0,
+            "individualVerified": 1,
             "pagination": {
               "additionalPagesOpened": 0,
               "exhausted": false
@@ -12267,7 +12326,12 @@
             "coverageComplete": false,
             "errors": [
               "Scheda Levanella non accessibile in due tentativi."
-            ]
+            ],
+            "unavailable": false,
+            "verifiedUrls": [
+              "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3"
+            ],
+            "notes": "Posizione già presente, preservata."
           },
           "Manpower Italia": {
             "attempted": true,
@@ -12290,7 +12354,8 @@
             "verifiedUrls": [
               "https://www.manpower.it/it/annuncio-lavoro/food-e-beverage/produzione/addettie-al-confezionamento-alimentare/945781"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Scheda letta, posizione già presente. Identificativi e prima rilevazione preservati."
           },
           "Synergie Italia": {
             "attempted": true,
@@ -12313,7 +12378,8 @@
             "verifiedUrls": [
               "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-confezionamento-alimentare-368894"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Scheda letta, posizione già presente. Identificativi e prima rilevazione preservati."
           },
           "Openjobmetis": {
             "attempted": true,
@@ -12336,7 +12402,8 @@
             "verifiedUrls": [
               "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettaaddetto-assemblaggio-e-montaggio-manuale-144865"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Scheda letta, posizione già presente. Identificativi e prima rilevazione preservati."
           },
           "Michael Page Italia": {
             "attempted": true,
@@ -12359,7 +12426,8 @@
             "verifiedUrls": [
               "https://www.michaelpage.it/job-detail/site-services-e-facility-manager/ref/jn-112026-7146219"
             ],
-            "unavailable": false
+            "unavailable": false,
+            "notes": "Facility Manager letto, escluso per inglese B2, esperienza specialistica e località provinciale."
           },
           "Lavoro per Te Toscana": {
             "attempted": true,
@@ -12379,12 +12447,26 @@
             },
             "coverageComplete": false,
             "errors": [
-              "AR306008 scaduta il 17/12, apertura restituisce elenco vuoto. Nessuna scheda attiva verificata finora."
-            ]
+              "AR306008 scaduta il 17/12, apertura restituisce elenco vuoto. Nessuna scheda attiva verificata finora.",
+              "Scheda FI307459 non accessibile in due tentativi. Elenco consultato, verifica individuale incompleta."
+            ],
+            "unavailable": true
           }
         },
-        "newJobs": null,
-        "verifiedNewJobs": 0
+        "newJobs": 2,
+        "verifiedNewJobs": 2,
+        "completedAt": "2026-12-18T08:39:05.659Z",
+        "actualRunAt": "2026-12-18T08:36:43.565Z",
+        "delaySeconds": 404,
+        "portalsAttempted": 10,
+        "portalsVerified": 9,
+        "portalsUnavailable": 1,
+        "activeJobs": 399,
+        "notes": "Tutte le 21 parole chiave cercate per famiglia e comuni consentiti su 10 portali. Schede individuali verificate su 9 fonti. Toscana Lavoro con elenco leggibile ma schede individuali non recuperate. Paginazione non esaurita. Connettore Indeed su Arezzo, massimo 10 risultati per query, nessun cursore. Annunci fuori comune, ruoli specialistici e requisiti linguistici incompatibili esclusi. Duplicati per ID, URL e posizione esclusi.",
+        "publication": {
+          "status": "pending",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+        }
       }
     },
     "history": {
