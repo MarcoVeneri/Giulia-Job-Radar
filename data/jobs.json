@@ -12464,8 +12464,12 @@
         "activeJobs": 399,
         "notes": "Tutte le 21 parole chiave cercate per famiglia e comuni consentiti su 10 portali. Schede individuali verificate su 9 fonti. Toscana Lavoro con elenco leggibile ma schede individuali non recuperate. Paginazione non esaurita. Connettore Indeed su Arezzo, massimo 10 risultati per query, nessun cursore. Annunci fuori comune, ruoli specialistici e requisiti linguistici incompatibili esclusi. Duplicati per ID, URL e posizione esclusi.",
         "publication": {
-          "status": "pending",
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+          "status": "verified",
+          "verifiedAt": "2026-12-18T08:40:15.790Z",
+          "commitSha": "cb3a9dcacd843e6a8b4ab0a649b97ab81a6fc3d0",
+          "contentSha": "ff28dc3433c7cf3d2c1a72b4999e095a601178ea",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Rilettura del commit e confronto SHA-1 Git del JSON distribuito identici byte per byte"
         }
       }
     },
