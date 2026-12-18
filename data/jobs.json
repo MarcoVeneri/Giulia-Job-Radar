@@ -13334,6 +13334,17 @@
           "portalsVerified": 3,
           "portalsUnavailable": 0
         }
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-18T15:30:00+01:00",
+        "startedAt": "2026-12-18T14:32:11.096Z",
+        "heartbeatAt": "2026-12-18T14:32:11.096Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "sourceResults": {},
+        "newJobs": null,
+        "verifiedNewJobs": 0
       }
     },
     "history": {
