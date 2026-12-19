@@ -1,7 +1,32 @@
 {
-  "generatedAt": "2026-12-18T20:46:11.246890+01:00",
+  "generatedAt": "2026-12-19T08:32:40.577Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "indeed-ec6a0ab3ebcd348d",
+      "title": "Banconista – gastronomia",
+      "company": "Bambi Trippa e Lampredotto / Trapani&Co Srl",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "score": 9,
+      "date": "2026-12-16",
+      "source": "Indeed",
+      "url": "https://to.indeed.com/aa9p68l9mwrf",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=ec6a0ab3ebcd348d",
+      "contract": "Tempo pieno, durata da concordare",
+      "salary": "1.300 € al mese, lordo/netto non specificato",
+      "summary": "Preparazione e confezionamento di prodotti alimentari freschi, servizio al banco e igiene della postazione. Via dell’Ariento 1, Firenze. Esperienza anche breve preferenziale, formazione continua. Italiano richiesto.",
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-19T08:32:16.135Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale Indeed letta il 19/12/2026",
+        "Sede Firenze città verificata",
+        "Mansioni coerenti con diploma alberghiero e profilo operativo"
+      ]
+    },
     {
       "id": "manpower-1074709",
       "title": "Addetto/a magazzino – inserimento gennaio 2027",
@@ -12074,10 +12099,10 @@
     "date": "2026-12-19",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-19T09:30:00+01:00",
         "startedAt": "2026-12-19T08:29:57.325Z",
-        "heartbeatAt": "2026-12-19T08:31:45.634Z",
+        "heartbeatAt": "2026-12-19T08:32:40.577Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 9,
         "sourceResults": {
@@ -12100,7 +12125,12 @@
             },
             "errors": [],
             "unavailable": false,
-            "notes": "Tigotà già presente. AxL confezionamento esclusa per diploma tecnico obbligatorio."
+            "notes": "Tigotà già presente. AxL confezionamento esclusa per diploma tecnico obbligatorio.",
+            "verifiedUrls": [
+              "https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4503229382",
+              "https://it.linkedin.com/jobs/view/addetto-a-vendita-firenze-fi-at-gottardo-spa-4498372021"
+            ],
+            "checkedAt": "2026-12-19T08:32:40.577Z"
           },
           "Randstad Italia": {
             "attempted": true,
@@ -12116,11 +12146,15 @@
             "individualVerified": 1,
             "coverageComplete": false,
             "pagination": {
-              "additionalPagesOpened": 0,
+              "additionalPagesOpened": 1,
               "exhausted": false
             },
             "errors": [],
-            "unavailable": false
+            "unavailable": false,
+            "verifiedUrls": [
+              "https://www.randstad.it/offerte-lavoro/barista-mfnb_san-giovanni-valdarno_1251768f-a1ee-452a-8b90-fa02fb214662/"
+            ],
+            "checkedAt": "2026-12-19T08:32:40.577Z"
           },
           "Gi Group": {
             "attempted": true,
@@ -12140,7 +12174,11 @@
               "exhausted": false
             },
             "errors": [],
-            "unavailable": false
+            "unavailable": false,
+            "verifiedUrls": [
+              "https://www.gigroup.it/offerte-lavoro-dettaglio/reggello-firenze-addetti-e-confezionamento-farmaceutico/1420959/"
+            ],
+            "checkedAt": "2026-12-19T08:32:40.577Z"
           },
           "Indeed Italia": {
             "attempted": true,
@@ -12153,13 +12191,15 @@
               "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 47,
-            "individualVerified": 2,
+            "individualVerified": 5,
             "coverageComplete": false,
             "pagination": {
               "additionalPagesOpened": 0,
               "exhausted": false
             },
-            "errors": [],
+            "errors": [
+              "Due short link non accessibili tramite web, recuperati con accesso diretto."
+            ],
             "unavailable": false,
             "connectorQueries": [
               {
@@ -12332,7 +12372,15 @@
               }
             ],
             "connectorResultsReturned": 135,
-            "notes": "Connettore limitato a Firenze in questa esecuzione, massimo 10 risultati per query, nessun cursore. Ricerche web estese ai comuni consentiti. Lavanderia e Sodexo confermate tramite accesso diretto, già presenti."
+            "notes": "Connettore limitato a Firenze in questa esecuzione, massimo 10 risultati per query, nessun cursore. Ricerche web estese ai comuni consentiti. Lavanderia e Sodexo confermate tramite accesso diretto, già presenti. Bar Serragli duplicato per posizione. Gelatist esclusa per buona conoscenza inglese. Bambi nuova posizione verificata.",
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=0ac64043649672fc",
+              "https://it.indeed.com/viewjob?jk=dcf167aa92ca5b3a",
+              "https://it.indeed.com/viewjob?jk=c956a86d9f4956a5",
+              "https://it.indeed.com/viewjob?jk=b4d0058751698226",
+              "https://it.indeed.com/viewjob?jk=ec6a0ab3ebcd348d"
+            ],
+            "checkedAt": "2026-12-19T08:32:40.577Z"
           },
           "Adecco Italia": {
             "attempted": true,
@@ -12352,7 +12400,11 @@
               "exhausted": false
             },
             "errors": [],
-            "unavailable": false
+            "unavailable": false,
+            "verifiedUrls": [
+              "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3"
+            ],
+            "checkedAt": "2026-12-19T08:32:40.577Z"
           },
           "Manpower Italia": {
             "attempted": true,
@@ -12372,7 +12424,11 @@
               "exhausted": false
             },
             "errors": [],
-            "unavailable": false
+            "unavailable": false,
+            "verifiedUrls": [
+              "https://www.manpower.it/it/annuncio-lavoro/engineering/logistica/magazzinierea-addettoa-alla-preparazione-ordini/1074551"
+            ],
+            "checkedAt": "2026-12-19T08:32:40.577Z"
           },
           "Synergie Italia": {
             "attempted": true,
@@ -12392,7 +12448,11 @@
               "exhausted": false
             },
             "errors": [],
-            "unavailable": false
+            "unavailable": false,
+            "verifiedUrls": [
+              "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-confezionamento-alimentare-368894"
+            ],
+            "checkedAt": "2026-12-19T08:32:40.577Z"
           },
           "Openjobmetis": {
             "attempted": true,
@@ -12414,7 +12474,11 @@
             "errors": [
               "Magazziniere 136621 non accessibile in due tentativi. Verificata scheda 144865 sul dominio investitori ufficiale."
             ],
-            "unavailable": false
+            "unavailable": false,
+            "verifiedUrls": [
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettaaddetto-assemblaggio-e-montaggio-manuale-144865"
+            ],
+            "checkedAt": "2026-12-19T08:32:40.577Z"
           },
           "Michael Page Italia": {
             "attempted": true,
@@ -12436,7 +12500,9 @@
             "errors": [
               "Scheda gioielli non accessibile in due tentativi web e HTTP 403 diretto."
             ],
-            "unavailable": true
+            "unavailable": true,
+            "verifiedUrls": [],
+            "checkedAt": "2026-12-19T08:32:40.577Z"
           },
           "Lavoro per Te Toscana": {
             "attempted": true,
@@ -12459,8 +12525,27 @@
               "FI307462 non accessibile con web in due tentativi, recuperata direttamente. AR306008 restituisce elenco vuoto."
             ],
             "unavailable": false,
-            "notes": "FI307462 esclusa per inglese B1 e competenze e-commerce avanzate."
+            "notes": "FI307462 esclusa per inglese B1 e competenze e-commerce avanzate.",
+            "verifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307462"
+            ],
+            "checkedAt": "2026-12-19T08:32:40.577Z"
           }
+        },
+        "completedAt": "2026-12-19T08:32:40.577Z",
+        "portalsAttempted": 10,
+        "portalsVerified": 9,
+        "portalsUnavailable": 1,
+        "newJobs": 1,
+        "verifiedNewJobs": 1,
+        "activeJobs": 402,
+        "actualStartedAt": "2026-12-19T08:29:57.325Z",
+        "startDelaySeconds": 0,
+        "completionDelaySeconds": 160.577,
+        "notes": "Ricerca parziale. Tutte le parole chiave e i comuni inclusi nelle query web dei dieci portali. Schede individuali verificate su nove fonti. Michael Page non verificabile dopo tentativi ripetuti. Connettore Indeed limitato a Firenze e massimo dieci risultati per query, paginazione non esaurita. Preferenze, candidature e storico preservati.",
+        "publication": {
+          "status": "pending",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
         }
       }
     },
