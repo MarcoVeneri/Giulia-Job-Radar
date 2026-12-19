@@ -12544,8 +12544,12 @@
         "completionDelaySeconds": 160.577,
         "notes": "Ricerca parziale. Tutte le parole chiave e i comuni inclusi nelle query web dei dieci portali. Schede individuali verificate su nove fonti. Michael Page non verificabile dopo tentativi ripetuti. Connettore Indeed limitato a Firenze e massimo dieci risultati per query, paginazione non esaurita. Preferenze, candidature e storico preservati.",
         "publication": {
-          "status": "pending",
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+          "status": "verified",
+          "commitSha": "054f347d91f47f9ba3842760b18d386c33a0c787",
+          "blobSha": "dc3ccb2a6c1fe994429d548b326c3bff03cf863f",
+          "verifiedAt": "2026-12-19T08:33:55.229Z",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Exact Git blob SHA match on Pages and commit reread"
         }
       }
     },
