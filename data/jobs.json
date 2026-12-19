@@ -12738,8 +12738,12 @@
         "completionDelaySeconds": 2699.794,
         "notes": "Ricerca parziale. Tutte le parole chiave e i comuni inclusi nelle query web dei dieci portali. Schede individuali verificate su nove fonti. Michael Page non verificabile dopo tentativi ripetuti. Connettore Indeed limitato a Firenze e massimo dieci risultati per query, paginazione non esaurita. Preferenze, candidature e storico preservati. Recupero aggiuntivo Arezzo con tutte le 21 parole chiave e query sui comuni minori. Nessuna nuova offerta verificata nel recupero, totale dello slot conservato. Michael Page ancora HTTP 403.",
         "publication": {
-          "status": "pending",
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+          "status": "verified",
+          "commitSha": "e8fd4191a73e35a7214b7a3b3d0da6bfe0219a44",
+          "blobSha": "08a58f0628433b3a6b5167c13bca6f06eb6a6fef",
+          "verifiedAt": "2026-12-19T09:16:08.252Z",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Exact Git blob SHA match on Pages and commit reread"
         },
         "checkpoints": [
           {
