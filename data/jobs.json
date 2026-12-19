@@ -12099,10 +12099,10 @@
     "date": "2026-12-19",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-19T09:30:00+01:00",
         "startedAt": "2026-12-19T08:29:57.325Z",
-        "heartbeatAt": "2026-12-19T09:13:48.929Z",
+        "heartbeatAt": "2026-12-19T09:14:59.794Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 9,
         "sourceResults": {
@@ -12117,7 +12117,7 @@
               "site:linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 48,
-            "individualVerified": 2,
+            "individualVerified": 4,
             "coverageComplete": false,
             "pagination": {
               "additionalPagesOpened": 0,
@@ -12128,9 +12128,11 @@
             "notes": "Tigotà già presente. AxL confezionamento esclusa per diploma tecnico obbligatorio.",
             "verifiedUrls": [
               "https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4503229382",
-              "https://it.linkedin.com/jobs/view/addetto-a-vendita-firenze-fi-at-gottardo-spa-4498372021"
+              "https://it.linkedin.com/jobs/view/addetto-a-vendita-firenze-fi-at-gottardo-spa-4498372021",
+              "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076",
+              "https://it.linkedin.com/jobs/view/addetto-a-al-magazzino-e-alle-consegne-at-cambielli-spa-4496201007"
             ],
-            "checkedAt": "2026-12-19T08:32:40.577Z"
+            "checkedAt": "2026-12-19T09:14:59.794Z"
           },
           "Randstad Italia": {
             "attempted": true,
@@ -12154,7 +12156,10 @@
             "verifiedUrls": [
               "https://www.randstad.it/offerte-lavoro/barista-mfnb_san-giovanni-valdarno_1251768f-a1ee-452a-8b90-fa02fb214662/"
             ],
-            "checkedAt": "2026-12-19T08:32:40.577Z"
+            "checkedAt": "2026-12-19T08:32:40.577Z",
+            "additionalQueries": [
+              "site:randstad.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+            ]
           },
           "Gi Group": {
             "attempted": true,
@@ -12178,7 +12183,10 @@
             "verifiedUrls": [
               "https://www.gigroup.it/offerte-lavoro-dettaglio/reggello-firenze-addetti-e-confezionamento-farmaceutico/1420959/"
             ],
-            "checkedAt": "2026-12-19T08:32:40.577Z"
+            "checkedAt": "2026-12-19T08:32:40.577Z",
+            "additionalQueries": [
+              "site:gigroup.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+            ]
           },
           "Indeed Italia": {
             "attempted": true,
@@ -12191,7 +12199,7 @@
               "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 47,
-            "individualVerified": 5,
+            "individualVerified": 7,
             "coverageComplete": false,
             "pagination": {
               "additionalPagesOpened": 0,
@@ -12369,18 +12377,188 @@
                 "radius": 0,
                 "resultsShown": 10,
                 "totalAvailable": 212
+              },
+              {
+                "query": "addetto vendita",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 34
+              },
+              {
+                "query": "commessa",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 27
+              },
+              {
+                "query": "cassiere",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "supermercato",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 22
+              },
+              {
+                "query": "GDO",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 22
+              },
+              {
+                "query": "alimentari",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 20
+              },
+              {
+                "query": "surgelati",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 2,
+                "totalAvailable": 2
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 2
+              },
+              {
+                "query": "barista",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 5,
+                "totalAvailable": 6
+              },
+              {
+                "query": "banconista",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 12
+              },
+              {
+                "query": "ristorazione",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 98
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 4,
+                "totalAvailable": 8
+              },
+              {
+                "query": "confezionamento",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 3,
+                "totalAvailable": 4
+              },
+              {
+                "query": "pelletteria",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 24
+              },
+              {
+                "query": "magazziniere",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 6,
+                "totalAvailable": 10
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Arezzo",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 60
               }
             ],
-            "connectorResultsReturned": 135,
+            "connectorResultsReturned": 248,
             "notes": "Connettore limitato a Firenze in questa esecuzione, massimo 10 risultati per query, nessun cursore. Ricerche web estese ai comuni consentiti. Lavanderia e Sodexo confermate tramite accesso diretto, già presenti. Bar Serragli duplicato per posizione. Gelatist esclusa per buona conoscenza inglese. Bambi nuova posizione verificata.",
             "verifiedUrls": [
               "https://it.indeed.com/viewjob?jk=0ac64043649672fc",
               "https://it.indeed.com/viewjob?jk=dcf167aa92ca5b3a",
               "https://it.indeed.com/viewjob?jk=c956a86d9f4956a5",
               "https://it.indeed.com/viewjob?jk=b4d0058751698226",
-              "https://it.indeed.com/viewjob?jk=ec6a0ab3ebcd348d"
+              "https://it.indeed.com/viewjob?jk=ec6a0ab3ebcd348d",
+              "https://it.indeed.com/viewjob?jk=073f5856dd071a60",
+              "https://it.indeed.com/viewjob?jk=14a9625ec5049a63"
             ],
-            "checkedAt": "2026-12-19T08:32:40.577Z"
+            "checkedAt": "2026-12-19T09:14:59.794Z"
           },
           "Adecco Italia": {
             "attempted": true,
@@ -12404,7 +12582,10 @@
             "verifiedUrls": [
               "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3"
             ],
-            "checkedAt": "2026-12-19T08:32:40.577Z"
+            "checkedAt": "2026-12-19T08:32:40.577Z",
+            "additionalQueries": [
+              "site:adecco.com (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+            ]
           },
           "Manpower Italia": {
             "attempted": true,
@@ -12428,7 +12609,10 @@
             "verifiedUrls": [
               "https://www.manpower.it/it/annuncio-lavoro/engineering/logistica/magazzinierea-addettoa-alla-preparazione-ordini/1074551"
             ],
-            "checkedAt": "2026-12-19T08:32:40.577Z"
+            "checkedAt": "2026-12-19T08:32:40.577Z",
+            "additionalQueries": [
+              "site:manpower.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+            ]
           },
           "Synergie Italia": {
             "attempted": true,
@@ -12452,7 +12636,10 @@
             "verifiedUrls": [
               "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-confezionamento-alimentare-368894"
             ],
-            "checkedAt": "2026-12-19T08:32:40.577Z"
+            "checkedAt": "2026-12-19T08:32:40.577Z",
+            "additionalQueries": [
+              "site:synergie-italia.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+            ]
           },
           "Openjobmetis": {
             "attempted": true,
@@ -12478,7 +12665,10 @@
             "verifiedUrls": [
               "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettaaddetto-assemblaggio-e-montaggio-manuale-144865"
             ],
-            "checkedAt": "2026-12-19T08:32:40.577Z"
+            "checkedAt": "2026-12-19T08:32:40.577Z",
+            "additionalQueries": [
+              "site:openjobmetis.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+            ]
           },
           "Michael Page Italia": {
             "attempted": true,
@@ -12498,7 +12688,8 @@
               "exhausted": false
             },
             "errors": [
-              "Scheda gioielli non accessibile in due tentativi web e HTTP 403 diretto."
+              "Scheda gioielli non accessibile in due tentativi web e HTTP 403 diretto.",
+              "Apertura scheda gioielli fallita tramite web. Nuovo tentativo diretto HTTP 403."
             ],
             "unavailable": true,
             "verifiedUrls": [],
@@ -12529,10 +12720,13 @@
             "verifiedUrls": [
               "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307462"
             ],
-            "checkedAt": "2026-12-19T08:32:40.577Z"
+            "checkedAt": "2026-12-19T08:32:40.577Z",
+            "additionalQueries": [
+              "site:lavoro.regione.toscana.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+            ]
           }
         },
-        "completedAt": "2026-12-19T08:32:40.577Z",
+        "completedAt": "2026-12-19T09:14:59.794Z",
         "portalsAttempted": 10,
         "portalsVerified": 9,
         "portalsUnavailable": 1,
@@ -12541,15 +12735,11 @@
         "activeJobs": 402,
         "actualStartedAt": "2026-12-19T08:29:57.325Z",
         "startDelaySeconds": 0,
-        "completionDelaySeconds": 160.577,
-        "notes": "Ricerca parziale. Tutte le parole chiave e i comuni inclusi nelle query web dei dieci portali. Schede individuali verificate su nove fonti. Michael Page non verificabile dopo tentativi ripetuti. Connettore Indeed limitato a Firenze e massimo dieci risultati per query, paginazione non esaurita. Preferenze, candidature e storico preservati.",
+        "completionDelaySeconds": 2699.794,
+        "notes": "Ricerca parziale. Tutte le parole chiave e i comuni inclusi nelle query web dei dieci portali. Schede individuali verificate su nove fonti. Michael Page non verificabile dopo tentativi ripetuti. Connettore Indeed limitato a Firenze e massimo dieci risultati per query, paginazione non esaurita. Preferenze, candidature e storico preservati. Recupero aggiuntivo Arezzo con tutte le 21 parole chiave e query sui comuni minori. Nessuna nuova offerta verificata nel recupero, totale dello slot conservato. Michael Page ancora HTTP 403.",
         "publication": {
-          "status": "verified",
-          "commitSha": "054f347d91f47f9ba3842760b18d386c33a0c787",
-          "blobSha": "dc3ccb2a6c1fe994429d548b326c3bff03cf863f",
-          "verifiedAt": "2026-12-19T08:33:55.229Z",
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
-          "method": "Exact Git blob SHA match on Pages and commit reread"
+          "status": "pending",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
         },
         "checkpoints": [
           {
@@ -13008,11 +13198,338 @@
           }
         ],
         "recovery": {
-          "status": "running",
+          "status": "partial",
           "scheduledFor": "2026-12-19T09:30:00+01:00",
           "startedAt": "2026-12-19T09:13:48.929Z",
-          "heartbeatAt": "2026-12-19T09:13:48.929Z",
-          "sourceResults": {}
+          "heartbeatAt": "2026-12-19T09:14:59.794Z",
+          "sourceResults": {
+            "Randstad Italia": {
+              "attempted": true,
+              "verified": false,
+              "queries": [
+                "site:randstad.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+              ],
+              "searchResultsReturned": 8,
+              "individualVerified": 0,
+              "pagination": {
+                "additionalPagesOpened": 0,
+                "exhausted": false
+              },
+              "notes": "Ricerca aggiuntiva comuni minori. Nessuna nuova scheda individuale verificata in questo recupero."
+            },
+            "Gi Group": {
+              "attempted": true,
+              "verified": false,
+              "queries": [
+                "site:gigroup.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+              ],
+              "searchResultsReturned": 8,
+              "individualVerified": 0,
+              "pagination": {
+                "additionalPagesOpened": 0,
+                "exhausted": false
+              },
+              "notes": "Ricerca aggiuntiva comuni minori. Nessuna nuova scheda individuale verificata in questo recupero."
+            },
+            "Adecco Italia": {
+              "attempted": true,
+              "verified": false,
+              "queries": [
+                "site:adecco.com (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+              ],
+              "searchResultsReturned": 0,
+              "individualVerified": 0,
+              "pagination": {
+                "additionalPagesOpened": 0,
+                "exhausted": false
+              },
+              "notes": "Ricerca aggiuntiva comuni minori. Nessuna nuova scheda individuale verificata in questo recupero."
+            },
+            "Manpower Italia": {
+              "attempted": true,
+              "verified": false,
+              "queries": [
+                "site:manpower.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+              ],
+              "searchResultsReturned": 8,
+              "individualVerified": 0,
+              "pagination": {
+                "additionalPagesOpened": 0,
+                "exhausted": false
+              },
+              "notes": "Ricerca aggiuntiva comuni minori. Nessuna nuova scheda individuale verificata in questo recupero."
+            },
+            "Synergie Italia": {
+              "attempted": true,
+              "verified": false,
+              "queries": [
+                "site:synergie-italia.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+              ],
+              "searchResultsReturned": 8,
+              "individualVerified": 0,
+              "pagination": {
+                "additionalPagesOpened": 0,
+                "exhausted": false
+              },
+              "notes": "Ricerca aggiuntiva comuni minori. Nessuna nuova scheda individuale verificata in questo recupero."
+            },
+            "Openjobmetis": {
+              "attempted": true,
+              "verified": false,
+              "queries": [
+                "site:openjobmetis.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+              ],
+              "searchResultsReturned": 0,
+              "individualVerified": 0,
+              "pagination": {
+                "additionalPagesOpened": 0,
+                "exhausted": false
+              },
+              "notes": "Ricerca aggiuntiva comuni minori. Nessuna nuova scheda individuale verificata in questo recupero."
+            },
+            "Lavoro per Te Toscana": {
+              "attempted": true,
+              "verified": false,
+              "queries": [
+                "site:lavoro.regione.toscana.it (\"mensa\" OR \"confezionamento\" OR \"magazzino\" OR \"vendita\" OR \"pulizie\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Laterina Pergine Valdarno\")"
+              ],
+              "searchResultsReturned": 0,
+              "individualVerified": 0,
+              "pagination": {
+                "additionalPagesOpened": 0,
+                "exhausted": false
+              },
+              "notes": "Ricerca aggiuntiva comuni minori. Nessuna nuova scheda individuale verificata in questo recupero."
+            },
+            "Indeed Italia": {
+              "attempted": true,
+              "verified": true,
+              "connectorQueries": [
+                {
+                  "query": "addetto vendita",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 34
+                },
+                {
+                  "query": "commessa",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 27
+                },
+                {
+                  "query": "cassiere",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 1,
+                  "totalAvailable": 1
+                },
+                {
+                  "query": "supermercato",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 22
+                },
+                {
+                  "query": "GDO",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 22
+                },
+                {
+                  "query": "alimentari",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 20
+                },
+                {
+                  "query": "surgelati",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 2,
+                  "totalAvailable": 2
+                },
+                {
+                  "query": "banco gastronomia",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 1,
+                  "totalAvailable": 2
+                },
+                {
+                  "query": "barista",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 5,
+                  "totalAvailable": 6
+                },
+                {
+                  "query": "banconista",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 12
+                },
+                {
+                  "query": "ristorazione",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 98
+                },
+                {
+                  "query": "addetto mensa",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0
+                },
+                {
+                  "query": "porzionamento pasti",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0
+                },
+                {
+                  "query": "distribuzione pasti",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 4,
+                  "totalAvailable": 8
+                },
+                {
+                  "query": "confezionamento",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 3,
+                  "totalAvailable": 4
+                },
+                {
+                  "query": "pelletteria",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0
+                },
+                {
+                  "query": "operaio produzione",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 24
+                },
+                {
+                  "query": "magazziniere",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 6,
+                  "totalAvailable": 10
+                },
+                {
+                  "query": "ricevimento merci",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 1,
+                  "totalAvailable": 1
+                },
+                {
+                  "query": "smistamento merci",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0
+                },
+                {
+                  "query": "servizi operativi",
+                  "location": "Arezzo",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 60
+                }
+              ],
+              "connectorResultsReturned": 113,
+              "individualVerified": 2,
+              "verifiedUrls": [
+                "https://it.indeed.com/viewjob?jk=073f5856dd071a60",
+                "https://it.indeed.com/viewjob?jk=14a9625ec5049a63"
+              ],
+              "pagination": {
+                "additionalPagesOpened": 0,
+                "exhausted": false
+              },
+              "notes": "Marconi servizi generali duplicato per posizione nonostante ID diverso, produzione già presente. Civitella e Foiano escluse. Massimo 10 risultati per query, nessun cursore."
+            },
+            "LinkedIn Jobs": {
+              "attempted": true,
+              "verified": true,
+              "queries": [
+                "site:linkedin.com/jobs/view (\"mensa\" OR \"confezionamento\" OR \"vendita\") (\"Bucine\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Laterina Pergine Valdarno\" OR \"Castelfranco Piandiscò\")"
+              ],
+              "individualVerified": 2,
+              "verifiedUrls": [
+                "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076",
+                "https://it.linkedin.com/jobs/view/addetto-a-al-magazzino-e-alle-consegne-at-cambielli-spa-4496201007"
+              ],
+              "notes": "Omnivolt e Cambielli già presenti. Cambielli richiede patente C.",
+              "pagination": {
+                "additionalPagesOpened": 0,
+                "exhausted": false
+              }
+            },
+            "Michael Page Italia": {
+              "attempted": true,
+              "verified": false,
+              "unavailable": true,
+              "queries": [
+                "site:michaelpage.it/job-detail (\"commesso\" OR \"sales assistant\" OR \"magazziniere\") (\"Firenze\" OR \"Arezzo\")"
+              ],
+              "individualVerified": 0,
+              "errors": [
+                "Apertura scheda gioielli fallita tramite web. Nuovo tentativo diretto HTTP 403."
+              ],
+              "pagination": {
+                "additionalPagesOpened": 0,
+                "exhausted": false
+              }
+            }
+          },
+          "completedAt": "2026-12-19T09:14:59.794Z",
+          "portalsAttempted": 10,
+          "portalsVerified": 2,
+          "portalsUnavailable": 1,
+          "requiredSourcesTotal": 10,
+          "requiredSourcesChecked": 2,
+          "newJobs": null,
+          "verifiedNewJobs": 0,
+          "activeJobs": 402,
+          "startDelaySeconds": 2628.929
         }
       }
     },
