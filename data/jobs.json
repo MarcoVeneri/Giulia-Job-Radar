@@ -13706,10 +13706,157 @@
         "status": "running",
         "scheduledFor": "2026-12-20T15:30:00+01:00",
         "startedAt": "2026-12-20T14:34:01.443Z",
-        "heartbeatAt": "2026-12-20T14:34:01.443Z",
+        "heartbeatAt": "2026-12-20T14:36:14.617Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
-        "sourceResults": [],
+        "sourceResults": [
+          {
+            "source": "Indeed Italia",
+            "status": "partial",
+            "connectorLocation": "Firenze",
+            "connectorQueries": [
+              {
+                "query": "addetto vendita",
+                "resultsShown": 10,
+                "totalAvailable": 115
+              },
+              {
+                "query": "commessa",
+                "resultsShown": 10,
+                "totalAvailable": 103
+              },
+              {
+                "query": "cassiere",
+                "resultsShown": 1,
+                "totalAvailable": 3
+              },
+              {
+                "query": "supermercato",
+                "resultsShown": 10,
+                "totalAvailable": 41
+              },
+              {
+                "query": "GDO",
+                "resultsShown": 10,
+                "totalAvailable": 41
+              },
+              {
+                "query": "alimentari",
+                "resultsShown": 10,
+                "totalAvailable": 58
+              },
+              {
+                "query": "surgelati",
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "banco gastronomia",
+                "resultsShown": 3,
+                "totalAvailable": 4
+              },
+              {
+                "query": "barista",
+                "resultsShown": 10,
+                "totalAvailable": 37
+              },
+              {
+                "query": "banconista",
+                "resultsShown": 10,
+                "totalAvailable": 38
+              },
+              {
+                "query": "ristorazione",
+                "resultsShown": 10,
+                "totalAvailable": 284
+              },
+              {
+                "query": "addetto mensa",
+                "resultsShown": 2,
+                "totalAvailable": 8
+              },
+              {
+                "query": "porzionamento pasti",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "distribuzione pasti",
+                "resultsShown": 5,
+                "totalAvailable": 16
+              },
+              {
+                "query": "confezionamento",
+                "resultsShown": 4,
+                "totalAvailable": 6
+              },
+              {
+                "query": "pelletteria",
+                "resultsShown": 6,
+                "totalAvailable": 10
+              },
+              {
+                "query": "operaio produzione",
+                "resultsShown": 7,
+                "totalAvailable": 15
+              },
+              {
+                "query": "magazziniere",
+                "resultsShown": 10,
+                "totalAvailable": 19
+              },
+              {
+                "query": "ricevimento merci",
+                "resultsShown": 3,
+                "totalAvailable": 3
+              },
+              {
+                "query": "smistamento merci",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "servizi operativi",
+                "resultsShown": 10,
+                "totalAvailable": 200
+              }
+            ],
+            "individualVerified": 2,
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=20b4983f065de4ab",
+              "https://it.indeed.com/viewjob?jk=35f5939e73afc3db"
+            ],
+            "limits": [
+              "Una città per esecuzione del connettore",
+              "Massimo 10 risultati per query, cursore assente"
+            ]
+          },
+          {
+            "source": "LinkedIn Jobs",
+            "status": "partial",
+            "queries": [
+              {
+                "q": "site:linkedin.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+              },
+              {
+                "q": "site:linkedin.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+              },
+              {
+                "q": "site:linkedin.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+              },
+              {
+                "q": "site:linkedin.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+              }
+            ],
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://it.linkedin.com/jobs/view/addetto-a-vendite-firenze-novoli-at-grandvision-italy-4483295314"
+            ],
+            "errors": [
+              "Spezierie Palazzo Vecchio: apertura web fallita e richiesta diretta HTTP404"
+            ]
+          }
+        ],
         "newJobs": null,
         "verifiedNewJobs": 0
       }
