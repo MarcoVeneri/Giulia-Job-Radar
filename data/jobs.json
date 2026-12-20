@@ -3,6 +3,106 @@
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
+      "id": "linkedin-monducci-firenze-4470937746",
+      "title": "Commessa / Addetta al banco – Panificio",
+      "company": "Panificio Monducci",
+      "location": "Firenze",
+      "category": "Vendita",
+      "score": 9,
+      "date": "",
+      "source": "LinkedIn",
+      "url": "https://it.linkedin.com/jobs/view/commessa-addetta-al-banco-panificio-at-panificio-monducci-4470937746",
+      "contract": "Part-time, durata non specificata",
+      "salary": "Non indicata",
+      "summary": "Vendita di pane e prodotti da forno, confezionamento, cassa, riordino e pulizia. Esperienza alimentare preferenziale, richieste competenze base di cassa e attenzione all’igiene.",
+      "checks": [
+        "Scheda individuale LinkedIn verificata il 20/12/2026",
+        "Sede Firenze città dichiarata nella descrizione",
+        "Data esatta di pubblicazione non disponibile. Prima osservazione registrata separatamente"
+      ],
+      "originalUrl": "https://it.linkedin.com/jobs/view/commessa-addetta-al-banco-panificio-at-panificio-monducci-4470937746",
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-20T08:34:08.064Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "gigroup-firenze-gastronomia-1422355",
+      "title": "Addetto/a reparto gastronomia",
+      "company": "Azienda GDO tramite Gi Group",
+      "location": "Firenze",
+      "category": "Vendita",
+      "score": 9,
+      "date": "2026-12-19",
+      "source": "Gi Group",
+      "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetto-a-gastronomia/1422355/",
+      "contract": "Part-time, tempo indeterminato in azienda secondo scheda",
+      "salary": "RAL indicata 23.241,12–23.400,16 €, da chiarire riproporzionamento part-time",
+      "summary": "Servizio al banco, rifornimento, lavorazione e confezionamento alimenti. Formazione e affiancamento previsti, turni su sei giorni con riposo infrasettimanale.",
+      "checks": [
+        "Scheda individuale verificata il 20/12/2026",
+        "Campo sede e luogo di lavoro indicano Firenze",
+        "Data ricavata dall’indicazione relativa di un giorno fa"
+      ],
+      "originalUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/firenze-addetto-a-gastronomia/1422355/",
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-20T08:34:08.064Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "manpower-1074348",
+      "title": "Addetto/a vendita – part-time 26 ore",
+      "company": "Azienda benessere del sonno tramite Manpower",
+      "location": "Firenze",
+      "category": "Vendita",
+      "score": 7,
+      "date": "2026-12-14",
+      "source": "Manpower",
+      "url": "https://www.manpower.it/it/annuncio-lavoro/consumer-products/sales/addettoa-vendita/1074348",
+      "contract": "Tempo determinato 3+3+6 mesi, finalizzato a stabilizzazione",
+      "salary": "16.551 € lordi annui per 26 ore, CCNL Commercio livello 4",
+      "summary": "Accoglienza clienti e vendita consulenziale. Formazione iniziale di quattro settimane, lavoro anche nei weekend. Richiesta dimestichezza informatica da verificare. Descrizione specifica 26 ore, intestazione riporta tempo pieno.",
+      "checks": [
+        "Scheda individuale verificata il 20/12/2026",
+        "Sede Firenze, zona sud",
+        "Orario ricavato dalla descrizione dettagliata"
+      ],
+      "originalUrl": "https://www.manpower.it/it/annuncio-lavoro/consumer-products/sales/addettoa-vendita/1074348",
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-20T08:34:08.064Z",
+      "firstSeenRun": "09:30"
+    },
+    {
+      "id": "synergie-368085",
+      "title": "Addetto/a vendite – igiene casa e persona",
+      "company": "Azienda retail tramite Synergie",
+      "location": "Firenze",
+      "category": "Vendita",
+      "score": 8,
+      "date": "2026-12-02",
+      "source": "Synergie",
+      "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendite-368085",
+      "contract": "Tempo determinato 3 mesi prorogabile, full-time",
+      "salary": "1.660 € lordi mensili",
+      "summary": "Assistenza clienti, cassa, scaffali e sistemazione merci. Richiesto almeno un anno recente in vendita, cassa o scaffalatura. Lunedì–sabato nella fascia 08:30–20:00, anche turni spezzati.",
+      "checks": [
+        "Scheda individuale verificata il 20/12/2026",
+        "Sede Firenze CAP 50127",
+        "Esperienza richiesta da confrontare con il CV"
+      ],
+      "originalUrl": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-vendite-368085",
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-20T08:34:08.064Z",
+      "firstSeenRun": "09:30"
+    },
+    {
       "id": "indeed-ec6a0ab3ebcd348d",
       "title": "Banconista – gastronomia",
       "company": "Bambi Trippa e Lampredotto / Trapani&Co Srl",
@@ -12099,12 +12199,12 @@
     "date": "2026-12-20",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-20T09:30:00+01:00",
         "startedAt": "2026-12-20T08:30:27.875Z",
-        "heartbeatAt": "2026-12-20T08:32:02.115Z",
+        "heartbeatAt": "2026-12-20T08:34:08.064Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 7,
+        "requiredSourcesChecked": 9,
         "sourceResults": {
           "LinkedIn Jobs": {
             "attempted": true,
@@ -12117,9 +12217,10 @@
               "site:linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 47,
-            "individualVerified": 1,
+            "individualVerified": 2,
             "verifiedUrls": [
-              "https://it.linkedin.com/jobs/view/commessa-addetta-al-banco-panificio-at-panificio-monducci-4470937746"
+              "https://it.linkedin.com/jobs/view/commessa-addetta-al-banco-panificio-at-panificio-monducci-4470937746",
+              "https://it.linkedin.com/jobs/view/addetta-addetto-vendite-at-metro-italia-4475231479"
             ],
             "coverageComplete": false,
             "pagination": {
@@ -12127,9 +12228,12 @@
               "exhausted": false
             },
             "errors": [
-              "METRO 4475231479 non accessibile, retry in corso."
+              "METRO non accessibile via web in due tentativi, recuperata via HTTP diretto.",
+              "Rilettura HTTP Monducci per data pubblicazione restituisce 429. Scheda completa letta via web, data esatta non disponibile."
             ],
-            "checkedAt": "2026-12-20T08:32:01.362Z"
+            "checkedAt": "2026-12-20T08:34:08.064Z",
+            "notes": "METRO duplicato per posizione già presente. Monducci nuova posizione, data esatta di pubblicazione non esposta.",
+            "unavailable": false
           },
           "Randstad Italia": {
             "attempted": true,
@@ -12148,11 +12252,14 @@
             ],
             "coverageComplete": false,
             "pagination": {
-              "additionalPagesOpened": 0,
+              "additionalPagesOpened": 1,
               "exhausted": false
             },
-            "errors": [],
-            "checkedAt": "2026-12-20T08:32:01.362Z"
+            "errors": [
+              "Operaio alimentare Castelfranco Piandiscò bf17153c non accessibile via web, retry HTTP 410 Gone. Non inserito."
+            ],
+            "checkedAt": "2026-12-20T08:34:08.064Z",
+            "unavailable": false
           },
           "Gi Group": {
             "attempted": true,
@@ -12175,7 +12282,8 @@
               "exhausted": false
             },
             "errors": [],
-            "checkedAt": "2026-12-20T08:32:01.362Z"
+            "checkedAt": "2026-12-20T08:34:08.064Z",
+            "unavailable": false
           },
           "Indeed Italia": {
             "attempted": true,
@@ -12201,7 +12309,7 @@
             "errors": [
               "Due short link non accessibili via web, recuperati direttamente."
             ],
-            "checkedAt": "2026-12-20T08:32:01.362Z",
+            "checkedAt": "2026-12-20T08:34:08.064Z",
             "connectorQueries": [
               {
                 "query": "addetto vendita",
@@ -12373,7 +12481,8 @@
               }
             ],
             "connectorResultsReturned": 70,
-            "notes": "Connettore limitato a un comune per richiesta, Montevarchi. Massimo 10 risultati per query, cursore non disponibile. Ricerche web estese a tutti i comuni consentiti. Due short link recuperati via HTTP diretto dopo errore web."
+            "notes": "Connettore limitato a un comune per richiesta, Montevarchi. Massimo 10 risultati per query, cursore non disponibile. Ricerche web estese a tutti i comuni consentiti. Due short link recuperati via HTTP diretto dopo errore web.",
+            "unavailable": false
           },
           "Adecco Italia": {
             "attempted": true,
@@ -12386,9 +12495,10 @@
               "site:adecco.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 21,
-            "individualVerified": 1,
+            "individualVerified": 2,
             "verifiedUrls": [
-              "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-con-muletto_-levanella-montevarchi-arezzo/22008f8a-42b9-4b6d-be9e-c612e4a89b60"
+              "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-con-muletto_-levanella-montevarchi-arezzo/22008f8a-42b9-4b6d-be9e-c612e4a89b60",
+              "https://www.adecco.com/it-it/cerca-lavoro/operai-e-di-produzione-e-magazzino-settore-moda_-montevarchi-montevarchi-arezzo/1519-970"
             ],
             "coverageComplete": false,
             "pagination": {
@@ -12396,7 +12506,9 @@
               "exhausted": false
             },
             "errors": [],
-            "checkedAt": "2026-12-20T08:32:01.362Z"
+            "checkedAt": "2026-12-20T08:34:08.064Z",
+            "notes": "Magazzino Levanella potenzialmente sovrapposto a posizione Adecco 1519-970 già presente, mantenuto tra i candidati da distinguere.",
+            "unavailable": false
           },
           "Manpower Italia": {
             "attempted": true,
@@ -12419,7 +12531,8 @@
               "exhausted": false
             },
             "errors": [],
-            "checkedAt": "2026-12-20T08:32:01.362Z"
+            "checkedAt": "2026-12-20T08:34:08.064Z",
+            "unavailable": false
           },
           "Synergie Italia": {
             "attempted": true,
@@ -12442,12 +12555,13 @@
               "exhausted": false
             },
             "errors": [],
-            "checkedAt": "2026-12-20T08:32:01.362Z"
+            "checkedAt": "2026-12-20T08:34:08.064Z",
+            "unavailable": false
           },
           "Openjobmetis": {
             "attempted": true,
-            "verified": false,
-            "status": "running",
+            "verified": true,
+            "status": "partial",
             "queries": [
               "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
               "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
@@ -12455,19 +12569,24 @@
               "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 27,
-            "individualVerified": 0,
-            "verifiedUrls": [],
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://investitori.openjobmetis.it/it/candidati/offerte-di-lavoro/addettaaddetto-assemblaggio-e-montaggio-manuale-144865"
+            ],
             "coverageComplete": false,
             "pagination": {
               "additionalPagesOpened": 0,
               "exhausted": false
             },
-            "errors": []
+            "errors": [],
+            "checkedAt": "2026-12-20T08:34:08.064Z",
+            "notes": "Scheda individuale ufficiale verificata, posizione già presente.",
+            "unavailable": false
           },
           "Michael Page Italia": {
             "attempted": true,
             "verified": false,
-            "status": "running",
+            "status": "unavailable",
             "queries": [
               "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
               "site:michaelpage.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
@@ -12482,12 +12601,20 @@
               "additionalPagesOpened": 0,
               "exhausted": false
             },
-            "errors": []
+            "errors": [
+              "Scheda sales-assistant-firenze-settore-gioielli non accessibile via web. Retry HTTP diretto restituisce 403 Forbidden."
+            ],
+            "unavailable": true,
+            "checkedAt": "2026-12-20T08:34:08.064Z",
+            "additionalQueries": [
+              "site:michaelpage.it/job-detail \"Firenze\" \"sales assistant\""
+            ],
+            "notes": "Risultati indicizzati disponibili, nessuna scheda individuale verificata."
           },
           "Lavoro per Te Toscana": {
             "attempted": true,
-            "verified": false,
-            "status": "running",
+            "verified": true,
+            "status": "partial",
             "queries": [
               "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
               "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
@@ -12495,18 +12622,37 @@
               "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
             ],
             "searchResultsReturned": 9,
-            "individualVerified": 0,
-            "verifiedUrls": [],
+            "individualVerified": 1,
+            "verifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307459"
+            ],
             "coverageComplete": false,
             "pagination": {
               "additionalPagesOpened": 0,
               "exhausted": false
             },
-            "errors": []
+            "errors": [
+              "AR306008 restituisce indice senza scheda, non conteggiato."
+            ],
+            "checkedAt": "2026-12-20T08:34:08.064Z",
+            "notes": "FI307459 verificata via accesso diretto. Esclusa per esperienza specialistica recente di 2/3 anni in scarnitura.",
+            "unavailable": false
           }
         },
-        "newJobs": null,
-        "verifiedNewJobs": 0
+        "newJobs": 4,
+        "verifiedNewJobs": 4,
+        "completedAt": "2026-12-20T08:34:08.064Z",
+        "actualTime": "2026-12-20T08:34:08.064Z",
+        "startDelaySeconds": 28,
+        "completionDelaySeconds": 248,
+        "portalsAttempted": 10,
+        "portalsVerified": 9,
+        "portalsUnavailable": 1,
+        "activeJobs": 406,
+        "notes": "40 ricerche web per famiglie su 10 fonti, 21 query Indeed su Montevarchi. Copertura parziale per Michael Page 403, paginazione non esaurita e connettore limitato a un comune. Deduplica ID, URL e posizione. Nessuna disattivazione. Storico e dati utente preservati.",
+        "publication": {
+          "status": "pending"
+        }
       }
     },
     "history": {
