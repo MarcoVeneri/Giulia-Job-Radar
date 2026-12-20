@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:07:20.777929+01:00",
+  "generatedAt": "2026-12-20T08:35:22.532Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -12202,7 +12202,7 @@
         "status": "partial",
         "scheduledFor": "2026-12-20T09:30:00+01:00",
         "startedAt": "2026-12-20T08:30:27.875Z",
-        "heartbeatAt": "2026-12-20T08:34:08.064Z",
+        "heartbeatAt": "2026-12-20T08:35:22.532Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 9,
         "sourceResults": {
@@ -12641,17 +12641,22 @@
         },
         "newJobs": 4,
         "verifiedNewJobs": 4,
-        "completedAt": "2026-12-20T08:34:08.064Z",
+        "completedAt": "2026-12-20T08:35:22.532Z",
         "actualTime": "2026-12-20T08:34:08.064Z",
         "startDelaySeconds": 28,
-        "completionDelaySeconds": 248,
+        "completionDelaySeconds": 323,
         "portalsAttempted": 10,
         "portalsVerified": 9,
         "portalsUnavailable": 1,
         "activeJobs": 406,
         "notes": "40 ricerche web per famiglie su 10 fonti, 21 query Indeed su Montevarchi. Copertura parziale per Michael Page 403, paginazione non esaurita e connettore limitato a un comune. Deduplica ID, URL e posizione. Nessuna disattivazione. Storico e dati utente preservati.",
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "commitSha": "862ed5e35ef2030d9bde0b3b6ea638adaf4e6e7a",
+          "blobSha": "de1dc0bfdded43513c12c963873fdbda89e904be",
+          "verifiedAt": "2026-12-20T08:35:22.532Z",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Rilettura del commit e confronto esatto del blob JSON distribuito su Pages"
         }
       }
     },
