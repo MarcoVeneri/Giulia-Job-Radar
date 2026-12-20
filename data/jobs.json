@@ -13701,6 +13701,17 @@
           "activeJobs": 406,
           "notes": "Recuperata copertura Indeed di Figline e Incisa Valdarno con tutte le 21 parole chiave. Ricerche aggiuntive per i comuni minori sulle altre fonti. Nessuna nuova posizione da aggiungere. Copertura e paginazione ancora incomplete."
         }
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-20T15:30:00+01:00",
+        "startedAt": "2026-12-20T14:34:01.443Z",
+        "heartbeatAt": "2026-12-20T14:34:01.443Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "sourceResults": [],
+        "newJobs": null,
+        "verifiedNewJobs": 0
       }
     },
     "history": {
