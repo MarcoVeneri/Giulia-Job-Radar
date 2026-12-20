@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:35:22.532Z",
+  "generatedAt": "2026-12-20T14:39:15.146Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -12983,15 +12983,24 @@
         "activeJobs": 406,
         "notes": "40 ricerche web per famiglie su 10 fonti, 21 query Indeed su Montevarchi. Copertura parziale per Michael Page 403, paginazione non esaurita e connettore limitato a un comune. Deduplica ID, URL e posizione. Nessuna disattivazione. Storico e dati utente preservati.",
         "publication": {
-          "status": "pending",
+          "status": "verified",
+          "commitSha": "31a5d42fe9556a2d177c5a14a5bca60ff06da861",
+          "blobSha": "a70be8fea7ec42834568157ab33ebeed396c2b2e",
+          "verifiedAt": "2026-12-20T14:39:15.146Z",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Rilettura del commit e confronto esatto del blob JSON distribuito su Pages",
           "previous": {
-            "status": "verified",
-            "commitSha": "862ed5e35ef2030d9bde0b3b6ea638adaf4e6e7a",
-            "blobSha": "de1dc0bfdded43513c12c963873fdbda89e904be",
-            "verifiedAt": "2026-12-20T08:35:22.532Z",
-            "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
-            "method": "Rilettura del commit e confronto esatto del blob JSON distribuito su Pages"
-          }
+            "status": "pending",
+            "previous": {
+              "status": "verified",
+              "commitSha": "862ed5e35ef2030d9bde0b3b6ea638adaf4e6e7a",
+              "blobSha": "de1dc0bfdded43513c12c963873fdbda89e904be",
+              "verifiedAt": "2026-12-20T08:35:22.532Z",
+              "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+              "method": "Rilettura del commit e confronto esatto del blob JSON distribuito su Pages"
+            }
+          },
+          "note": "Verificata nella pubblicazione successiva delle 15:30 che conserva gli esiti e i dati mattutini."
         },
         "checkpoints": [
           {
@@ -14280,7 +14289,12 @@
           "Conservati integralmente storico, preferenze, candidature e checkpoint. Audit mattutino con pubblicazione pending conservato, dati inclusi nella nuova pubblicazione."
         ],
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "commitSha": "31a5d42fe9556a2d177c5a14a5bca60ff06da861",
+          "blobSha": "a70be8fea7ec42834568157ab33ebeed396c2b2e",
+          "verifiedAt": "2026-12-20T14:39:15.146Z",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Rilettura del commit e confronto esatto del blob JSON distribuito su Pages"
         }
       }
     },
