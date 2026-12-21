@@ -13728,10 +13728,221 @@
         "status": "running",
         "scheduledFor": "2026-12-21T15:30:00+01:00",
         "startedAt": "2026-12-21T14:27:33.373Z",
-        "heartbeatAt": "2026-12-21T14:27:33.373Z",
+        "heartbeatAt": "2026-12-21T14:28:51.214Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
-        "sourceResults": []
+        "sourceResults": [],
+        "checkpoints": {
+          "indeed": {
+            "completedAt": "2026-12-21T14:28:51.214Z",
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 14,
+                "paginationComplete": false
+              },
+              {
+                "query": "commessa",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 5,
+                "totalAvailable": 7,
+                "paginationComplete": false
+              },
+              {
+                "query": "cassiere",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "paginationComplete": true
+              },
+              {
+                "query": "supermercato",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 5,
+                "totalAvailable": 8,
+                "paginationComplete": false
+              },
+              {
+                "query": "GDO",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 5,
+                "totalAvailable": 8,
+                "paginationComplete": false
+              },
+              {
+                "query": "alimentari",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 7,
+                "totalAvailable": 13,
+                "paginationComplete": false
+              },
+              {
+                "query": "surgelati",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1,
+                "paginationComplete": true
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1,
+                "paginationComplete": true
+              },
+              {
+                "query": "barista",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 4,
+                "totalAvailable": 4,
+                "paginationComplete": true
+              },
+              {
+                "query": "banconista",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 4,
+                "totalAvailable": 5,
+                "paginationComplete": false
+              },
+              {
+                "query": "ristorazione",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 76,
+                "paginationComplete": false
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "paginationComplete": true
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "paginationComplete": true
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 3,
+                "paginationComplete": false
+              },
+              {
+                "query": "confezionamento",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 2,
+                "totalAvailable": 2,
+                "paginationComplete": true
+              },
+              {
+                "query": "pelletteria",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "paginationComplete": true
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 4,
+                "totalAvailable": 7,
+                "paginationComplete": false
+              },
+              {
+                "query": "magazziniere",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 5,
+                "paginationComplete": false
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1,
+                "paginationComplete": true
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "paginationComplete": true
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Montevarchi",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 39,
+                "paginationComplete": false
+              }
+            ],
+            "resultsReturned": 71,
+            "uniquePositionsReviewed": 45,
+            "individualCardsVerified": 2,
+            "verifiedNewJobs": 0
+          },
+          "linkedin": {
+            "completedAt": "2026-12-21T14:28:51.214Z",
+            "individualCardsVerified": 1,
+            "verifiedNewJobs": 0,
+            "errors": [
+              "Scheda AxL non accessibile, HTTP 429; ritentativo in corso"
+            ],
+            "verifiedUrls": [
+              "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076"
+            ]
+          }
+        }
       }
     },
     "history": {
