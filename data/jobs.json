@@ -12376,10 +12376,10 @@
     "date": "2026-12-21",
     "runs": {
       "09:30": {
-        "status": "partial",
+        "status": "running",
         "scheduledFor": "2026-12-21T09:30:00+01:00",
         "startedAt": "2026-12-21T08:30:28.375Z",
-        "heartbeatAt": "2026-12-21T08:33:52.097Z",
+        "heartbeatAt": "2026-12-21T09:15:01.131Z",
         "sourceResults": [
           {
             "source": "LinkedIn Jobs",
@@ -13200,6 +13200,15 @@
           "10 portali tentati, 9 con schede individuali verificate, Michael Page indisponibile dopo due tentativi.",
           "Copertura parziale: paginazione non esaurita; connettore Indeed limitato a 21 query Arezzo, ricerche web su tutti i comuni consentiti.",
           "Tre nuove offerte verificate ad Arezzo; nessuna disattivazione senza prova di chiusura."
+        ],
+        "recoveryAttempts": [
+          {
+            "status": "running",
+            "scheduledFor": "2026-12-21T09:30:00+01:00",
+            "startedAt": "2026-12-21T09:15:01.131Z",
+            "heartbeatAt": "2026-12-21T09:15:01.131Z",
+            "sourceResults": []
+          }
         ]
       }
     },
