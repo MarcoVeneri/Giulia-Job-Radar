@@ -3,6 +3,81 @@
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
+      "id": "indeed-c0f6332eb0e13e2b",
+      "title": "Commessa",
+      "company": "Non solo sigarette",
+      "location": "Arezzo",
+      "category": "Vendita",
+      "score": 8,
+      "date": "2026-12-19",
+      "source": "Indeed Italia",
+      "url": "https://to.indeed.com/aa2g66rmbhln",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=c0f6332eb0e13e2b",
+      "contract": "Tempo indeterminato",
+      "salary": "1.200–1.400 €/mese",
+      "summary": "Vendita in tabaccheria ad Arezzo. Richieste collaborazione, educazione e disponibilità.",
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-21T08:33:31.327Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale Indeed verificata il 21/12/2026",
+        "Sede Arezzo città confermata"
+      ]
+    },
+    {
+      "id": "indeed-22e182d41eb17ad9",
+      "title": "Sales Assistant Arcaplanet - Arezzo - Part time 24h",
+      "company": "Arcaplanet",
+      "location": "Arezzo",
+      "category": "Vendita",
+      "score": 9,
+      "date": "2026-12-16",
+      "source": "Indeed Italia",
+      "url": "https://to.indeed.com/aaxzds8bmzfh",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=22e182d41eb17ad9",
+      "contract": "Tempo determinato, part-time 24 ore",
+      "salary": "CCNL DMO, 5° livello",
+      "summary": "Assistenza clienti, cassa, rifornimento scaffali e magazzino. Formazione prevista, lavoro su turni e festivi.",
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-21T08:33:31.327Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale Indeed verificata il 21/12/2026",
+        "Sede Arezzo città confermata",
+        "Esperienza di vendita e inglese preferenziali"
+      ]
+    },
+    {
+      "id": "indeed-d4ab8fa704562ccd",
+      "title": "OPERAIO/A DI PRODUZIONE - Settore Elettrotecnico",
+      "company": "Synergie",
+      "location": "Arezzo",
+      "category": "Produzione",
+      "score": 7,
+      "date": "2026-12-14",
+      "source": "Indeed Italia",
+      "url": "https://to.indeed.com/aacy7vdlpmfc",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=d4ab8fa704562ccd",
+      "contract": "Somministrazione full-time, prospettiva di stabilizzazione",
+      "salary": "1.905,04 € lordi/mese",
+      "summary": "Assemblaggio, cablaggio e collaudo di componenti. Richiesta esperienza anche breve in produzione. Turni 06–13 o 13–20 e sabato saltuario.",
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-21T08:33:31.327Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale Indeed verificata il 21/12/2026",
+        "Sede Arezzo città confermata",
+        "Diploma tecnico preferenziale",
+        "Esperienza produttiva richiesta da verificare con Giulia"
+      ]
+    },
+    {
       "id": "linkedin-grandvision-firenze-4483295314",
       "title": "Addetto/a vendite – Firenze Novoli",
       "company": "GrandVision Italy",
@@ -12301,10 +12376,10 @@
     "date": "2026-12-21",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-21T09:30:00+01:00",
         "startedAt": "2026-12-21T08:30:28.375Z",
-        "heartbeatAt": "2026-12-21T08:33:31.327Z",
+        "heartbeatAt": "2026-12-21T08:33:52.097Z",
         "sourceResults": [
           {
             "source": "LinkedIn Jobs",
@@ -13104,7 +13179,23 @@
               "notes": "GrandVision Novoli part-time: stessa posizione già presente, conservata senza duplicazione."
             }
           }
-        }
+        },
+        "completedAt": "2026-12-21T08:33:52.097Z",
+        "actualStartedAt": "2026-12-21T08:30:28.375Z",
+        "delaySeconds": 28.375,
+        "newJobs": 3,
+        "verifiedNewJobs": 3,
+        "activeJobs": 413,
+        "publication": {
+          "status": "pending",
+          "repository": "MarcoVeneri/Giulia-Job-Radar",
+          "branch": "main"
+        },
+        "notes": [
+          "10 portali tentati, 9 con schede individuali verificate, Michael Page indisponibile dopo due tentativi.",
+          "Copertura parziale: paginazione non esaurita; connettore Indeed limitato a 21 query Arezzo, ricerche web su tutti i comuni consentiti.",
+          "Tre nuove offerte verificate ad Arezzo; nessuna disattivazione senza prova di chiusura."
+        ]
       }
     },
     "history": {
