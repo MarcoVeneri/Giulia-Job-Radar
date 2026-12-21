@@ -13725,10 +13725,10 @@
         ]
       },
       "15:30": {
-        "status": "partial",
+        "status": "running",
         "scheduledFor": "2026-12-21T15:30:00+01:00",
         "startedAt": "2026-12-21T14:27:33.373Z",
-        "heartbeatAt": "2026-12-21T14:29:39.439Z",
+        "heartbeatAt": "2026-12-21T15:14:02.068Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 9,
         "sourceResults": [
@@ -14754,7 +14754,17 @@
           "blobSha": "8ddc24725e6376402dbdf9663e3d97121e621d7d",
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
           "pagesExactMatch": true
-        }
+        },
+        "recoveryAttempts": [
+          {
+            "id": "2026-12-21T15:14:02.068Z",
+            "status": "running",
+            "scheduledFor": "2026-12-21T15:30:00+01:00",
+            "startedAt": "2026-12-21T15:14:02.068Z",
+            "heartbeatAt": "2026-12-21T15:14:02.068Z",
+            "baseBlobSha": "761e1fc3a4d52c30f793b994bf788a705b5d210c"
+          }
+        ]
       }
     },
     "history": {
