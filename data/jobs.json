@@ -3,6 +3,31 @@
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
+      "id": "indeed-d895236225c8a502",
+      "title": "Addetto/a vendite – part-time 24 ore",
+      "company": "Champion EMEA",
+      "location": "Firenze",
+      "category": "Vendita",
+      "score": 8,
+      "date": "2026-11-04",
+      "source": "Indeed Italia",
+      "url": "https://to.indeed.com/aa4zrkphgpqf",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=d895236225c8a502",
+      "contract": "Part-time 24 ore; durata non specificata",
+      "salary": "RAL 23.000–25.000 € su base full-time, da riproporzionare",
+      "summary": "Assistenza clienti, riassortimento e allestimento nel negozio di via Por Santa Maria 52. Formazione sul lavoro e bonus mensili sugli obiettivi del negozio.",
+      "checks": [
+        "Scheda individuale Indeed verificata il 21/12/2026",
+        "Indirizzo Firenze città confermato",
+        "Nessun requisito linguistico esplicito nella scheda"
+      ],
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-21T09:16:31.489Z",
+      "firstSeenRun": "09:30"
+    },
+    {
       "id": "indeed-c0f6332eb0e13e2b",
       "title": "Commessa",
       "company": "Non solo sigarette",
@@ -12376,10 +12401,10 @@
     "date": "2026-12-21",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-21T09:30:00+01:00",
         "startedAt": "2026-12-21T08:30:28.375Z",
-        "heartbeatAt": "2026-12-21T09:15:01.131Z",
+        "heartbeatAt": "2026-12-21T09:16:31.489Z",
         "sourceResults": [
           {
             "source": "LinkedIn Jobs",
@@ -13178,36 +13203,514 @@
               "newJobs": 0,
               "notes": "GrandVision Novoli part-time: stessa posizione già presente, conservata senza duplicazione."
             }
+          },
+          "indeedRecovery": {
+            "completedAt": "2026-12-21T09:16:31.489Z",
+            "sourceResult": {
+              "source": "Indeed Italia",
+              "status": "partial",
+              "verified": true,
+              "connectorQueries": [
+                {
+                  "query": "addetto vendita",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 114,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "commessa",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 101,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "cassiere",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 2,
+                  "totalAvailable": 4,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "supermercato",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 41,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "GDO",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 41,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "alimentari",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 57,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "surgelati",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 1,
+                  "totalAvailable": 1,
+                  "paginationComplete": true
+                },
+                {
+                  "query": "banco gastronomia",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 3,
+                  "totalAvailable": 4,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "barista",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 36,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "banconista",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 37,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "ristorazione",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 281,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "addetto mensa",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 2,
+                  "totalAvailable": 8,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "porzionamento pasti",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0,
+                  "paginationComplete": true
+                },
+                {
+                  "query": "distribuzione pasti",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 5,
+                  "totalAvailable": 14,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "confezionamento",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 2,
+                  "totalAvailable": 6,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "pelletteria",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 8,
+                  "totalAvailable": 10,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "operaio produzione",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 8,
+                  "totalAvailable": 15,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "magazziniere",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 19,
+                  "paginationComplete": false
+                },
+                {
+                  "query": "ricevimento merci",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 3,
+                  "totalAvailable": 3,
+                  "paginationComplete": true
+                },
+                {
+                  "query": "smistamento merci",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0,
+                  "paginationComplete": true
+                },
+                {
+                  "query": "servizi operativi",
+                  "location": "Firenze",
+                  "country": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 198,
+                  "paginationComplete": false
+                }
+              ],
+              "resultsReturned": 134,
+              "uniquePositionsReviewed": 87,
+              "individualCardsVerified": 2,
+              "verifiedUrls": [
+                "https://it.indeed.com/viewjob?jk=d895236225c8a502",
+                "https://it.indeed.com/viewjob?jk=c956a86d9f4956a5"
+              ],
+              "newJobs": 1,
+              "paginationComplete": false,
+              "limits": [
+                "Connettore una città per richiesta: recupero Firenze; massimo 10 risultati per query, cursore non esposto."
+              ],
+              "notes": "Caffè de Serragli già presente, mantenuto senza duplicazione. Escluse sedi fuori area, inglese superiore ad A1 e requisiti specialistici."
+            }
+          },
+          "linkedinRecovery": {
+            "completedAt": "2026-12-21T09:16:31.489Z",
+            "sourceResult": {
+              "source": "LinkedIn Jobs",
+              "status": "partial",
+              "verified": true,
+              "query": "site:linkedin.com/jobs/view (Reggello OR Montevarchi OR \"San Giovanni Valdarno\") (mensa OR confezionamento OR magazzino)",
+              "individualCardsVerified": 1,
+              "verifiedUrls": [
+                "https://it.linkedin.com/jobs/view/addetto-a-al-rifornimento-banchi-e-scaffali-part-time-24h-at-obi-italia-4500420255"
+              ],
+              "newJobs": 0,
+              "paginationComplete": false,
+              "notes": "OBI Montevarchi rifornimento scaffali già presente."
+            }
           }
         },
-        "completedAt": "2026-12-21T08:33:52.097Z",
+        "completedAt": "2026-12-21T09:16:31.489Z",
         "actualStartedAt": "2026-12-21T08:30:28.375Z",
         "delaySeconds": 28.375,
-        "newJobs": 3,
-        "verifiedNewJobs": 3,
-        "activeJobs": 413,
+        "newJobs": 4,
+        "verifiedNewJobs": 4,
+        "activeJobs": 414,
         "publication": {
-          "status": "verified",
-          "repository": "MarcoVeneri/Giulia-Job-Radar",
-          "branch": "main",
-          "verifiedAt": "2026-12-21T08:35:03.759Z",
-          "commit": "b4b56ae6011dfd4a97732779fa80277eab5022c1",
-          "blobSha": "a46c949db424ce7223e7bc6e4eed7046f4cb4d14",
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
-          "pagesExactMatch": true
+          "status": "pending"
         },
         "notes": [
           "10 portali tentati, 9 con schede individuali verificate, Michael Page indisponibile dopo due tentativi.",
           "Copertura parziale: paginazione non esaurita; connettore Indeed limitato a 21 query Arezzo, ricerche web su tutti i comuni consentiti.",
-          "Tre nuove offerte verificate ad Arezzo; nessuna disattivazione senza prova di chiusura."
+          "Tre nuove offerte verificate ad Arezzo; nessuna disattivazione senza prova di chiusura.",
+          "Recupero successivo: 21 query Indeed Firenze, 134 risultati restituiti, 87 posizioni distinte; una nuova offerta verificata. Michael Page ancora 403."
         ],
         "recoveryAttempts": [
           {
-            "status": "running",
+            "status": "partial",
             "scheduledFor": "2026-12-21T09:30:00+01:00",
             "startedAt": "2026-12-21T09:15:01.131Z",
-            "heartbeatAt": "2026-12-21T09:15:01.131Z",
-            "sourceResults": []
+            "heartbeatAt": "2026-12-21T09:16:31.489Z",
+            "sourceResults": [
+              {
+                "source": "Indeed Italia",
+                "status": "partial",
+                "verified": true,
+                "connectorQueries": [
+                  {
+                    "query": "addetto vendita",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 114,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "commessa",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 101,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "cassiere",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 2,
+                    "totalAvailable": 4,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "supermercato",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 41,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "GDO",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 41,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "alimentari",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 57,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "surgelati",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 1,
+                    "totalAvailable": 1,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "banco gastronomia",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 3,
+                    "totalAvailable": 4,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "barista",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 36,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "banconista",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 37,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "ristorazione",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 281,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "addetto mensa",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 2,
+                    "totalAvailable": 8,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "porzionamento pasti",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "distribuzione pasti",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 5,
+                    "totalAvailable": 14,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "confezionamento",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 2,
+                    "totalAvailable": 6,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "pelletteria",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 8,
+                    "totalAvailable": 10,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "operaio produzione",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 8,
+                    "totalAvailable": 15,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "magazziniere",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 19,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "ricevimento merci",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 3,
+                    "totalAvailable": 3,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "smistamento merci",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "servizi operativi",
+                    "location": "Firenze",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 198,
+                    "paginationComplete": false
+                  }
+                ],
+                "resultsReturned": 134,
+                "uniquePositionsReviewed": 87,
+                "individualCardsVerified": 2,
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=d895236225c8a502",
+                  "https://it.indeed.com/viewjob?jk=c956a86d9f4956a5"
+                ],
+                "newJobs": 1,
+                "paginationComplete": false,
+                "limits": [
+                  "Connettore una città per richiesta: recupero Firenze; massimo 10 risultati per query, cursore non esposto."
+                ],
+                "notes": "Caffè de Serragli già presente, mantenuto senza duplicazione. Escluse sedi fuori area, inglese superiore ad A1 e requisiti specialistici."
+              },
+              {
+                "source": "LinkedIn Jobs",
+                "status": "partial",
+                "verified": true,
+                "query": "site:linkedin.com/jobs/view (Reggello OR Montevarchi OR \"San Giovanni Valdarno\") (mensa OR confezionamento OR magazzino)",
+                "individualCardsVerified": 1,
+                "verifiedUrls": [
+                  "https://it.linkedin.com/jobs/view/addetto-a-al-rifornimento-banchi-e-scaffali-part-time-24h-at-obi-italia-4500420255"
+                ],
+                "newJobs": 0,
+                "paginationComplete": false,
+                "notes": "OBI Montevarchi rifornimento scaffali già presente."
+              },
+              {
+                "source": "Michael Page Italia",
+                "status": "unavailable",
+                "verified": false,
+                "queries": [
+                  {
+                    "q": "site:michaelpage.it/job-detail Firenze \"sales assistant\""
+                  },
+                  {
+                    "q": "site:michaelpage.it/job-detail (Arezzo OR Valdarno) (produzione OR magazziniere OR vendita)"
+                  }
+                ],
+                "individualCardsVerified": 0,
+                "attempts": 2,
+                "errors": [
+                  "Apertura scheda via ricerca web non accessibile",
+                  "Ritentata scheda originale con richiesta diretta: HTTP 403"
+                ],
+                "paginationComplete": false
+              }
+            ],
+            "completedAt": "2026-12-21T09:16:31.489Z",
+            "newJobs": 1,
+            "verifiedNewJobs": 1,
+            "requiredSourcesTotal": 10,
+            "requiredSourcesChecked": 2,
+            "portalsAttempted": 3,
+            "portalsVerified": 2,
+            "portalsUnavailable": 1,
+            "activeJobs": 414,
+            "publication": {
+              "status": "pending"
+            },
+            "notes": "Recuperate query Firenze mancanti. Conservati risultati e checkpoint della scansione iniziale e del recupero GitHub."
           }
         ]
       }
