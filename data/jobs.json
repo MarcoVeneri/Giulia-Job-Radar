@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:20:01.144544+01:00",
+  "generatedAt": "2026-12-21T08:35:03.759Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13187,9 +13187,14 @@
         "verifiedNewJobs": 3,
         "activeJobs": 413,
         "publication": {
-          "status": "pending",
+          "status": "verified",
           "repository": "MarcoVeneri/Giulia-Job-Radar",
-          "branch": "main"
+          "branch": "main",
+          "verifiedAt": "2026-12-21T08:35:03.759Z",
+          "commit": "b4b56ae6011dfd4a97732779fa80277eab5022c1",
+          "blobSha": "a46c949db424ce7223e7bc6e4eed7046f4cb4d14",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "pagesExactMatch": true
         },
         "notes": [
           "10 portali tentati, 9 con schede individuali verificate, Michael Page indisponibile dopo due tentativi.",
