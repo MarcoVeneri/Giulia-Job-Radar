@@ -13723,6 +13723,15 @@
             "notes": "Recuperate query Firenze mancanti. Conservati risultati e checkpoint della scansione iniziale e del recupero GitHub."
           }
         ]
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-21T15:30:00+01:00",
+        "startedAt": "2026-12-21T14:27:33.373Z",
+        "heartbeatAt": "2026-12-21T14:27:33.373Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "sourceResults": []
       }
     },
     "history": {
