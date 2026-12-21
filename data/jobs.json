@@ -3,6 +3,31 @@
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
+      "id": "indeed-4d083ec54e5b4520",
+      "title": "Addetto/a vendite nel settore caffè",
+      "company": "Mobile 1",
+      "location": "Reggello",
+      "category": "Vendita",
+      "score": 9,
+      "date": "2026-12-17",
+      "source": "Indeed Italia",
+      "url": "https://to.indeed.com/aafn647lgk8z",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=4d083ec54e5b4520",
+      "contract": "Tempo determinato, CCNL Commercio",
+      "salary": "1.500–2.500 € lordi mensili indicativi",
+      "summary": "Vendita assistita di caffè, capsule e macchine, riassortimento, ricevimento merci e magazzino. Esperienza non richiesta, formazione e buoni pasto. Inserimento a gennaio.",
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-21T15:15:29.065Z",
+      "firstSeenRun": "15:30",
+      "checks": [
+        "Scheda individuale Indeed verificata il 21/12/2026",
+        "Comune di Reggello confermato nella descrizione",
+        "Data di pubblicazione fornita dal connettore Indeed"
+      ]
+    },
+    {
       "id": "indeed-d895236225c8a502",
       "title": "Addetto/a vendite – part-time 24 ore",
       "company": "Champion EMEA",
@@ -13728,7 +13753,7 @@
         "status": "running",
         "scheduledFor": "2026-12-21T15:30:00+01:00",
         "startedAt": "2026-12-21T14:27:33.373Z",
-        "heartbeatAt": "2026-12-21T15:14:02.068Z",
+        "heartbeatAt": "2026-12-21T15:15:29.065Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 9,
         "sourceResults": [
@@ -14761,8 +14786,249 @@
             "status": "running",
             "scheduledFor": "2026-12-21T15:30:00+01:00",
             "startedAt": "2026-12-21T15:14:02.068Z",
-            "heartbeatAt": "2026-12-21T15:14:02.068Z",
-            "baseBlobSha": "761e1fc3a4d52c30f793b994bf788a705b5d210c"
+            "heartbeatAt": "2026-12-21T15:15:29.065Z",
+            "baseBlobSha": "761e1fc3a4d52c30f793b994bf788a705b5d210c",
+            "checkpoints": {
+              "indeed": {
+                "status": "partial",
+                "completedAt": "2026-12-21T15:15:29.065Z",
+                "queries": [
+                  {
+                    "query": "addetto vendita",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 14,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "commessa",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 5,
+                    "totalAvailable": 7,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "cassiere",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "supermercato",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "GDO",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 1,
+                    "totalAvailable": 3,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "alimentari",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 9,
+                    "totalAvailable": 16,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "surgelati",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 1,
+                    "totalAvailable": 1,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "banco gastronomia",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "barista",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 3,
+                    "totalAvailable": 4,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "banconista",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 1,
+                    "totalAvailable": 2,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "ristorazione",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 82,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "addetto mensa",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "porzionamento pasti",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "distribuzione pasti",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "confezionamento",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "pelletteria",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "operaio produzione",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 4,
+                    "totalAvailable": 7,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "magazziniere",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "ricevimento merci",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 1,
+                    "totalAvailable": 1,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "smistamento merci",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "servizi operativi",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 38,
+                    "paginationComplete": false
+                  },
+                  {
+                    "query": "vendite caffè",
+                    "location": "Reggello",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 1,
+                    "totalAvailable": 1,
+                    "paginationComplete": true,
+                    "reason": "Ricerca correlata dopo query senza risultati"
+                  }
+                ],
+                "resultsReturned": 56,
+                "uniquePositionsReviewed": 43,
+                "individualCardsVerified": 2,
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=4d083ec54e5b4520",
+                  "https://it.indeed.com/viewjob?jk=c2a237ef5675445b"
+                ],
+                "verifiedNewJobs": 1,
+                "limits": [
+                  "Massimo 10 risultati per query, cursore non esposto. Una città per richiesta. Risultati regionali e nazionali fuori dai comuni consentiti esclusi."
+                ],
+                "errors": [
+                  "Apertura short link web fallita, risolta con URL canonico e richiesta diretta"
+                ],
+                "notes": "Mobile 1 Reggello verificata. Il Borro e Autajon già presenti. Mansioni tecniche, manageriali e sedi non confermate escluse."
+              },
+              "linkedin": {
+                "status": "partial",
+                "completedAt": "2026-12-21T15:15:29.065Z",
+                "queries": [
+                  "site:linkedin.com/jobs/view Reggello \"mensa\"",
+                  "site:linkedin.com/jobs/view \"Figline\" \"distribuzione pasti\"",
+                  "site:linkedin.com/jobs/view \"Reggello\" \"aiuto cuoco\""
+                ],
+                "individualCardsVerified": 1,
+                "verifiedUrls": [
+                  "https://it.linkedin.com/jobs/view/aiuto-cuoco-a-reggello-at-il-borro-toscana-4493762216"
+                ],
+                "verifiedNewJobs": 0,
+                "paginationComplete": false,
+                "errors": [
+                  "Apertura web fallita, richiesta diretta riuscita"
+                ],
+                "notes": "Il Borro duplicato della posizione Indeed già presente."
+              }
+            }
           }
         ]
       }
