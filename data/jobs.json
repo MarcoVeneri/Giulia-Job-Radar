@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:35:03.759Z",
+  "generatedAt": "2026-12-21T09:18:08.269Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13440,7 +13440,12 @@
         "verifiedNewJobs": 4,
         "activeJobs": 414,
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2026-12-21T09:18:08.269Z",
+          "commit": "b4bfed07fc59afd2962832a350d8330faef86fec",
+          "blobSha": "a880ed1d08802d54c37c2658d9a62481443c2e69",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "pagesExactMatch": true
         },
         "notes": [
           "10 portali tentati, 9 con schede individuali verificate, Michael Page indisponibile dopo due tentativi.",
@@ -13708,7 +13713,12 @@
             "portalsUnavailable": 1,
             "activeJobs": 414,
             "publication": {
-              "status": "pending"
+              "status": "verified",
+              "verifiedAt": "2026-12-21T09:18:08.269Z",
+              "commit": "b4bfed07fc59afd2962832a350d8330faef86fec",
+              "blobSha": "a880ed1d08802d54c37c2658d9a62481443c2e69",
+              "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+              "pagesExactMatch": true
             },
             "notes": "Recuperate query Firenze mancanti. Conservati risultati e checkpoint della scansione iniziale e del recupero GitHub."
           }
