@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:18:08.269Z",
+  "generatedAt": "2026-12-21T14:30:52.518Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -14748,7 +14748,12 @@
           "Copertura parziale, Michael Page indisponibile e paginazione non esaurita. Nessuna disattivazione effettuata."
         ],
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2026-12-21T14:30:52.518Z",
+          "commit": "c7e3bf4f64e26b1e00c00d30e27255dcfefbc9e3",
+          "blobSha": "8ddc24725e6376402dbdf9663e3d97121e621d7d",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "pagesExactMatch": true
         }
       }
     },
