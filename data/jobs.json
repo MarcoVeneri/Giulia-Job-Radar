@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:38:55.518Z",
+  "generatedAt": "2026-12-22T09:17:09.674Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13261,7 +13261,12 @@
         "activeJobs": 415,
         "notes": "40 query web sui 10 portali. Schede individuali verificate su 8. Nessuna nuova posizione dopo deduplicazione per ID, URL e mansione/azienda/sede. Adecco 0301-4130 corrisponde alla posizione 0301-4104 già presente. Ali Osmannoro esclusa per comune non confermato, Casanuova per inglese obbligatorio per degustazioni. Nessuna disattivazione. Copertura parziale per paginazione, limiti Indeed, Michael Page 403 e timeout Toscana Lavoro. Recupero: tre query Indeed ora riuscite e scheda Toscana Lavoro verificata. Michael Page ancora 403. Nessuna nuova offerta verificata.",
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2026-12-22T09:17:09.674Z",
+          "commit": "597cef4741bfd7a966c6c9a414e4e2ba4246975d",
+          "blobSha": "fd4845bdeab726fe90618b3c924087e924ee9210",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "pagesExactMatch": true
         },
         "recoveryAttempts": [
           {
@@ -13413,7 +13418,15 @@
             "portalsUnavailable": 1,
             "newJobs": null,
             "verifiedNewJobs": 0,
-            "activeJobs": 415
+            "activeJobs": 415,
+            "publication": {
+              "status": "verified",
+              "verifiedAt": "2026-12-22T09:17:09.674Z",
+              "commit": "597cef4741bfd7a966c6c9a414e4e2ba4246975d",
+              "blobSha": "fd4845bdeab726fe90618b3c924087e924ee9210",
+              "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+              "pagesExactMatch": true
+            }
           }
         ],
         "publicationHistory": [
