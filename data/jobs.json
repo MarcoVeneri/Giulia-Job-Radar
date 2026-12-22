@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-22T09:17:09.674Z",
+  "generatedAt": "2026-12-22T17:45:14.215085+01:00",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
+    {
+      "id": "portal-247849b25dfddbd4",
+      "date": "2026-12-22",
+      "company": "Synergie Italia Spa",
+      "title": "AIUTO CUOCO/A MENSA AZIENDALE FIRENZE SUD",
+      "location": "Firenze",
+      "workMode": "Non dichiarato",
+      "contract": "Non dichiarato",
+      "salary": "Non dichiarato",
+      "category": "Ristorazione",
+      "score": 8,
+      "source": "Synergie Italia",
+      "url": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/aiuto-cuocoa-mensa-aziendale-firenze-sud-370917",
+      "summary": "AIUTO CUOCO/A MENSA AZIENDALE FIRENZE SUD presso Synergie Italia Spa, Firenze.",
+      "checks": [
+        "Scheda individuale verificata 2026-12-22T17:44:01.059798+01:00"
+      ],
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-22T17:44:01.059798+01:00",
+      "firstSeenRun": "09:30"
+    },
     {
       "id": "indeed-4d083ec54e5b4520",
       "title": "Addetto/a vendite nel settore caffè",
@@ -13438,7 +13460,8 @@
             "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
             "pagesExactMatch": true
           }
-        ]
+        ],
+        "employerRecoveryKey": "2026-12-22/09:30"
       },
       "15:30": {
         "status": "running",
@@ -68876,10 +68899,36 @@
       },
       "2026-12-22/09:30": {
         "startedAt": "2026-12-22T17:44:01.059798+01:00",
-        "status": "running",
-        "newJobs": null,
-        "sourcesChecked": [],
-        "errors": {}
+        "status": "partial",
+        "newJobs": 1,
+        "sourcesChecked": [
+          "LinkedIn Jobs",
+          "Randstad Italia",
+          "Gi Group",
+          "Adecco Italia",
+          "Manpower Italia",
+          "Synergie Italia"
+        ],
+        "errors": {
+          "Indeed Italia": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized",
+          "Openjobmetis": "HTTP Error 404: Not Found; HTTP Error 404: Not Found",
+          "Michael Page Italia": "Nessuna scheda individuale verificata; usare la ricerca principale",
+          "Lavoro per Te Toscana": "Nessuna scheda individuale verificata; usare la ricerca principale"
+        },
+        "entriesRead": {
+          "LinkedIn Jobs": 1,
+          "Randstad Italia": 4,
+          "Gi Group": 1,
+          "Adecco Italia": 3,
+          "Manpower Italia": 4,
+          "Synergie Italia": 3
+        },
+        "completedAt": "2026-12-22T17:45:14.215085+01:00",
+        "verifiedNewJobs": 1,
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 6,
+        "activeJobs": 416,
+        "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale."
       }
     }
   }
