@@ -12426,12 +12426,12 @@
     "date": "2026-12-22",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-22T09:30:00+01:00",
         "startedAt": "2026-12-22T08:35:10.048Z",
-        "heartbeatAt": "2026-12-22T09:15:16.566Z",
+        "heartbeatAt": "2026-12-22T09:16:02.407Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 8,
+        "requiredSourcesChecked": 9,
         "sourceResults": [
           {
             "source": "LinkedIn Jobs",
@@ -12538,7 +12538,7 @@
             "status": "partial",
             "attempted": true,
             "verified": true,
-            "checkedAt": "2026-12-22T08:37:46.040Z",
+            "checkedAt": "2026-12-22T09:16:02.407Z",
             "queries": [
               {
                 "q": "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
@@ -12554,9 +12554,10 @@
               }
             ],
             "searchResultsReturned": 48,
-            "individualCardsVerified": 1,
+            "individualCardsVerified": 2,
             "verifiedUrls": [
-              "https://it.indeed.com/viewjob?jk=f1434f68038a5624"
+              "https://it.indeed.com/viewjob?jk=f1434f68038a5624",
+              "https://it.indeed.com/viewjob?jk=33864ee20ffccf2e"
             ],
             "errors": [
               "Rate limit su banco gastronomia, smistamento merci e pelletteria, ritentativi falliti"
@@ -12778,7 +12779,46 @@
                 "error": null,
                 "paginationComplete": false
               }
-            ]
+            ],
+            "recoveryQueries": [
+              {
+                "query": "banco gastronomia",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "paginationComplete": true
+              },
+              {
+                "query": "pelletteria",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "paginationComplete": true
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "paginationComplete": true
+              },
+              {
+                "query": "magazziniere",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 5,
+                "paginationComplete": false
+              }
+            ],
+            "notes": "Rate limit precedente risolto per le tre query mancanti. Esiti originali conservati nel checkpoint."
           },
           {
             "source": "Adecco Italia",
@@ -12942,10 +12982,10 @@
           },
           {
             "source": "Lavoro per Te Toscana",
-            "status": "unavailable",
+            "status": "partial",
             "attempted": true,
-            "verified": false,
-            "checkedAt": "2026-12-22T08:37:46.040Z",
+            "verified": true,
+            "checkedAt": "2026-12-22T09:16:02.407Z",
             "queries": [
               {
                 "q": "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
@@ -12961,8 +13001,10 @@
               }
             ],
             "searchResultsReturned": 11,
-            "individualCardsVerified": 0,
-            "verifiedUrls": [],
+            "individualCardsVerified": 1,
+            "verifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307459"
+            ],
             "errors": [
               "AR306008 non restituisce scheda individuale",
               "FI307459 timeout diretto ripetuto due volte"
@@ -12971,7 +13013,8 @@
             "limits": [
               "Ricerche per tutte le famiglie e i comuni consentiti. Paginazione non esaurita."
             ],
-            "newJobs": 0
+            "newJobs": 0,
+            "notes": "Scheda recuperata. Scarnitore Reggello, minimo 2–3 anni recenti nel ruolo: esclusa per esperienza specialistica non confermata."
           }
         ],
         "checkpoints": {
@@ -13208,31 +13251,179 @@
             "notes": "Ali Lavoro esclusa: Osmannoro, comune consentito non confermato."
           }
         },
-        "completedAt": "2026-12-22T08:37:46.040Z",
+        "completedAt": "2026-12-22T09:16:02.407Z",
         "delaySeconds": 310,
         "portalsAttempted": 10,
-        "portalsVerified": 8,
-        "portalsUnavailable": 2,
+        "portalsVerified": 9,
+        "portalsUnavailable": 1,
         "newJobs": null,
         "verifiedNewJobs": 0,
         "activeJobs": 415,
-        "notes": "40 query web sui 10 portali. Schede individuali verificate su 8. Nessuna nuova posizione dopo deduplicazione per ID, URL e mansione/azienda/sede. Adecco 0301-4130 corrisponde alla posizione 0301-4104 già presente. Ali Osmannoro esclusa per comune non confermato, Casanuova per inglese obbligatorio per degustazioni. Nessuna disattivazione. Copertura parziale per paginazione, limiti Indeed, Michael Page 403 e timeout Toscana Lavoro.",
+        "notes": "40 query web sui 10 portali. Schede individuali verificate su 8. Nessuna nuova posizione dopo deduplicazione per ID, URL e mansione/azienda/sede. Adecco 0301-4130 corrisponde alla posizione 0301-4104 già presente. Ali Osmannoro esclusa per comune non confermato, Casanuova per inglese obbligatorio per degustazioni. Nessuna disattivazione. Copertura parziale per paginazione, limiti Indeed, Michael Page 403 e timeout Toscana Lavoro. Recupero: tre query Indeed ora riuscite e scheda Toscana Lavoro verificata. Michael Page ancora 403. Nessuna nuova offerta verificata.",
         "publication": {
-          "status": "verified",
-          "verifiedAt": "2026-12-22T08:38:55.518Z",
-          "commit": "7dd7d5608b6913ef144232372f8985920b520bf7",
-          "blobSha": "fa2df0a48a65672545bfb17f80dbeed5158c2bb4",
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
-          "pagesExactMatch": true
+          "status": "pending"
         },
         "recoveryAttempts": [
           {
             "id": "2026-12-22T09:15:16.566Z",
-            "status": "running",
+            "status": "partial",
             "scheduledFor": "2026-12-22T09:30:00+01:00",
             "startedAt": "2026-12-22T09:15:16.566Z",
-            "heartbeatAt": "2026-12-22T09:15:16.566Z",
-            "baseBlobSha": "15212fc2c13ac8ee360f5445b6be7bbad3608928"
+            "heartbeatAt": "2026-12-22T09:16:02.407Z",
+            "baseBlobSha": "15212fc2c13ac8ee360f5445b6be7bbad3608928",
+            "checkpoints": {
+              "indeed": {
+                "completedAt": "2026-12-22T09:16:02.407Z",
+                "queries": [
+                  {
+                    "query": "banco gastronomia",
+                    "location": "Figline e Incisa Valdarno",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "pelletteria",
+                    "location": "Figline e Incisa Valdarno",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "smistamento merci",
+                    "location": "Figline e Incisa Valdarno",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "magazziniere",
+                    "location": "Figline e Incisa Valdarno",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 1,
+                    "totalAvailable": 5,
+                    "paginationComplete": false
+                  }
+                ],
+                "individualCardsVerified": 1,
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=33864ee20ffccf2e"
+                ],
+                "verifiedNewJobs": 0,
+                "notes": "Tre query precedentemente bloccate ora riuscite con zero risultati. Query correlata magazziniere: una offerta già presente, cinque totali dichiarate. Paginazione non esposta."
+              },
+              "linkedin": {
+                "status": "preserved",
+                "notes": "Checkpoint precedente conservato, nessuna nuova verifica LinkedIn in questo recupero."
+              }
+            },
+            "sourceResults": [
+              {
+                "source": "Indeed Italia",
+                "status": "partial",
+                "attempted": true,
+                "verified": true,
+                "completedAt": "2026-12-22T09:16:02.407Z",
+                "queries": [
+                  {
+                    "query": "banco gastronomia",
+                    "location": "Figline e Incisa Valdarno",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "pelletteria",
+                    "location": "Figline e Incisa Valdarno",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "smistamento merci",
+                    "location": "Figline e Incisa Valdarno",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0,
+                    "paginationComplete": true
+                  },
+                  {
+                    "query": "magazziniere",
+                    "location": "Figline e Incisa Valdarno",
+                    "country": "IT",
+                    "radius": 0,
+                    "resultsShown": 1,
+                    "totalAvailable": 5,
+                    "paginationComplete": false
+                  }
+                ],
+                "individualCardsVerified": 1,
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=33864ee20ffccf2e"
+                ],
+                "verifiedNewJobs": 0,
+                "notes": "Tre query precedentemente bloccate ora riuscite con zero risultati. Query correlata magazziniere: una offerta già presente, cinque totali dichiarate. Paginazione non esposta."
+              },
+              {
+                "source": "Lavoro per Te Toscana",
+                "status": "partial",
+                "attempted": true,
+                "verified": true,
+                "individualCardsVerified": 1,
+                "verifiedUrls": [
+                  "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307459"
+                ],
+                "notes": "Scheda recuperata. Scarnitore Reggello, minimo 2–3 anni recenti nel ruolo: esclusa per esperienza specialistica non confermata.",
+                "paginationComplete": false
+              },
+              {
+                "source": "Michael Page Italia",
+                "status": "unavailable",
+                "attempted": true,
+                "verified": false,
+                "individualCardsVerified": 0,
+                "attemptedUrls": [
+                  "https://www.michaelpage.it/job-detail/sales-assistant-firenze-settore-gioielli/ref/jn-072026-7063252"
+                ],
+                "errors": [
+                  "Apertura web fallita",
+                  "Ritentativo diretto HTTP 403"
+                ],
+                "paginationComplete": false
+              }
+            ],
+            "completedAt": "2026-12-22T09:16:02.407Z",
+            "delaySeconds": 2717,
+            "requiredSourcesTotal": 10,
+            "requiredSourcesChecked": 2,
+            "portalsAttempted": 3,
+            "portalsVerified": 2,
+            "portalsUnavailable": 1,
+            "newJobs": null,
+            "verifiedNewJobs": 0,
+            "activeJobs": 415
+          }
+        ],
+        "publicationHistory": [
+          {
+            "status": "verified",
+            "verifiedAt": "2026-12-22T08:38:55.518Z",
+            "commit": "7dd7d5608b6913ef144232372f8985920b520bf7",
+            "blobSha": "fa2df0a48a65672545bfb17f80dbeed5158c2bb4",
+            "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+            "pagesExactMatch": true
           }
         ]
       }
