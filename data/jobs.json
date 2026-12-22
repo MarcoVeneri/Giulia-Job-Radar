@@ -13444,11 +13444,174 @@
         "status": "running",
         "scheduledFor": "2026-12-22T15:30:00+01:00",
         "startedAt": "2026-12-22T14:28:50.636Z",
-        "heartbeatAt": "2026-12-22T14:28:50.636Z",
+        "heartbeatAt": "2026-12-22T14:30:01.284Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
         "sourceResults": [],
-        "checkpoints": {},
+        "checkpoints": {
+          "indeed": {
+            "checkedAt": "2026-12-22T14:30:01.284Z",
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "resultsShown": 10,
+                "totalAvailable": 14,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "commessa",
+                "resultsShown": 6,
+                "totalAvailable": 7,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "cassiere",
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "supermercato",
+                "resultsShown": 3,
+                "totalAvailable": 6,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "GDO",
+                "resultsShown": 3,
+                "totalAvailable": 5,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "alimentari",
+                "resultsShown": 10,
+                "totalAvailable": 15,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "surgelati",
+                "resultsShown": 1,
+                "totalAvailable": 1,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "banco gastronomia",
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "barista",
+                "resultsShown": 3,
+                "totalAvailable": 3,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "banconista",
+                "resultsShown": 1,
+                "totalAvailable": 2,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "ristorazione",
+                "resultsShown": 10,
+                "totalAvailable": 77,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "addetto mensa",
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "porzionamento pasti",
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "distribuzione pasti",
+                "resultsShown": 4,
+                "totalAvailable": 5,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "confezionamento",
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "pelletteria",
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "operaio produzione",
+                "resultsShown": 2,
+                "totalAvailable": 8,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "magazziniere",
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "ricevimento merci",
+                "resultsShown": 1,
+                "totalAvailable": 1,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "smistamento merci",
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": true
+              },
+              {
+                "query": "servizi operativi",
+                "resultsShown": 10,
+                "totalAvailable": 34,
+                "error": null,
+                "paginationComplete": false
+              }
+            ],
+            "location": "San Giovanni Valdarno",
+            "country": "IT",
+            "radius": 0,
+            "resultsReturned": 64,
+            "uniquePositionsReviewed": 45,
+            "limits": [
+              "Massimo 10 risultati per query, nessun cursore disponibile. Una città per risposta."
+            ],
+            "status": "running",
+            "originalLinksPending": true
+          }
+        },
         "baseBlobSha": "c364fa0ae0ae09925153e7f68e8be8c675ccd5f6"
       }
     },
