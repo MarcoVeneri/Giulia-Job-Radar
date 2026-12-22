@@ -12429,11 +12429,242 @@
         "status": "running",
         "scheduledFor": "2026-12-22T09:30:00+01:00",
         "startedAt": "2026-12-22T08:35:10.048Z",
-        "heartbeatAt": "2026-12-22T08:35:10.048Z",
+        "heartbeatAt": "2026-12-22T08:36:30.981Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
         "sourceResults": [],
-        "checkpoints": {}
+        "checkpoints": {
+          "indeed": {
+            "checkedAt": "2026-12-22T08:36:30.981Z",
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 15,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "commessa",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 7,
+                "totalAvailable": 8,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "cassiere",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "supermercato",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "GDO",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 3,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "alimentari",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 9,
+                "totalAvailable": 16,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "surgelati",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": null,
+                "totalAvailable": null,
+                "error": "McpServerError: Rate limit exceeded for account 529022365 on toolset chatgpt. Try again in 52 seconds.",
+                "paginationComplete": false
+              },
+              {
+                "query": "barista",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": null,
+                "totalAvailable": null,
+                "error": "McpServerError: Rate limit exceeded for account 529022365 on toolset chatgpt. Try again in 52 seconds.",
+                "paginationComplete": false
+              },
+              {
+                "query": "banconista",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 2,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "ristorazione",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 79,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "confezionamento",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "pelletteria",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": null,
+                "totalAvailable": null,
+                "error": "McpServerError: Rate limit exceeded for account 529022365 on toolset chatgpt. Try again in 51 seconds.",
+                "paginationComplete": false
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 11,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "magazziniere",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 5,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1,
+                "error": null,
+                "paginationComplete": false
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": null,
+                "totalAvailable": null,
+                "error": "McpServerError: Rate limit exceeded for account 529022365 on toolset chatgpt. Try again in 52 seconds.",
+                "paginationComplete": false
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Figline e Incisa Valdarno",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 37,
+                "error": null,
+                "paginationComplete": false
+              }
+            ],
+            "individualCardsVerified": 1,
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=f1434f68038a5624"
+            ],
+            "newJobs": 0,
+            "notes": "Scheda barista già presente. MediaWorld e Tommasini duplicati. Casanuova richiede degustazioni in inglese. Rate limit su tre query, ritentate."
+          },
+          "linkedin": {
+            "checkedAt": "2026-12-22T08:36:30.981Z",
+            "individualCardsVerified": 1,
+            "verifiedUrls": [
+              "https://it.linkedin.com/jobs/view/addetta-addetto-magazzino-at-ali-lavoro-4504046636"
+            ],
+            "newJobs": 0,
+            "notes": "Ali Lavoro esclusa: Osmannoro, comune consentito non confermato."
+          }
+        }
       }
     },
     "history": {
