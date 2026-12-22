@@ -13439,6 +13439,17 @@
             "pagesExactMatch": true
           }
         ]
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-22T15:30:00+01:00",
+        "startedAt": "2026-12-22T14:28:50.636Z",
+        "heartbeatAt": "2026-12-22T14:28:50.636Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "sourceResults": [],
+        "checkpoints": {},
+        "baseBlobSha": "c364fa0ae0ae09925153e7f68e8be8c675ccd5f6"
       }
     },
     "history": {
