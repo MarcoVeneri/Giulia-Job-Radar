@@ -13328,11 +13328,58 @@
         "recoveryAttempts": [
           {
             "id": "2026-12-26T09:16:52.980Z",
-            "status": "running",
+            "status": "failed",
             "scheduledFor": "2026-12-26T09:30:00+01:00",
             "startedAt": "2026-12-26T09:16:52.980Z",
-            "heartbeatAt": "2026-12-26T09:16:52.980Z",
-            "baseBlobSha": "55c502ad75527bd3de3d8191a51499d0bd37d4aa"
+            "heartbeatAt": "2026-12-26T09:17:31.957Z",
+            "baseBlobSha": "55c502ad75527bd3de3d8191a51499d0bd37d4aa",
+            "completedAt": "2026-12-26T09:17:31.957Z",
+            "requiredSourcesTotal": 10,
+            "requiredSourcesChecked": 0,
+            "portalsAttempted": 2,
+            "portalsVerified": 0,
+            "portalsUnavailable": 2,
+            "newJobs": null,
+            "verifiedNewJobs": 0,
+            "activeJobs": 419,
+            "checkpoints": {
+              "indeed": {
+                "status": "preserved",
+                "notes": "21 query riuscite nel controllo principale. Limite di paginazione del connettore ancora applicabile."
+              },
+              "linkedin": {
+                "status": "unavailable",
+                "attemptedUrls": [
+                  "https://it.linkedin.com/jobs/view/magazziniere-ovs-firenze-talenti-at-ovs-s-p-a-4503829496",
+                  "https://it.linkedin.com/jobs/view/addetto-a-market-per-hu-norcenni-girasole-village-at-human-company-4504673357"
+                ],
+                "errors": [
+                  "Apertura web fallita. Primo ritentativo diretto 200 ma corpo non verificato. Secondo ritentativo per leggere mansioni HTTP 429."
+                ],
+                "individualCardsVerified": 0
+              }
+            },
+            "sourceResults": [
+              {
+                "source": "LinkedIn Jobs",
+                "verified": false,
+                "status": "unavailable",
+                "individualCardsVerified": 0
+              },
+              {
+                "source": "Michael Page Italia",
+                "verified": false,
+                "status": "unavailable",
+                "individualCardsVerified": 0,
+                "errors": [
+                  "Apertura web fallita e ritentativo HTTP 403"
+                ]
+              }
+            ],
+            "notes": "Recupero delle schede bloccate senza nuove verifiche. Esiti e tre nuove offerte della scansione principale conservati. Paginazione non esaurita.",
+            "publication": {
+              "status": "pending"
+            }
           }
         ]
       }
