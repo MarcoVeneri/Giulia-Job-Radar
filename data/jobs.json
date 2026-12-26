@@ -12451,11 +12451,230 @@
         "status": "running",
         "scheduledFor": "2026-12-26T09:30:00+01:00",
         "startedAt": "2026-12-26T08:32:39.351Z",
-        "heartbeatAt": "2026-12-26T08:32:39.351Z",
+        "heartbeatAt": "2026-12-26T08:34:09.262Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
         "sourceResults": [],
-        "checkpoints": {}
+        "checkpoints": {
+          "indeed": {
+            "checkedAt": "2026-12-26T08:34:09.262Z",
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 103,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "commessa",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 94,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "cassiere",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 2,
+                "totalAvailable": 4,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "supermercato",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 41,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "GDO",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 41,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "alimentari",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 56,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "surgelati",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1,
+                "paginationComplete": true,
+                "error": null
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 3,
+                "totalAvailable": 3,
+                "paginationComplete": true,
+                "error": null
+              },
+              {
+                "query": "barista",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 41,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "banconista",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 41,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "ristorazione",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 272,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 3,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "paginationComplete": true,
+                "error": null
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 4,
+                "totalAvailable": 9,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "confezionamento",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 0,
+                "totalAvailable": 0,
+                "paginationComplete": true,
+                "error": null
+              },
+              {
+                "query": "pelletteria",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 6,
+                "totalAvailable": 10,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 5,
+                "totalAvailable": 13,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "magazziniere",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 17,
+                "paginationComplete": false,
+                "error": null
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 3,
+                "totalAvailable": 3,
+                "paginationComplete": true,
+                "error": null
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 1,
+                "totalAvailable": 1,
+                "paginationComplete": true,
+                "error": null
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 10,
+                "totalAvailable": 209,
+                "paginationComplete": false,
+                "error": null
+              }
+            ],
+            "resultsReturned": 126,
+            "uniquePositionsReviewed": 86,
+            "individualCardsPending": 3
+          }
+        }
       }
     },
     "history": {
