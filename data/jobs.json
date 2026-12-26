@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:36:20.021Z",
+  "generatedAt": "2026-12-26T14:39:03.029Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13416,7 +13416,7 @@
         "status": "partial",
         "scheduledFor": "2026-12-26T15:30:00+01:00",
         "startedAt": "2026-12-26T14:35:29.731Z",
-        "heartbeatAt": "2026-12-26T14:38:10.216Z",
+        "heartbeatAt": "2026-12-26T14:39:03.029Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 9,
         "sourceResults": [
@@ -13886,21 +13886,26 @@
                 "totalAvailable": 60
               }
             ],
-            "verifiedNewJobs": 1
+            "verifiedNewJobs": 1,
+            "uniquePositionsReturned": 61
           }
         },
         "newJobs": 1,
         "verifiedNewJobs": 1,
-        "notes": "Tutte le 21 parole chiave utilizzate. Copertura parziale: ricerche indicizzate e paginazione non esaurita; Indeed limitato ad Arezzo. Deduplica su ID, URL e posizione. Nessuna disattivazione. Pubblicazione in verifica.",
-        "completedAt": "2026-12-26T14:38:10.216Z",
+        "notes": "Tutte le 21 parole chiave utilizzate. Copertura parziale: ricerche indicizzate e paginazione non esaurita; Indeed limitato ad Arezzo. Deduplica su ID, URL e posizione. Nessuna disattivazione. Dati riletti al commit e verificati identici su Pages.",
+        "completedAt": "2026-12-26T14:39:03.029Z",
         "delaySeconds": 330,
-        "completionDelaySeconds": 490,
+        "completionDelaySeconds": 543,
         "portalsAttempted": 10,
         "portalsVerified": 9,
         "portalsUnavailable": 1,
         "publication": {
-          "status": "pending",
-          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+          "status": "verified",
+          "verifiedAt": "2026-12-26T14:39:03.029Z",
+          "commit": "153fd0ab7c47795631b2f8baaf2beb093c973cff",
+          "blobSha": "340632f4b64c0af016e12d1bced059c5e8e27d58",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "pagesExactMatch": true
         },
         "activeJobs": 420
       }
