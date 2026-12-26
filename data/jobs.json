@@ -12451,7 +12451,7 @@
         "status": "running",
         "scheduledFor": "2026-12-26T09:30:00+01:00",
         "startedAt": "2026-12-26T08:32:39.351Z",
-        "heartbeatAt": "2026-12-26T08:34:09.262Z",
+        "heartbeatAt": "2026-12-26T08:34:23.707Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
         "sourceResults": [],
@@ -12673,6 +12673,18 @@
             "resultsReturned": 126,
             "uniquePositionsReviewed": 86,
             "individualCardsPending": 3
+          },
+          "linkedin": {
+            "checkedAt": "2026-12-26T08:34:23.707Z",
+            "status": "partial",
+            "individualCardsVerified": 1,
+            "verifiedUrls": [
+              "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076"
+            ],
+            "errors": [
+              "OVS 4503829496 e Human Company 4504673357: apertura web fallita e ritentativo diretto HTTP 429"
+            ],
+            "newJobs": 0
           }
         }
       }
