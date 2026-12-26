@@ -13386,6 +13386,19 @@
             }
           }
         ]
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-26T15:30:00+01:00",
+        "startedAt": "2026-12-26T14:35:29.731Z",
+        "heartbeatAt": "2026-12-26T14:35:29.731Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "sourceResults": [],
+        "checkpoints": {},
+        "newJobs": null,
+        "verifiedNewJobs": 0,
+        "notes": "Scansione pomeridiana avviata; verifica schede individuali e pubblicazione in corso."
       }
     },
     "history": {
