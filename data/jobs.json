@@ -13324,7 +13324,17 @@
           "blobSha": "e647e7772d9df9e0b6b4efc7f05bae5a852ebff7",
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
           "pagesExactMatch": true
-        }
+        },
+        "recoveryAttempts": [
+          {
+            "id": "2026-12-26T09:16:52.980Z",
+            "status": "running",
+            "scheduledFor": "2026-12-26T09:30:00+01:00",
+            "startedAt": "2026-12-26T09:16:52.980Z",
+            "heartbeatAt": "2026-12-26T09:16:52.980Z",
+            "baseBlobSha": "55c502ad75527bd3de3d8191a51499d0bd37d4aa"
+          }
+        ]
       }
     },
     "history": {
