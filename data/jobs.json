@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:33:36.659437+01:00",
+  "generatedAt": "2026-12-26T08:36:20.021Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13318,7 +13318,12 @@
         "activeJobs": 419,
         "notes": "40 query web e 21 query Indeed. Offerte valutate semanticamente. OVS Talenti e Synergie 370799 corrispondono a mansioni/posizioni già presenti. Camst aiuto cuoco distinto da servizi mensa. Toscana FI307815 verificata ma richiede conoscenze metalmeccaniche non confermate. Copertura parziale per paginazione non esaurita, Indeed limitato a Firenze e Michael Page inaccessibile.",
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2026-12-26T08:36:20.021Z",
+          "commit": "6ab35607e8722d6d118457d6bd9e6fbf0415ae03",
+          "blobSha": "e647e7772d9df9e0b6b4efc7f05bae5a852ebff7",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "pagesExactMatch": true
         }
       }
     },
