@@ -13911,11 +13911,36 @@
         "recoveries": [
           {
             "id": "recovery-2026-12-26T15:16:30.995Z",
-            "status": "running",
+            "status": "failed",
             "scheduledFor": "2026-12-26T15:30:00+01:00",
             "startedAt": "2026-12-26T15:16:30.995Z",
-            "heartbeatAt": "2026-12-26T15:16:30.995Z",
-            "notes": "Recupero schede indisponibili Michael Page e Openjobmetis; esiti precedenti preservati."
+            "heartbeatAt": "2026-12-26T15:17:07.240Z",
+            "notes": "Nessuna nuova scheda verificata nel recupero. Restano i limiti di copertura e paginazione documentati nella scansione principale. Esito principale parziale, una nuova offerta e 9 fonti verificate preservati. generatedAt conserva la precedente pubblicazione delle offerte.",
+            "completedAt": "2026-12-26T15:17:07.240Z",
+            "newJobs": null,
+            "verifiedNewJobs": 0,
+            "portalsAttempted": 2,
+            "portalsVerified": 0,
+            "portalsUnavailable": 2,
+            "requiredSourcesTotal": 10,
+            "requiredSourcesChecked": 0,
+            "activeJobs": 420,
+            "sourceResults": [
+              {
+                "source": "Michael Page Italia",
+                "attempts": 2,
+                "verified": false,
+                "error": "Apertura web fallita; richiesta diretta HTTP 403",
+                "url": "https://www.michaelpage.it/job-detail/sales-assistant-firenze-settore-gioielli/ref/jn-072026-7063252"
+              },
+              {
+                "source": "Openjobmetis",
+                "attempts": 2,
+                "verified": false,
+                "error": "Apertura web fallita; dominio investitori restituisce corpo vuoto",
+                "url": "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addetto-addetta-alla-cucina-industriale-e-al-porzionamento-137585"
+              }
+            ]
           }
         ]
       }
