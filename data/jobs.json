@@ -13378,7 +13378,11 @@
             ],
             "notes": "Recupero delle schede bloccate senza nuove verifiche. Esiti e tre nuove offerte della scansione principale conservati. Paginazione non esaurita.",
             "publication": {
-              "status": "pending"
+              "status": "verified",
+              "verifiedAt": "2026-12-26T09:18:46.213Z",
+              "commit": "84259015ceb40d2aa8a18496e084283aa375f81d",
+              "blobSha": "b0029bef468206400cde59313bbecc2017b50d21",
+              "pagesExactMatch": true
             }
           }
         ]
