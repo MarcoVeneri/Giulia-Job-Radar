@@ -13907,7 +13907,17 @@
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
           "pagesExactMatch": true
         },
-        "activeJobs": 420
+        "activeJobs": 420,
+        "recoveries": [
+          {
+            "id": "recovery-2026-12-26T15:16:30.995Z",
+            "status": "running",
+            "scheduledFor": "2026-12-26T15:30:00+01:00",
+            "startedAt": "2026-12-26T15:16:30.995Z",
+            "heartbeatAt": "2026-12-26T15:16:30.995Z",
+            "notes": "Recupero schede indisponibili Michael Page e Openjobmetis; esiti precedenti preservati."
+          }
+        ]
       }
     },
     "history": {
