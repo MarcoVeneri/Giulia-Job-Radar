@@ -13391,11 +13391,154 @@
         "status": "running",
         "scheduledFor": "2026-12-26T15:30:00+01:00",
         "startedAt": "2026-12-26T14:35:29.731Z",
-        "heartbeatAt": "2026-12-26T14:35:29.731Z",
+        "heartbeatAt": "2026-12-26T14:37:11.290Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
         "sourceResults": [],
-        "checkpoints": {},
+        "checkpoints": {
+          "linkedin": {
+            "status": "partial",
+            "checkedAt": "2026-12-26T14:37:11.290Z",
+            "queries": [
+              "site:linkedin.com/jobs/view (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com/jobs/view (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com/jobs/view (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com/jobs/view (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "cardsVerified": 1,
+            "excluded": [
+              {
+                "url": "https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4503229382",
+                "reason": "Diploma tecnico obbligatorio incompatibile con diploma alberghiero"
+              }
+            ],
+            "pagination": "Risultati indicizzati, copertura non esaustiva"
+          },
+          "indeed": {
+            "status": "partial",
+            "checkedAt": "2026-12-26T14:37:11.290Z",
+            "location": "Arezzo",
+            "country": "IT",
+            "radius": 0,
+            "queries": [
+              {
+                "query": "addetto vendita",
+                "resultsShown": 10,
+                "totalAvailable": 22
+              },
+              {
+                "query": "commessa",
+                "resultsShown": 10,
+                "totalAvailable": 18
+              },
+              {
+                "query": "cassiere",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "supermercato",
+                "resultsShown": 10,
+                "totalAvailable": 18
+              },
+              {
+                "query": "GDO",
+                "resultsShown": 10,
+                "totalAvailable": 18
+              },
+              {
+                "query": "alimentari",
+                "resultsShown": 8,
+                "totalAvailable": 15
+              },
+              {
+                "query": "surgelati",
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "banco gastronomia",
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "barista",
+                "resultsShown": 6,
+                "totalAvailable": 6
+              },
+              {
+                "query": "banconista",
+                "resultsShown": 10,
+                "totalAvailable": 10
+              },
+              {
+                "query": "ristorazione",
+                "resultsShown": 10,
+                "totalAvailable": 71
+              },
+              {
+                "query": "addetto mensa",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "porzionamento pasti",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "distribuzione pasti",
+                "resultsShown": 3,
+                "totalAvailable": 5
+              },
+              {
+                "query": "confezionamento",
+                "resultsShown": 1,
+                "totalAvailable": 2
+              },
+              {
+                "query": "pelletteria",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "operaio produzione",
+                "resultsShown": 8,
+                "totalAvailable": 13
+              },
+              {
+                "query": "magazziniere",
+                "resultsShown": 2,
+                "totalAvailable": 6
+              },
+              {
+                "query": "ricevimento merci",
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "smistamento merci",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "servizi operativi",
+                "resultsShown": 10,
+                "totalAvailable": 36
+              }
+            ],
+            "cardsVerified": 2,
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=1de7da4be65f0a7c",
+              "https://it.indeed.com/viewjob?jk=8394ede514ab4953"
+            ],
+            "limits": "Una sola città per risposta. Massimo 10 risultati per query, cursore di paginazione non esposto.",
+            "errors": [
+              "Due link brevi non accessibili via web, risolti tramite redirect e scheda canonica"
+            ],
+            "notes": "Hoppy Lab richiede inglese ed esperienza non confermati. OBI scaffali selezionabile con verifica esperienza GDO e competenze digitali."
+          }
+        },
         "newJobs": null,
         "verifiedNewJobs": 0,
         "notes": "Scansione pomeridiana avviata; verifica schede individuali e pubblicazione in corso."
