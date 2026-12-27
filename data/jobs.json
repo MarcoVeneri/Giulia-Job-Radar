@@ -804,14 +804,15 @@
       "originalUrl": "https://it.indeed.com/viewjob?jk=779da500185a662e",
       "summary": "Servizio bar e ristorazione veloce in area autostradale indicata a Reggello. Richiesta esperienza nella ristorazione veloce e disponibilità ai turni. Preferibile auto propria. CCNL Turismo livello 5 o 6.",
       "source": "Indeed Italia",
-      "active": true,
+      "active": false,
       "remote": false,
       "workMode": "In presenza",
       "firstSeenAt": "2026-12-13T09:19:39.882Z",
       "firstSeenRun": "09:30",
       "checks": [
         "Scheda individuale aperta tramite link del connettore e contenuto completo verificato il 13/12/2026.",
-        "Verificati comune, mansioni, condizioni e assenza di duplicato per ID, URL e posizione."
+        "Verificati comune, mansioni, condizioni e assenza di duplicato per ID, URL e posizione.",
+        "27/12/2026 scheda originale Indeed indica annuncio scaduto"
       ]
     },
     {
@@ -12548,12 +12549,12 @@
     "date": "2026-12-27",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2026-12-27T09:30:00+01:00",
         "startedAt": "2026-12-27T08:26:42.852Z",
-        "heartbeatAt": "2026-12-27T08:27:26.193Z",
+        "heartbeatAt": "2026-12-27T08:27:45.757Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 0,
+        "requiredSourcesChecked": 9,
         "checkpoints": {
           "indeed": {
             "source": "Indeed Italia",
@@ -12991,7 +12992,19 @@
             "pagination": "Ricerca indicizzata, paginazione nativa non esaurita.",
             "errors": []
           }
-        ]
+        ],
+        "completedAt": "2026-12-27T08:27:45.757Z",
+        "delaySeconds": -197,
+        "portalsAttempted": 10,
+        "portalsVerified": 9,
+        "portalsUnavailable": 1,
+        "newJobs": null,
+        "verifiedNewJobs": 0,
+        "activeJobs": 419,
+        "notes": "Copertura parziale. Indeed solo Reggello, paginazione non esaurita. Nessuna nuova offerta verificata. Disattivata esclusivamente scheda Attal con prova esplicita di scadenza.",
+        "publication": {
+          "status": "pending"
+        }
       }
     },
     "history": {
