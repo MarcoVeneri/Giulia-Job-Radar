@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:25:44.251787+01:00",
+  "generatedAt": "2026-12-27T08:28:59.102Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13003,7 +13003,11 @@
         "activeJobs": 419,
         "notes": "Copertura parziale. Indeed solo Reggello, paginazione non esaurita. Nessuna nuova offerta verificata. Disattivata esclusivamente scheda Attal con prova esplicita di scadenza.",
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2026-12-27T08:28:59.102Z",
+          "commit": "28a0dab977e68038cf4131232ec697186ad0729c",
+          "blobSha": "35603370811352a12c4ea494c38de2b395c752ff",
+          "pagesExactMatch": true
         }
       }
     },
