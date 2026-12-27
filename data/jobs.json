@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:28:59.102Z",
+  "generatedAt": "2026-12-27T15:13:14.103Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13527,7 +13527,23 @@
               "https://it.indeed.com/viewjob?jk=1de7da4be65f0a7c"
             ],
             "pagination": "Arezzo IT raggio 0. Massimo 10 risultati per query, cursore assente.",
-            "errors": []
+            "errors": [],
+            "recoveries": [
+              {
+                "source": "Indeed Italia",
+                "verified": true,
+                "individualCardsVerified": 1,
+                "queries": [
+                  "Recupero scheda Hoppy Lab Arezzo"
+                ],
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=8394ede514ab4953"
+                ],
+                "notes": "Richiede inglese ed esperienza, compatibilità con A1 non confermata.",
+                "pagination": "Solo scheda individuale",
+                "recoveryId": "recovery-2026-12-27T15:12:44.371Z"
+              }
+            ]
           },
           "linkedin": {
             "source": "LinkedIn Jobs",
@@ -13546,7 +13562,23 @@
               "https://it.linkedin.com/jobs/view/addetto-a-al-confezionamento-farmaceutico-at-axl-s-p-a-agenzia-per-il-lavoro-4503229382"
             ],
             "pagination": "Ricerca indicizzata, paginazione nativa non esaurita.",
-            "errors": []
+            "errors": [],
+            "recoveries": [
+              {
+                "source": "LinkedIn Jobs",
+                "verified": true,
+                "individualCardsVerified": 1,
+                "queries": [
+                  "Recupero scheda barista La Ménagère Firenze"
+                ],
+                "verifiedUrls": [
+                  "https://it.linkedin.com/jobs/view/barista-at-la-m%C3%A9nag%C3%A8re-4492441212"
+                ],
+                "notes": "Già presente linkedin-4492441212.",
+                "pagination": "Solo scheda individuale",
+                "recoveryId": "recovery-2026-12-27T15:12:44.371Z"
+              }
+            ]
           }
         },
         "sourceResults": [
@@ -13876,12 +13908,71 @@
         "recoveries": [
           {
             "id": "recovery-2026-12-27T15:12:44.371Z",
-            "status": "running",
+            "status": "partial",
             "scheduledFor": "2026-12-27T15:30:00+01:00",
             "startedAt": "2026-12-27T15:12:44.371Z",
-            "heartbeatAt": "2026-12-27T15:12:44.371Z"
+            "heartbeatAt": "2026-12-27T15:13:14.103Z",
+            "completedAt": "2026-12-27T15:13:14.103Z",
+            "delaySeconds": 2564,
+            "requiredSourcesTotal": 10,
+            "requiredSourcesChecked": 2,
+            "portalsAttempted": 3,
+            "portalsVerified": 2,
+            "portalsUnavailable": 1,
+            "newJobs": null,
+            "verifiedNewJobs": 0,
+            "activeJobs": 419,
+            "sourceResults": [
+              {
+                "source": "LinkedIn Jobs",
+                "verified": true,
+                "individualCardsVerified": 1,
+                "queries": [
+                  "Recupero scheda barista La Ménagère Firenze"
+                ],
+                "verifiedUrls": [
+                  "https://it.linkedin.com/jobs/view/barista-at-la-m%C3%A9nag%C3%A8re-4492441212"
+                ],
+                "notes": "Già presente linkedin-4492441212.",
+                "pagination": "Solo scheda individuale"
+              },
+              {
+                "source": "Indeed Italia",
+                "verified": true,
+                "individualCardsVerified": 1,
+                "queries": [
+                  "Recupero scheda Hoppy Lab Arezzo"
+                ],
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=8394ede514ab4953"
+                ],
+                "notes": "Richiede inglese ed esperienza, compatibilità con A1 non confermata.",
+                "pagination": "Solo scheda individuale"
+              },
+              {
+                "source": "Michael Page Italia",
+                "verified": false,
+                "individualCardsVerified": 0,
+                "attempts": 2,
+                "errors": [
+                  "Scheda inaccessibile dopo due tentativi"
+                ],
+                "attemptedUrls": [
+                  "https://www.michaelpage.it/job-detail/sales-assistant-firenze-settore-gioielli/ref/jn-072026-7063252"
+                ],
+                "pagination": "Indisponibile"
+              }
+            ],
+            "notes": "Recupero limitato alle schede pendenti e conferma pubblicazione. Copertura territoriale e paginazione ancora incomplete. Esiti primari preservati."
           }
-        ]
+        ],
+        "publication": {
+          "status": "verified",
+          "verifiedAt": "2026-12-27T15:13:14.103Z",
+          "blobSha": "63b791f5b3d3df40dd0f2016107543aa5896eb47",
+          "commit": "2162ef328904374eb695ce92a92c106489ac0ad8",
+          "pagesExactMatch": true
+        }
       }
     },
     "history": {
