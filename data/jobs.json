@@ -13370,7 +13370,14 @@
                 ]
               }
             ],
-            "activeJobs": 419
+            "activeJobs": 419,
+            "publication": {
+              "status": "verified",
+              "verifiedAt": "2026-12-27T09:15:12.411Z",
+              "commit": "3d4f117ee860a0d8e38e09f436af30755357065a",
+              "blobSha": "5895267b927117e05cfe1e3f48ef06d036ff29cf",
+              "pagesExactMatch": true
+            }
           }
         ]
       }
