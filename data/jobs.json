@@ -13872,7 +13872,16 @@
         "newJobs": null,
         "verifiedNewJobs": 0,
         "activeJobs": 419,
-        "notes": "Ricerca parziale. Tutte le parole chiave interrogate; Indeed limitato ad Arezzo. Verificata una scheda per ciascuna delle nove fonti accessibili. Nessuna nuova posizione verificata e compatibile; restano candidati e paginazione da esaminare. Nessuna disattivazione."
+        "notes": "Ricerca parziale. Tutte le parole chiave interrogate; Indeed limitato ad Arezzo. Verificata una scheda per ciascuna delle nove fonti accessibili. Nessuna nuova posizione verificata e compatibile; restano candidati e paginazione da esaminare. Nessuna disattivazione.",
+        "recoveries": [
+          {
+            "id": "recovery-2026-12-27T15:12:44.371Z",
+            "status": "running",
+            "scheduledFor": "2026-12-27T15:30:00+01:00",
+            "startedAt": "2026-12-27T15:12:44.371Z",
+            "heartbeatAt": "2026-12-27T15:12:44.371Z"
+          }
+        ]
       }
     },
     "history": {
