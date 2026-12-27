@@ -12677,7 +12677,145 @@
             "errors": [],
             "uniquePositionsReturned": 43,
             "retry": "ristorazione",
-            "notes": "Offerta Attal già presente, scheda dichiara annuncio scaduto; altri risultati pertinenti già presenti o requisiti/geografia non verificati."
+            "notes": "Offerta Attal già presente, scheda dichiara annuncio scaduto; altri risultati pertinenti già presenti o requisiti/geografia non verificati.",
+            "recoveries": [
+              {
+                "source": "Indeed Italia",
+                "status": "partial",
+                "attempted": true,
+                "verified": true,
+                "checkedAt": "2026-12-27T09:13:56.346Z",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "queries": [
+                  {
+                    "query": "addetto vendita",
+                    "resultsShown": 10,
+                    "totalAvailable": 104
+                  },
+                  {
+                    "query": "commessa",
+                    "resultsShown": 10,
+                    "totalAvailable": 96
+                  },
+                  {
+                    "query": "cassiere",
+                    "resultsShown": 1,
+                    "totalAvailable": 4
+                  },
+                  {
+                    "query": "supermercato",
+                    "resultsShown": 10,
+                    "totalAvailable": 38
+                  },
+                  {
+                    "query": "GDO",
+                    "resultsShown": 10,
+                    "totalAvailable": 37
+                  },
+                  {
+                    "query": "alimentari",
+                    "resultsShown": 10,
+                    "totalAvailable": 55
+                  },
+                  {
+                    "query": "surgelati",
+                    "resultsShown": 1,
+                    "totalAvailable": 1
+                  },
+                  {
+                    "query": "banco gastronomia",
+                    "resultsShown": 3,
+                    "totalAvailable": 3
+                  },
+                  {
+                    "query": "barista",
+                    "resultsShown": 10,
+                    "totalAvailable": 40
+                  },
+                  {
+                    "query": "banconista",
+                    "resultsShown": 10,
+                    "totalAvailable": 38
+                  },
+                  {
+                    "query": "ristorazione",
+                    "resultsShown": 10,
+                    "totalAvailable": 278
+                  },
+                  {
+                    "query": "addetto mensa",
+                    "resultsShown": 2,
+                    "totalAvailable": 4
+                  },
+                  {
+                    "query": "porzionamento pasti",
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "distribuzione pasti",
+                    "resultsShown": 3,
+                    "totalAvailable": 8
+                  },
+                  {
+                    "query": "confezionamento",
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "pelletteria",
+                    "resultsShown": 7,
+                    "totalAvailable": 10
+                  },
+                  {
+                    "query": "operaio produzione",
+                    "resultsShown": 6,
+                    "totalAvailable": 12
+                  },
+                  {
+                    "query": "magazziniere",
+                    "resultsShown": 9,
+                    "totalAvailable": 16
+                  },
+                  {
+                    "query": "ricevimento merci",
+                    "resultsShown": 3,
+                    "totalAvailable": 3
+                  },
+                  {
+                    "query": "smistamento merci",
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "servizi operativi",
+                    "resultsShown": 10,
+                    "totalAvailable": 207
+                  }
+                ],
+                "retry": {
+                  "query": "addetto mensa",
+                  "resultsShown": 1,
+                  "totalAvailable": 4
+                },
+                "uniquePositionsReturned": 89,
+                "individualCardsVerified": 4,
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=649c20e28f0e72bd",
+                  "https://it.indeed.com/viewjob?jk=dcf167aa92ca5b3a",
+                  "https://it.indeed.com/viewjob?jk=88fc0b2c99bfe6d1",
+                  "https://it.indeed.com/viewjob?jk=0ac64043649672fc"
+                ],
+                "pagination": "Massimo 10 risultati per query, cursore assente. Copertura Firenze aggiuntiva a Reggello; restanti comuni non coperti dal connettore in questo slot.",
+                "errors": [
+                  "Cinque link brevi non accessibili tramite web; recuperate quattro schede canoniche. Bricocenter non recuperato in questo controllo."
+                ],
+                "notes": "Job Italia, Sodexo e lavanderia già presenti. OVS Talenti riporta identiche mansioni, sede e contratto del record ovs-firenze-talenti-8950; deduplicato per posizione.",
+                "recoveryId": "recovery-2026-12-27T09:12:32.094Z"
+              }
+            ]
           },
           "linkedin": {
             "source": "LinkedIn Jobs",
@@ -12697,7 +12835,28 @@
             ],
             "pagination": "Ricerca indicizzata, paginazione nativa non esaurita.",
             "errors": [],
-            "notes": "Scheda AxL verificata, diploma tecnico obbligatorio incompatibile."
+            "notes": "Scheda AxL verificata, diploma tecnico obbligatorio incompatibile.",
+            "recoveries": [
+              {
+                "source": "LinkedIn Jobs",
+                "status": "partial",
+                "attempted": true,
+                "verified": true,
+                "checkedAt": "2026-12-27T09:13:56.346Z",
+                "queries": [
+                  "Recupero schede individuate nelle ricerche primarie"
+                ],
+                "individualCardsVerified": 2,
+                "verifiedUrls": [
+                  "https://it.linkedin.com/jobs/view/magazziniere-ovs-firenze-talenti-at-ovs-s-p-a-4503829496",
+                  "https://it.linkedin.com/jobs/view/addetto-a-market-per-hu-norcenni-girasole-village-at-human-company-4504673357"
+                ],
+                "pagination": "Recupero schede; paginazione nativa non esaurita.",
+                "errors": [],
+                "notes": "OVS deduplicato per mansioni/sede/contratto con ovs-firenze-talenti-8950 e scheda aziendale 8950 verificata. Human Company richiede inglese operativo per clientela internazionale, compatibilità con A1 non confermata.",
+                "recoveryId": "recovery-2026-12-27T09:12:32.094Z"
+              }
+            ]
           }
         },
         "sourceResults": [
@@ -13012,11 +13171,206 @@
         "recoveries": [
           {
             "id": "recovery-2026-12-27T09:12:32.094Z",
-            "status": "running",
+            "status": "partial",
             "scheduledFor": "2026-12-27T09:30:00+01:00",
             "startedAt": "2026-12-27T09:12:32.094Z",
-            "heartbeatAt": "2026-12-27T09:12:32.094Z",
-            "notes": "Recupero delle schede rimaste inaccessibili e verifica della pubblicazione; preservati gli esiti della scansione primaria."
+            "heartbeatAt": "2026-12-27T09:13:56.346Z",
+            "notes": "Recuperate 2 schede LinkedIn e 4 Indeed. Nessuna nuova posizione verificata dopo deduplicazione. Copertura globale resta parziale, Michael Page indisponibile e paginazione incompleta. Preservati esiti primari degli altri portali e generatedAt.",
+            "completedAt": "2026-12-27T09:13:56.346Z",
+            "delaySeconds": 2552,
+            "requiredSourcesTotal": 10,
+            "requiredSourcesChecked": 2,
+            "portalsAttempted": 4,
+            "portalsVerified": 2,
+            "portalsUnavailable": 2,
+            "newJobs": null,
+            "verifiedNewJobs": 0,
+            "sourceResults": [
+              {
+                "source": "LinkedIn Jobs",
+                "status": "partial",
+                "attempted": true,
+                "verified": true,
+                "checkedAt": "2026-12-27T09:13:56.346Z",
+                "queries": [
+                  "Recupero schede individuate nelle ricerche primarie"
+                ],
+                "individualCardsVerified": 2,
+                "verifiedUrls": [
+                  "https://it.linkedin.com/jobs/view/magazziniere-ovs-firenze-talenti-at-ovs-s-p-a-4503829496",
+                  "https://it.linkedin.com/jobs/view/addetto-a-market-per-hu-norcenni-girasole-village-at-human-company-4504673357"
+                ],
+                "pagination": "Recupero schede; paginazione nativa non esaurita.",
+                "errors": [],
+                "notes": "OVS deduplicato per mansioni/sede/contratto con ovs-firenze-talenti-8950 e scheda aziendale 8950 verificata. Human Company richiede inglese operativo per clientela internazionale, compatibilità con A1 non confermata."
+              },
+              {
+                "source": "Indeed Italia",
+                "status": "partial",
+                "attempted": true,
+                "verified": true,
+                "checkedAt": "2026-12-27T09:13:56.346Z",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "queries": [
+                  {
+                    "query": "addetto vendita",
+                    "resultsShown": 10,
+                    "totalAvailable": 104
+                  },
+                  {
+                    "query": "commessa",
+                    "resultsShown": 10,
+                    "totalAvailable": 96
+                  },
+                  {
+                    "query": "cassiere",
+                    "resultsShown": 1,
+                    "totalAvailable": 4
+                  },
+                  {
+                    "query": "supermercato",
+                    "resultsShown": 10,
+                    "totalAvailable": 38
+                  },
+                  {
+                    "query": "GDO",
+                    "resultsShown": 10,
+                    "totalAvailable": 37
+                  },
+                  {
+                    "query": "alimentari",
+                    "resultsShown": 10,
+                    "totalAvailable": 55
+                  },
+                  {
+                    "query": "surgelati",
+                    "resultsShown": 1,
+                    "totalAvailable": 1
+                  },
+                  {
+                    "query": "banco gastronomia",
+                    "resultsShown": 3,
+                    "totalAvailable": 3
+                  },
+                  {
+                    "query": "barista",
+                    "resultsShown": 10,
+                    "totalAvailable": 40
+                  },
+                  {
+                    "query": "banconista",
+                    "resultsShown": 10,
+                    "totalAvailable": 38
+                  },
+                  {
+                    "query": "ristorazione",
+                    "resultsShown": 10,
+                    "totalAvailable": 278
+                  },
+                  {
+                    "query": "addetto mensa",
+                    "resultsShown": 2,
+                    "totalAvailable": 4
+                  },
+                  {
+                    "query": "porzionamento pasti",
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "distribuzione pasti",
+                    "resultsShown": 3,
+                    "totalAvailable": 8
+                  },
+                  {
+                    "query": "confezionamento",
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "pelletteria",
+                    "resultsShown": 7,
+                    "totalAvailable": 10
+                  },
+                  {
+                    "query": "operaio produzione",
+                    "resultsShown": 6,
+                    "totalAvailable": 12
+                  },
+                  {
+                    "query": "magazziniere",
+                    "resultsShown": 9,
+                    "totalAvailable": 16
+                  },
+                  {
+                    "query": "ricevimento merci",
+                    "resultsShown": 3,
+                    "totalAvailable": 3
+                  },
+                  {
+                    "query": "smistamento merci",
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "servizi operativi",
+                    "resultsShown": 10,
+                    "totalAvailable": 207
+                  }
+                ],
+                "retry": {
+                  "query": "addetto mensa",
+                  "resultsShown": 1,
+                  "totalAvailable": 4
+                },
+                "uniquePositionsReturned": 89,
+                "individualCardsVerified": 4,
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=649c20e28f0e72bd",
+                  "https://it.indeed.com/viewjob?jk=dcf167aa92ca5b3a",
+                  "https://it.indeed.com/viewjob?jk=88fc0b2c99bfe6d1",
+                  "https://it.indeed.com/viewjob?jk=0ac64043649672fc"
+                ],
+                "pagination": "Massimo 10 risultati per query, cursore assente. Copertura Firenze aggiuntiva a Reggello; restanti comuni non coperti dal connettore in questo slot.",
+                "errors": [
+                  "Cinque link brevi non accessibili tramite web; recuperate quattro schede canoniche. Bricocenter non recuperato in questo controllo."
+                ],
+                "notes": "Job Italia, Sodexo e lavanderia già presenti. OVS Talenti riporta identiche mansioni, sede e contratto del record ovs-firenze-talenti-8950; deduplicato per posizione."
+              },
+              {
+                "source": "Openjobmetis",
+                "status": "unavailable",
+                "attempted": true,
+                "verified": false,
+                "individualCardsVerified": 0,
+                "attempts": 2,
+                "errors": [
+                  "Scheda individuale inaccessibile dopo due tentativi web."
+                ],
+                "pagination": "Non disponibile",
+                "attemptedUrls": [
+                  "https://openjobmetis.it/it/candidati/offerte-di-lavoro/addetto-addetta-alla-cucina-industriale-e-al-porzionamento-137585"
+                ]
+              },
+              {
+                "source": "Michael Page Italia",
+                "status": "unavailable",
+                "attempted": true,
+                "verified": false,
+                "individualCardsVerified": 0,
+                "attempts": 2,
+                "errors": [
+                  "Scheda individuale inaccessibile dopo due tentativi web."
+                ],
+                "pagination": "Non disponibile",
+                "attemptedUrls": [
+                  "https://www.michaelpage.it/job-detail/sales-assistant-firenze-settore-gioielli/ref/jn-072026-7063252"
+                ]
+              }
+            ],
+            "activeJobs": 419
           }
         ]
       }
