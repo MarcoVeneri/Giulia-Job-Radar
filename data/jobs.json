@@ -13199,6 +13199,14 @@
             ]
           }
         ]
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-28T15:30:00+01:00",
+        "startedAt": "2026-12-28T14:26:29.637Z",
+        "heartbeatAt": "2026-12-28T14:26:29.637Z",
+        "requiredSourcesTotal": 10,
+        "checkpoints": {}
       }
     },
     "history": {
