@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:44:44.923903+01:00",
+  "generatedAt": "2026-12-28T08:33:25.341Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13181,7 +13181,11 @@
         "delaySeconds": 0,
         "notes": "Copertura parziale. 21 parole chiave su Indeed Montevarchi; quattro query indicizzate per ciascuna altra fonte. Nove fonti con scheda individuale verificata, Michael Page inaccessibile dopo retry. Nessuna nuova offerta verificata aggiunta; schede idonee controllate già presenti. Paginazione e copertura geografica completa da recuperare.",
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2026-12-28T08:33:25.341Z",
+          "commitSha": "6ca3c82fcee4bf859288c43d104d74fa39bbf150",
+          "contentSha": "3684daa9ffb7d14bb1b28b8990f5165dd55b09a8",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
         }
       }
     },
