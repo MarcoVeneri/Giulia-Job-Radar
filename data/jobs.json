@@ -12549,10 +12549,10 @@
     "date": "2026-12-28",
     "runs": {
       "09:30": {
-        "status": "partial",
+        "status": "running",
         "scheduledFor": "2026-12-28T09:30:00+01:00",
         "startedAt": "2026-12-28T08:29:47.490Z",
-        "heartbeatAt": "2026-12-28T08:32:10.053Z",
+        "heartbeatAt": "2026-12-28T09:17:55.972Z",
         "requiredSourcesTotal": 10,
         "checkpoints": {
           "indeed": {
@@ -13186,7 +13186,19 @@
           "commitSha": "6ca3c82fcee4bf859288c43d104d74fa39bbf150",
           "contentSha": "3684daa9ffb7d14bb1b28b8990f5165dd55b09a8",
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
-        }
+        },
+        "recoveries": [
+          {
+            "scheduledFor": "2026-12-28T10:15:00+01:00",
+            "startedAt": "2026-12-28T09:17:55.972Z",
+            "heartbeatAt": "2026-12-28T09:17:55.972Z",
+            "status": "running",
+            "scope": [
+              "Indeed Italia: Firenze, copertura mancante",
+              "Michael Page Italia: verifica mancante"
+            ]
+          }
+        ]
       }
     },
     "history": {
