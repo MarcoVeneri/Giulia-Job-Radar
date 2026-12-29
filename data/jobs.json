@@ -76293,6 +76293,13 @@
         "requiredSourcesChecked": 6,
         "activeJobs": 419,
         "notes": "Recupero delle schede individuali sui portali del catalogo. Copertura parziale."
+      },
+      "2026-12-29/09:30": {
+        "startedAt": "2026-12-29T18:14:53.380340+01:00",
+        "status": "running",
+        "newJobs": null,
+        "sourcesChecked": [],
+        "errors": {}
       }
     }
   }
