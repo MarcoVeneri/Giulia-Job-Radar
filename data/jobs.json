@@ -13178,6 +13178,14 @@
             "delaySeconds": 0
           }
         ]
+      },
+      "15:30": {
+        "scheduledFor": "2026-12-29T15:30:00+01:00",
+        "startedAt": "2026-12-29T14:27:48.548Z",
+        "heartbeatAt": "2026-12-29T14:27:48.548Z",
+        "status": "running",
+        "requiredSourcesTotal": 10,
+        "checkpoints": {}
       }
     },
     "history": {
