@@ -13278,7 +13278,7 @@
       "15:30": {
         "scheduledFor": "2026-12-29T15:30:00+01:00",
         "startedAt": "2026-12-29T14:27:48.548Z",
-        "heartbeatAt": "2026-12-29T15:15:27.698Z",
+        "heartbeatAt": "2026-12-29T15:16:00.194Z",
         "status": "partial",
         "requiredSourcesTotal": 10,
         "checkpoints": {
@@ -13668,10 +13668,21 @@
             "errors": [
               "Prima scheda non accessibile, recuperata scheda alternativa dello stesso portale."
             ],
-            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento.",
+            "recoveryHistory": [
+              {
+                "source": "LinkedIn Jobs",
+                "query": "site.linkedin.com/jobs/view \"Firenze\" \"addetto\" \"mensa\"",
+                "individualCardsVerified": 0,
+                "notes": "Scheda Camst 4502959062 già presente, apertura fallita due volte.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ]
           }
         },
-        "completedAt": "2026-12-29T14:28:49.016Z",
+        "completedAt": "2026-12-29T15:16:00.194Z",
         "delaySeconds": 0,
         "sourceResults": [
           {
@@ -13693,7 +13704,18 @@
             "errors": [
               "Prima scheda non accessibile, recuperata scheda alternativa dello stesso portale."
             ],
-            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento.",
+            "recoveryHistory": [
+              {
+                "source": "LinkedIn Jobs",
+                "query": "site.linkedin.com/jobs/view \"Firenze\" \"addetto\" \"mensa\"",
+                "individualCardsVerified": 0,
+                "notes": "Scheda Camst 4502959062 già presente, apertura fallita due volte.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ]
           },
           {
             "source": "Randstad Italia",
@@ -13712,7 +13734,18 @@
             "coverageComplete": false,
             "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
             "errors": [],
-            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento.",
+            "recoveryHistory": [
+              {
+                "source": "Randstad Italia",
+                "query": "site.randstad.it/offerte-lavoro \"Bucine\" operaio",
+                "individualCardsVerified": 1,
+                "notes": "Scheda fc66213d-951b-4bd6-baa4-c2fabda1f449 letta, mansioni agricole con trattore e animali non coerenti con il profilo.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ]
           },
           {
             "source": "Gi Group",
@@ -13733,7 +13766,18 @@
             "errors": [
               "Prima scheda non accessibile, recuperata scheda alternativa dello stesso portale."
             ],
-            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento.",
+            "recoveryHistory": [
+              {
+                "source": "Gi Group",
+                "query": "site.gigroup.it/offerte-lavoro-dettaglio \"Loro Ciuffenna\"",
+                "individualCardsVerified": 0,
+                "notes": "Scheda 1398037 rinvia a indice Bucine, non verificata.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ]
           },
           {
             "source": "Indeed Italia",
@@ -13901,6 +13945,205 @@
                 "resultsShown": 10,
                 "totalAvailable": 31
               }
+            ],
+            "recoveryHistory": [
+              {
+                "queries": [
+                  {
+                    "query": "addetto vendita",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 102
+                  },
+                  {
+                    "query": "commessa",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 91
+                  },
+                  {
+                    "query": "cassiere",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 3,
+                    "totalAvailable": 6
+                  },
+                  {
+                    "query": "supermercato",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 38
+                  },
+                  {
+                    "query": "GDO",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 38
+                  },
+                  {
+                    "query": "alimentari",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 50
+                  },
+                  {
+                    "query": "surgelati",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 1,
+                    "totalAvailable": 1
+                  },
+                  {
+                    "query": "banco gastronomia",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 3,
+                    "totalAvailable": 3
+                  },
+                  {
+                    "query": "barista",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 40
+                  },
+                  {
+                    "query": "banconista",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 41
+                  },
+                  {
+                    "query": "ristorazione",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 276
+                  },
+                  {
+                    "query": "addetto mensa",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 2,
+                    "totalAvailable": 3
+                  },
+                  {
+                    "query": "porzionamento pasti",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "distribuzione pasti",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 4,
+                    "totalAvailable": 7
+                  },
+                  {
+                    "query": "confezionamento",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "pelletteria",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 8,
+                    "totalAvailable": 9
+                  },
+                  {
+                    "query": "operaio produzione",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 6,
+                    "totalAvailable": 9
+                  },
+                  {
+                    "query": "magazziniere",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 17
+                  },
+                  {
+                    "query": "ricevimento merci",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 2,
+                    "totalAvailable": 2
+                  },
+                  {
+                    "query": "smistamento merci",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "servizi operativi",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 197
+                  }
+                ],
+                "uniqueResults": 90,
+                "individualCardsVerified": 4,
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=5ed2433f0664049d",
+                  "https://it.indeed.com/viewjob?jk=f0bee027e222325b",
+                  "https://it.indeed.com/viewjob?jk=4d239496753f01ba",
+                  "https://it.indeed.com/viewjob?jk=067be573bd9c644e"
+                ],
+                "pendingIndividualUrls": [
+                  "https://it.indeed.com/viewjob?jk=743d5a108fd1fdc9"
+                ],
+                "pagination": "Massimo 10 risultati per query, API senza cursore. Copertura Firenze e altri comuni incompleta.",
+                "retries": [
+                  {
+                    "query": "magazzino mensa produzione",
+                    "resultsShown": 0
+                  },
+                  {
+                    "query": "magazziniere",
+                    "resultsShown": 10
+                  }
+                ],
+                "errors": [
+                  "Short link non leggibili dal motore web, risolti tramite HTTP. Scheda Zoolandia non estratta, lasciata in attesa."
+                ]
+              }
             ]
           },
           {
@@ -13920,7 +14163,18 @@
             "coverageComplete": false,
             "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
             "errors": [],
-            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento.",
+            "recoveryHistory": [
+              {
+                "source": "Adecco Italia",
+                "query": "site.adecco.it/offerta \"Laterina\"",
+                "individualCardsVerified": 0,
+                "notes": "Nessuna nuova scheda pertinente restituita.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ]
           },
           {
             "source": "Manpower Italia",
@@ -13939,7 +14193,18 @@
             "coverageComplete": false,
             "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
             "errors": [],
-            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento.",
+            "recoveryHistory": [
+              {
+                "source": "Manpower Italia",
+                "query": "site.manpower.it \"Rignano\" magazzino",
+                "individualCardsVerified": 0,
+                "notes": "Indice con risultati fuori comune, nessuna nuova scheda pertinente verificata.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ]
           },
           {
             "source": "Synergie Italia",
@@ -13958,7 +14223,18 @@
             "coverageComplete": false,
             "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
             "errors": [],
-            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento.",
+            "recoveryHistory": [
+              {
+                "source": "Synergie Italia",
+                "query": "site.synergie-italia.it \"Castelfranco Piandiscò\" confezionamento",
+                "individualCardsVerified": 1,
+                "notes": "Scheda 366447 letta, richiede autonomia e un anno di montaggio pelletteria, requisito non confermato.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ]
           },
           {
             "source": "Openjobmetis",
@@ -13977,7 +14253,18 @@
             "coverageComplete": false,
             "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
             "errors": [],
-            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento.",
+            "recoveryHistory": [
+              {
+                "source": "Openjobmetis",
+                "query": "site.openjobmetis.it \"Laterina\" produzione",
+                "individualCardsVerified": 1,
+                "notes": "Scheda 140239 letta, magazzino fiscale con dimestichezza gestionali superiore al profilo base.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ]
           },
           {
             "source": "Michael Page Italia",
@@ -13996,7 +14283,18 @@
             "coverageComplete": false,
             "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
             "errors": [],
-            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento.",
+            "recoveryHistory": [
+              {
+                "source": "Michael Page Italia",
+                "query": "site.michaelpage.it \"Firenze\" magazziniere",
+                "individualCardsVerified": 0,
+                "notes": "Nessuna nuova scheda pertinente restituita.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ]
           },
           {
             "source": "Lavoro per Te Toscana",
@@ -14015,30 +14313,44 @@
             "coverageComplete": false,
             "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
             "errors": [],
-            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento.",
+            "recoveryHistory": [
+              {
+                "source": "Lavoro per Te Toscana",
+                "query": "site.lavoro.regione.toscana.it \"Cavriglia\" \"operaio\"",
+                "individualCardsVerified": 0,
+                "notes": "AR307529 apre modulo vuoto, scheda non verificata.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ]
           }
         ],
         "requiredSourcesChecked": 10,
         "portalsAttempted": 10,
         "portalsVerified": 10,
         "portalsUnavailable": 0,
-        "newJobs": null,
-        "verifiedNewJobs": 0,
-        "activeJobs": 420,
-        "notes": "Tutti i portali tentati e almeno una scheda verificata per ciascuno. Copertura territoriale e paginazione incomplete. Recuperati errori su LinkedIn e Gi Group con schede alternative.",
+        "newJobs": 4,
+        "verifiedNewJobs": 4,
+        "activeJobs": 424,
+        "notes": "Scansione principale e recupero 16:15. Quattro nuove offerte verificate. Verifica di almeno una scheda per ciascuna fonte conservata dalla scansione principale. Geografia e paginazione ancora incomplete.",
         "publication": {
-          "status": "verified",
-          "verifiedAt": "2026-12-29T14:30:08.638Z",
-          "commitSha": "94e19eadda71669ed1119b7b8e12b8b439cd28f5",
-          "contentSha": "d3d22840cd6f1f465b60e1157c5976e7347ea0ba",
-          "method": "Rilettura commit e corrispondenza SHA blob Pages"
+          "status": "pending",
+          "previous": {
+            "status": "verified",
+            "verifiedAt": "2026-12-29T14:30:08.638Z",
+            "commitSha": "94e19eadda71669ed1119b7b8e12b8b439cd28f5",
+            "contentSha": "d3d22840cd6f1f465b60e1157c5976e7347ea0ba",
+            "method": "Rilettura commit e corrispondenza SHA blob Pages"
+          }
         },
         "recoveries": [
           {
             "scheduledFor": "2026-12-29T16:15:00+01:00",
             "startedAt": "2026-12-29T15:13:23.281Z",
-            "heartbeatAt": "2026-12-29T15:15:27.698Z",
-            "status": "running",
+            "heartbeatAt": "2026-12-29T15:16:00.194Z",
+            "status": "partial",
             "mode": "recovery",
             "targetScheduledFor": "2026-12-29T15:30:00+01:00",
             "verifiedNewJobs": 4,
@@ -14238,7 +14550,98 @@
               "errors": [
                 "Short link non leggibili dal motore web, risolti tramite HTTP. Scheda Zoolandia non estratta, lasciata in attesa."
               ]
-            }
+            },
+            "completedAt": "2026-12-29T15:16:00.194Z",
+            "delaySeconds": 0,
+            "sourceResults": [
+              {
+                "source": "LinkedIn Jobs",
+                "query": "site.linkedin.com/jobs/view \"Firenze\" \"addetto\" \"mensa\"",
+                "individualCardsVerified": 0,
+                "notes": "Scheda Camst 4502959062 già presente, apertura fallita due volte.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              },
+              {
+                "source": "Randstad Italia",
+                "query": "site.randstad.it/offerte-lavoro \"Bucine\" operaio",
+                "individualCardsVerified": 1,
+                "notes": "Scheda fc66213d-951b-4bd6-baa4-c2fabda1f449 letta, mansioni agricole con trattore e animali non coerenti con il profilo.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              },
+              {
+                "source": "Gi Group",
+                "query": "site.gigroup.it/offerte-lavoro-dettaglio \"Loro Ciuffenna\"",
+                "individualCardsVerified": 0,
+                "notes": "Scheda 1398037 rinvia a indice Bucine, non verificata.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              },
+              {
+                "source": "Adecco Italia",
+                "query": "site.adecco.it/offerta \"Laterina\"",
+                "individualCardsVerified": 0,
+                "notes": "Nessuna nuova scheda pertinente restituita.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              },
+              {
+                "source": "Manpower Italia",
+                "query": "site.manpower.it \"Rignano\" magazzino",
+                "individualCardsVerified": 0,
+                "notes": "Indice con risultati fuori comune, nessuna nuova scheda pertinente verificata.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              },
+              {
+                "source": "Synergie Italia",
+                "query": "site.synergie-italia.it \"Castelfranco Piandiscò\" confezionamento",
+                "individualCardsVerified": 1,
+                "notes": "Scheda 366447 letta, richiede autonomia e un anno di montaggio pelletteria, requisito non confermato.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              },
+              {
+                "source": "Openjobmetis",
+                "query": "site.openjobmetis.it \"Laterina\" produzione",
+                "individualCardsVerified": 1,
+                "notes": "Scheda 140239 letta, magazzino fiscale con dimestichezza gestionali superiore al profilo base.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              },
+              {
+                "source": "Michael Page Italia",
+                "query": "site.michaelpage.it \"Firenze\" magazziniere",
+                "individualCardsVerified": 0,
+                "notes": "Nessuna nuova scheda pertinente restituita.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              },
+              {
+                "source": "Lavoro per Te Toscana",
+                "query": "site.lavoro.regione.toscana.it \"Cavriglia\" \"operaio\"",
+                "individualCardsVerified": 0,
+                "notes": "AR307529 apre modulo vuoto, scheda non verificata.",
+                "checkedAt": "2026-12-29T15:16:00.194Z",
+                "pagination": "Prima pagina indicizzata, copertura non esaurita.",
+                "coverageComplete": false
+              }
+            ],
+            "portalsAttempted": 10,
+            "portalsVerified": 4,
+            "portalsUnavailable": 0,
+            "newJobs": 4,
+            "activeJobs": 424,
+            "notes": "Recupero delle fonti e aree mancanti. Quattro nuove offerte Indeed verificate. Tutte le coperture restano parziali. Nessun errore di accesso ha cancellato esiti precedenti."
           }
         ]
       }
