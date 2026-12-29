@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:12:05.798725+01:00",
+  "generatedAt": "2026-12-29T15:17:15.064Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -14336,14 +14336,11 @@
         "activeJobs": 424,
         "notes": "Scansione principale e recupero 16:15. Quattro nuove offerte verificate. Verifica di almeno una scheda per ciascuna fonte conservata dalla scansione principale. Geografia e paginazione ancora incomplete.",
         "publication": {
-          "status": "pending",
-          "previous": {
-            "status": "verified",
-            "verifiedAt": "2026-12-29T14:30:08.638Z",
-            "commitSha": "94e19eadda71669ed1119b7b8e12b8b439cd28f5",
-            "contentSha": "d3d22840cd6f1f465b60e1157c5976e7347ea0ba",
-            "method": "Rilettura commit e corrispondenza SHA blob Pages"
-          }
+          "status": "verified",
+          "verifiedAt": "2026-12-29T15:17:15.064Z",
+          "commitSha": "dac39cc413a63bef2c9be25c08ee8ae5127f0bfd",
+          "contentSha": "39b86da5b8e95ac89470bb83c2ec50354768c2eb",
+          "method": "Rilettura commit e corrispondenza SHA blob del JSON Pages"
         },
         "recoveries": [
           {
@@ -14641,7 +14638,14 @@
             "portalsUnavailable": 0,
             "newJobs": 4,
             "activeJobs": 424,
-            "notes": "Recupero delle fonti e aree mancanti. Quattro nuove offerte Indeed verificate. Tutte le coperture restano parziali. Nessun errore di accesso ha cancellato esiti precedenti."
+            "notes": "Recupero delle fonti e aree mancanti. Quattro nuove offerte Indeed verificate. Tutte le coperture restano parziali. Nessun errore di accesso ha cancellato esiti precedenti.",
+            "publication": {
+              "status": "verified",
+              "verifiedAt": "2026-12-29T15:17:15.064Z",
+              "commitSha": "dac39cc413a63bef2c9be25c08ee8ae5127f0bfd",
+              "contentSha": "39b86da5b8e95ac89470bb83c2ec50354768c2eb",
+              "method": "Rilettura commit e corrispondenza SHA blob del JSON Pages"
+            }
           }
         ]
       }
