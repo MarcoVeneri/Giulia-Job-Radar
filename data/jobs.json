@@ -12576,7 +12576,7 @@
       "09:30": {
         "scheduledFor": "2026-12-29T09:30:00+01:00",
         "startedAt": "2026-12-29T08:29:37.356Z",
-        "heartbeatAt": "2026-12-29T08:30:58.202Z",
+        "heartbeatAt": "2026-12-29T09:13:24.435Z",
         "status": "partial",
         "checkpoints": {
           "indeed": {
@@ -13132,7 +13132,15 @@
         "notes": "Ricerca indicizzata su 10 fonti con tutte le parole chiave e comuni. Indeed connettore limitato a Montevarchi e prima pagina. Verifiche individuali incomplete per Adecco, Manpower e Michael Page. Eurospin Arezzo già presente per posizione. Openjobmetis alta moda Montevarchi possibile duplicato, non aggiunto.",
         "publication": {
           "status": "pending"
-        }
+        },
+        "recoveries": [
+          {
+            "scheduledFor": "2026-12-29T10:15:00+01:00",
+            "startedAt": "2026-12-29T09:13:24.435Z",
+            "heartbeatAt": "2026-12-29T09:13:24.435Z",
+            "status": "running"
+          }
+        ]
       }
     },
     "history": {
