@@ -13155,7 +13155,11 @@
         "activeJobs": 420,
         "notes": "Recuperate le tre verifiche individuali mancanti. Tutti i portali hanno almeno una scheda verificata. Copertura territoriale e paginazione ancora incomplete. Conservata la nuova offerta della scansione primaria.",
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2026-12-29T09:15:13.001Z",
+          "commitSha": "52b558997de7ef0b1f4e47966a688cff310c267c",
+          "contentSha": "721427493912d12e82ef6841bed919e4f8100966",
+          "method": "Rilettura commit e confronto esatto SHA blob del JSON Pages"
         },
         "recoveries": [
           {
