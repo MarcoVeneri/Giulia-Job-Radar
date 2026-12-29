@@ -13182,10 +13182,558 @@
       "15:30": {
         "scheduledFor": "2026-12-29T15:30:00+01:00",
         "startedAt": "2026-12-29T14:27:48.548Z",
-        "heartbeatAt": "2026-12-29T14:27:48.548Z",
-        "status": "running",
+        "heartbeatAt": "2026-12-29T14:28:49.016Z",
+        "status": "partial",
         "requiredSourcesTotal": 10,
-        "checkpoints": {}
+        "checkpoints": {
+          "indeed": {
+            "source": "Indeed Italia",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://it.indeed.com/viewjob?jk=c6ab0044634d8751",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [],
+            "notes": "API Indeed interrogata su Reggello. Massimo 10 risultati per query, nessun cursore esposto. Altri comuni da completare.",
+            "connectorQueries": [
+              {
+                "query": "addetto vendita",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 9,
+                "totalAvailable": 12
+              },
+              {
+                "query": "commessa",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 5,
+                "totalAvailable": 7
+              },
+              {
+                "query": "cassiere",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "supermercato",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 2,
+                "totalAvailable": 3
+              },
+              {
+                "query": "GDO",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 2,
+                "totalAvailable": 3
+              },
+              {
+                "query": "alimentari",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 8,
+                "totalAvailable": 13
+              },
+              {
+                "query": "surgelati",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "barista",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 3,
+                "totalAvailable": 4
+              },
+              {
+                "query": "banconista",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 1,
+                "totalAvailable": 2
+              },
+              {
+                "query": "ristorazione",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 10,
+                "totalAvailable": 79
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "confezionamento",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "pelletteria",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 2,
+                "totalAvailable": 2
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 2,
+                "totalAvailable": 5
+              },
+              {
+                "query": "magazziniere",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 10,
+                "totalAvailable": 31
+              }
+            ]
+          },
+          "linkedin": {
+            "source": "LinkedIn Jobs",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:linkedin.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [
+              "Prima scheda non accessibile, recuperata scheda alternativa dello stesso portale."
+            ],
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+          }
+        },
+        "completedAt": "2026-12-29T14:28:49.016Z",
+        "delaySeconds": 0,
+        "sourceResults": [
+          {
+            "source": "LinkedIn Jobs",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:linkedin.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:linkedin.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://it.linkedin.com/jobs/view/addetto-alla-vendite-e-magazziniere-at-omnivolt-4440967076",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [
+              "Prima scheda non accessibile, recuperata scheda alternativa dello stesso portale."
+            ],
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+          },
+          {
+            "source": "Randstad Italia",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:randstad.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:randstad.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:randstad.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:randstad.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://www.randstad.it/offerte-lavoro/addetto-mensa-mfnb_figline-e-incisa-valdarno_8c7162e2-8927-4b7b-9ba1-3a4694c9cab9/",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [],
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+          },
+          {
+            "source": "Gi Group",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:gigroup.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:gigroup.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:gigroup.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://www.gigroup.it/offerte-lavoro-dettaglio/reggello-firenze-addetti-e-confezionamento-farmaceutico/1420959/",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [
+              "Prima scheda non accessibile, recuperata scheda alternativa dello stesso portale."
+            ],
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+          },
+          {
+            "source": "Indeed Italia",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:it.indeed.com (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:it.indeed.com (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://it.indeed.com/viewjob?jk=c6ab0044634d8751",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [],
+            "notes": "API Indeed interrogata su Reggello. Massimo 10 risultati per query, nessun cursore esposto. Altri comuni da completare.",
+            "connectorQueries": [
+              {
+                "query": "addetto vendita",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 9,
+                "totalAvailable": 12
+              },
+              {
+                "query": "commessa",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 5,
+                "totalAvailable": 7
+              },
+              {
+                "query": "cassiere",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "supermercato",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 2,
+                "totalAvailable": 3
+              },
+              {
+                "query": "GDO",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 2,
+                "totalAvailable": 3
+              },
+              {
+                "query": "alimentari",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 8,
+                "totalAvailable": 13
+              },
+              {
+                "query": "surgelati",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "banco gastronomia",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "barista",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 3,
+                "totalAvailable": 4
+              },
+              {
+                "query": "banconista",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 1,
+                "totalAvailable": 2
+              },
+              {
+                "query": "ristorazione",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 10,
+                "totalAvailable": 79
+              },
+              {
+                "query": "addetto mensa",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "porzionamento pasti",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "distribuzione pasti",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "confezionamento",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "pelletteria",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 2,
+                "totalAvailable": 2
+              },
+              {
+                "query": "operaio produzione",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 2,
+                "totalAvailable": 5
+              },
+              {
+                "query": "magazziniere",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "ricevimento merci",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 1,
+                "totalAvailable": 1
+              },
+              {
+                "query": "smistamento merci",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 0,
+                "totalAvailable": 0
+              },
+              {
+                "query": "servizi operativi",
+                "location": "Reggello",
+                "country_code": "IT",
+                "resultsShown": 10,
+                "totalAvailable": 31
+              }
+            ]
+          },
+          {
+            "source": "Adecco Italia",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:adecco.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:adecco.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:adecco.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:adecco.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-mulettista-terranuova-bracciolini-arezzo/7ef23ca2-ff78-448e-8a6e-4efd3f1234b3",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [],
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+          },
+          {
+            "source": "Manpower Italia",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:manpower.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:manpower.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:manpower.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:manpower.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://www.manpower.it/it/annuncio-lavoro/engineering/logistica/addettoa-magazzino-gennaio-2027-settore-moda/1074709",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [],
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+          },
+          {
+            "source": "Synergie Italia",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:synergie-italia.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:synergie-italia.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:synergie-italia.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:synergie-italia.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://www.synergie-italia.it/candidato/offerte-di-lavoro/aiuto-cuocoa-mensa-aziendale-firenze-sud-370917",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [],
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+          },
+          {
+            "source": "Openjobmetis",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:openjobmetis.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:openjobmetis.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:openjobmetis.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:openjobmetis.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettoaddetta-al-magazzino-144774",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [],
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+          },
+          {
+            "source": "Michael Page Italia",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:michaelpage.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:michaelpage.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:michaelpage.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:michaelpage.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://www.michaelpage.it/job-detail/customer-service-wholesale-specialist-firenze/ref/jn-102026-7116670",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [],
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+          },
+          {
+            "source": "Lavoro per Te Toscana",
+            "attempted": true,
+            "verified": true,
+            "status": "partial",
+            "checkedAt": "2026-12-29T14:28:49.016Z",
+            "queries": [
+              "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:lavoro.regione.toscana.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")",
+              "site:lavoro.regione.toscana.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (\"Firenze\" OR \"Arezzo\" OR \"Figline e Incisa Valdarno\" OR \"Reggello\" OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine Valdarno\")"
+            ],
+            "individualCardsVerified": 1,
+            "originalUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI306223",
+            "coverageComplete": false,
+            "pagination": "Prima pagina di ricerca indicizzata. Copertura non esaurita.",
+            "errors": [],
+            "notes": "Scheda individuale letta. Offerte già presenti o requisiti incompatibili; nessun nuovo inserimento."
+          }
+        ],
+        "requiredSourcesChecked": 10,
+        "portalsAttempted": 10,
+        "portalsVerified": 10,
+        "portalsUnavailable": 0,
+        "newJobs": null,
+        "verifiedNewJobs": 0,
+        "activeJobs": 420,
+        "notes": "Tutti i portali tentati e almeno una scheda verificata per ciascuno. Copertura territoriale e paginazione incomplete. Recuperati errori su LinkedIn e Gi Group con schede alternative.",
+        "publication": {
+          "status": "pending"
+        }
       }
     },
     "history": {
