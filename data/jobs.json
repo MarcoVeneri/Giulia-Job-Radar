@@ -3,6 +3,102 @@
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
+      "id": "indeed-5ed2433f0664049d",
+      "title": "Addetti/e Vendita Firenze Novoli",
+      "company": "MediaWorld",
+      "location": "Firenze",
+      "category": "Vendita",
+      "score": 8,
+      "date": "2026-02-26",
+      "source": "Indeed Italia",
+      "url": "https://to.indeed.com/aaptmgkv7cwt",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=5ed2433f0664049d",
+      "contract": "Tempo determinato, part-time minimo 20 ore",
+      "salary": "RAL 23.300 € full-time da riproporzionare",
+      "summary": "Vendita assistita di elettronica a Firenze Novoli. Formazione prevista, turni anche nei weekend. Richiesti interesse per la tecnologia e capacità di apprendimento.",
+      "checks": [
+        "Scheda individuale Indeed verificata il 29/12/2026",
+        "Firenze città confermata nella descrizione"
+      ],
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-29T15:15:27.698Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-f0bee027e222325b",
+      "title": "ADDETTI VENDITA PART-TIME",
+      "company": "Compar spa (BATA e AW LAB)",
+      "location": "Firenze",
+      "category": "Vendita",
+      "score": 8,
+      "date": "2026-11-12",
+      "source": "Indeed Italia",
+      "url": "https://to.indeed.com/aaczx688d8r8",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=f0bee027e222325b",
+      "contract": "Part-time, durata non indicata",
+      "salary": "RAL 23.560–25.490 € full-time da riproporzionare",
+      "summary": "Vendita di calzature e abbigliamento AW LAB in via Calzaiuoli. Orientamento al cliente, lavoro in squadra e flessibilità. Lingue straniere preferenziali.",
+      "checks": [
+        "Scheda individuale Indeed verificata il 29/12/2026",
+        "Firenze città confermata nella descrizione"
+      ],
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-29T15:15:27.698Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-4d239496753f01ba",
+      "title": "Aiuto cuoco",
+      "company": "Queen Store",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "score": 8,
+      "date": "2026-08-31",
+      "source": "Indeed Italia",
+      "url": "https://to.indeed.com/aatll4xbfqdd",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=4d239496753f01ba",
+      "contract": "Tempo determinato, full-time 40 ore",
+      "salary": "RAL 20.000–25.000 €",
+      "summary": "Supporto alla preparazione, cottura e impiattamento, pulizia e gestione delle scorte. Diploma alberghiero e breve esperienza richiesti. Verificare esperienza e HACCP.",
+      "checks": [
+        "Scheda individuale Indeed verificata il 29/12/2026",
+        "Firenze città confermata nella descrizione"
+      ],
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-29T15:15:27.698Z",
+      "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-067be573bd9c644e",
+      "title": "Team Member",
+      "company": "KFC",
+      "location": "Firenze",
+      "category": "Ristorazione",
+      "score": 9,
+      "date": "2026-12-24",
+      "source": "Indeed Italia",
+      "url": "https://to.indeed.com/aa8jwjpj74ty",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=067be573bd9c644e",
+      "contract": "Part-time, tempo determinato o altre forme di inserimento",
+      "salary": "RAL 20.000–21.000 € full-time da riproporzionare",
+      "summary": "KFC Firenze Novoli, via di Novoli 1. Preparazione prodotti, confezionamento ordini e servizio clienti. Formazione iniziale, esperienza preferenziale. Turni anche festivi.",
+      "checks": [
+        "Scheda individuale Indeed verificata il 29/12/2026",
+        "Firenze città confermata nella descrizione"
+      ],
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-29T15:15:27.698Z",
+      "firstSeenRun": "15:30"
+    },
+    {
       "id": "indeed-c6ab0044634d8751",
       "title": "Addetto/a vendita assistita articoli per la casa",
       "company": "Mobile 1",
@@ -13182,7 +13278,7 @@
       "15:30": {
         "scheduledFor": "2026-12-29T15:30:00+01:00",
         "startedAt": "2026-12-29T14:27:48.548Z",
-        "heartbeatAt": "2026-12-29T15:13:23.281Z",
+        "heartbeatAt": "2026-12-29T15:15:27.698Z",
         "status": "partial",
         "requiredSourcesTotal": 10,
         "checkpoints": {
@@ -13351,6 +13447,205 @@
                 "country_code": "IT",
                 "resultsShown": 10,
                 "totalAvailable": 31
+              }
+            ],
+            "recoveryHistory": [
+              {
+                "queries": [
+                  {
+                    "query": "addetto vendita",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 102
+                  },
+                  {
+                    "query": "commessa",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 91
+                  },
+                  {
+                    "query": "cassiere",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 3,
+                    "totalAvailable": 6
+                  },
+                  {
+                    "query": "supermercato",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 38
+                  },
+                  {
+                    "query": "GDO",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 38
+                  },
+                  {
+                    "query": "alimentari",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 50
+                  },
+                  {
+                    "query": "surgelati",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 1,
+                    "totalAvailable": 1
+                  },
+                  {
+                    "query": "banco gastronomia",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 3,
+                    "totalAvailable": 3
+                  },
+                  {
+                    "query": "barista",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 40
+                  },
+                  {
+                    "query": "banconista",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 41
+                  },
+                  {
+                    "query": "ristorazione",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 276
+                  },
+                  {
+                    "query": "addetto mensa",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 2,
+                    "totalAvailable": 3
+                  },
+                  {
+                    "query": "porzionamento pasti",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "distribuzione pasti",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 4,
+                    "totalAvailable": 7
+                  },
+                  {
+                    "query": "confezionamento",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "pelletteria",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 8,
+                    "totalAvailable": 9
+                  },
+                  {
+                    "query": "operaio produzione",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 6,
+                    "totalAvailable": 9
+                  },
+                  {
+                    "query": "magazziniere",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 17
+                  },
+                  {
+                    "query": "ricevimento merci",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 2,
+                    "totalAvailable": 2
+                  },
+                  {
+                    "query": "smistamento merci",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 0,
+                    "totalAvailable": 0
+                  },
+                  {
+                    "query": "servizi operativi",
+                    "location": "Firenze",
+                    "country_code": "IT",
+                    "radius": 0,
+                    "resultsShown": 10,
+                    "totalAvailable": 197
+                  }
+                ],
+                "uniqueResults": 90,
+                "individualCardsVerified": 4,
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=5ed2433f0664049d",
+                  "https://it.indeed.com/viewjob?jk=f0bee027e222325b",
+                  "https://it.indeed.com/viewjob?jk=4d239496753f01ba",
+                  "https://it.indeed.com/viewjob?jk=067be573bd9c644e"
+                ],
+                "pendingIndividualUrls": [
+                  "https://it.indeed.com/viewjob?jk=743d5a108fd1fdc9"
+                ],
+                "pagination": "Massimo 10 risultati per query, API senza cursore. Copertura Firenze e altri comuni incompleta.",
+                "retries": [
+                  {
+                    "query": "magazzino mensa produzione",
+                    "resultsShown": 0
+                  },
+                  {
+                    "query": "magazziniere",
+                    "resultsShown": 10
+                  }
+                ],
+                "errors": [
+                  "Short link non leggibili dal motore web, risolti tramite HTTP. Scheda Zoolandia non estratta, lasciata in attesa."
+                ]
               }
             ]
           },
@@ -13742,10 +14037,208 @@
           {
             "scheduledFor": "2026-12-29T16:15:00+01:00",
             "startedAt": "2026-12-29T15:13:23.281Z",
-            "heartbeatAt": "2026-12-29T15:13:23.281Z",
+            "heartbeatAt": "2026-12-29T15:15:27.698Z",
             "status": "running",
             "mode": "recovery",
-            "targetScheduledFor": "2026-12-29T15:30:00+01:00"
+            "targetScheduledFor": "2026-12-29T15:30:00+01:00",
+            "verifiedNewJobs": 4,
+            "indeed": {
+              "queries": [
+                {
+                  "query": "addetto vendita",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 102
+                },
+                {
+                  "query": "commessa",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 91
+                },
+                {
+                  "query": "cassiere",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 3,
+                  "totalAvailable": 6
+                },
+                {
+                  "query": "supermercato",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 38
+                },
+                {
+                  "query": "GDO",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 38
+                },
+                {
+                  "query": "alimentari",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 50
+                },
+                {
+                  "query": "surgelati",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 1,
+                  "totalAvailable": 1
+                },
+                {
+                  "query": "banco gastronomia",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 3,
+                  "totalAvailable": 3
+                },
+                {
+                  "query": "barista",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 40
+                },
+                {
+                  "query": "banconista",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 41
+                },
+                {
+                  "query": "ristorazione",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 276
+                },
+                {
+                  "query": "addetto mensa",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 2,
+                  "totalAvailable": 3
+                },
+                {
+                  "query": "porzionamento pasti",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0
+                },
+                {
+                  "query": "distribuzione pasti",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 4,
+                  "totalAvailable": 7
+                },
+                {
+                  "query": "confezionamento",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0
+                },
+                {
+                  "query": "pelletteria",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 8,
+                  "totalAvailable": 9
+                },
+                {
+                  "query": "operaio produzione",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 6,
+                  "totalAvailable": 9
+                },
+                {
+                  "query": "magazziniere",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 17
+                },
+                {
+                  "query": "ricevimento merci",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 2,
+                  "totalAvailable": 2
+                },
+                {
+                  "query": "smistamento merci",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 0,
+                  "totalAvailable": 0
+                },
+                {
+                  "query": "servizi operativi",
+                  "location": "Firenze",
+                  "country_code": "IT",
+                  "radius": 0,
+                  "resultsShown": 10,
+                  "totalAvailable": 197
+                }
+              ],
+              "uniqueResults": 90,
+              "individualCardsVerified": 4,
+              "verifiedUrls": [
+                "https://it.indeed.com/viewjob?jk=5ed2433f0664049d",
+                "https://it.indeed.com/viewjob?jk=f0bee027e222325b",
+                "https://it.indeed.com/viewjob?jk=4d239496753f01ba",
+                "https://it.indeed.com/viewjob?jk=067be573bd9c644e"
+              ],
+              "pendingIndividualUrls": [
+                "https://it.indeed.com/viewjob?jk=743d5a108fd1fdc9"
+              ],
+              "pagination": "Massimo 10 risultati per query, API senza cursore. Copertura Firenze e altri comuni incompleta.",
+              "retries": [
+                {
+                  "query": "magazzino mensa produzione",
+                  "resultsShown": 0
+                },
+                {
+                  "query": "magazziniere",
+                  "resultsShown": 10
+                }
+              ],
+              "errors": [
+                "Short link non leggibili dal motore web, risolti tramite HTTP. Scheda Zoolandia non estratta, lasciata in attesa."
+              ]
+            }
           }
         ]
       }
