@@ -12672,7 +12672,7 @@
       "09:30": {
         "scheduledFor": "2026-12-30T09:30:00+01:00",
         "startedAt": "2026-12-30T08:30:04.979Z",
-        "heartbeatAt": "2026-12-30T08:30:48.783Z",
+        "heartbeatAt": "2026-12-30T09:16:40.645Z",
         "status": "partial",
         "requiredSourcesTotal": 10,
         "checkpoints": {
@@ -13696,7 +13696,15 @@
           "commitSha": "f9473bab9508226c6f5ac22c5337ceaa27a4f152",
           "contentSha": "8db66566e96a9acf3f9fc827694c59032d11af1e",
           "method": "Rilettura commit e confronto SHA blob JSON distribuito Pages"
-        }
+        },
+        "recoveries": [
+          {
+            "scheduledFor": "2026-12-30T10:15:00+01:00",
+            "startedAt": "2026-12-30T09:16:40.645Z",
+            "heartbeatAt": "2026-12-30T09:16:40.645Z",
+            "status": "running"
+          }
+        ]
       }
     },
     "history": {
