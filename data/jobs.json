@@ -3,6 +3,31 @@
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
+      "id": "arti-FI307777",
+      "title": "Addetto/a vendite GDO non alimentare – 20 ore",
+      "company": "Azienda GDO tramite ARTI Toscana",
+      "location": "Firenze",
+      "category": "Vendita",
+      "score": 8,
+      "date": "",
+      "source": "Lavoro per Te Toscana",
+      "url": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307777",
+      "originalUrl": "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307777",
+      "contract": "Tempo determinato 3 mesi, part-time 20 ore",
+      "salary": "RAL 24.000 € full-time da riproporzionare",
+      "summary": "Cassa, rifornimento, assistenza clienti e ricevimento merci. Esperienza minima richiesta, turni anche nel weekend. Cinque posti, scadenza 15 gennaio 2027. Richiesta disponibilità a supportare negozi vicini, sedi delle trasferte da chiarire.",
+      "checks": [
+        "Scheda individuale verificata il 30/12/2026",
+        "Sede Firenze confermata",
+        "Da chiarire sedi delle eventuali trasferte"
+      ],
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2026-12-30T15:13:05.642Z",
+      "firstSeenRun": "15:30"
+    },
+    {
       "id": "indeed-5ed2433f0664049d",
       "title": "Addetti/e Vendita Firenze Novoli",
       "company": "MediaWorld",
@@ -13758,9 +13783,9 @@
         "status": "partial",
         "scheduledFor": "2026-12-30T14:30:00Z",
         "startedAt": "2026-12-30T14:34:45.245Z",
-        "heartbeatAt": "2026-12-30T15:12:31.541Z",
+        "heartbeatAt": "2026-12-30T15:13:05.642Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 1,
+        "requiredSourcesChecked": 3,
         "checkpoints": {
           "indeed": {
             "status": "partial",
@@ -13777,14 +13802,14 @@
             "error": "Scheda 4466097928 inaccessibile dopo retry"
           }
         },
-        "completedAt": "2026-12-30T14:35:29.046Z",
-        "newJobs": null,
-        "verifiedNewJobs": 0,
-        "activeJobs": 424,
+        "completedAt": "2026-12-30T15:13:05.642Z",
+        "newJobs": 1,
+        "verifiedNewJobs": 1,
+        "activeJobs": 425,
         "sourcesAttempted": 10,
-        "sourcesVerified": 1,
+        "sourcesVerified": 3,
         "sourcesUnavailable": 1,
-        "notes": "Ricerca indicizzata iniziale su 10 portali. Scheda Randstad Arezzo verificata, da completare deduplica semantica. Copertura comuni, parole chiave e paginazione incompleta. Nessuna nuova offerta pubblicata.",
+        "notes": "Recuperate verifiche individuali Manpower e Lavoro per Te Toscana. Copertura delle ricerche ancora incompleta.",
         "sourceOutcomes": [
           {
             "source": "LinkedIn Jobs",
@@ -13866,9 +13891,9 @@
             "queries": [
               "site:manpower.it (\"Firenze\" OR \"Arezzo\" OR \"Reggello\" OR \"Montevarchi\") (vendita OR mensa OR confezionamento OR magazziniere OR gastronomia)"
             ],
-            "status": "partial",
+            "status": "verified",
             "pagination": "Prima pagina indicizzata",
-            "individualCardsVerified": 0,
+            "individualCardsVerified": 1,
             "searchEvidence": [
               {
                 "type": "text",
@@ -13926,9 +13951,9 @@
             "queries": [
               "site:lavoro.regione.toscana.it Firenze Arezzo vendita magazziniere mensa"
             ],
-            "status": "partial",
+            "status": "verified",
             "pagination": "Prima pagina indicizzata",
-            "individualCardsVerified": 0,
+            "individualCardsVerified": 1,
             "searchEvidence": [
               {
                 "type": "text",
@@ -13944,8 +13969,16 @@
           {
             "scheduledFor": "2026-12-30T15:15:00Z",
             "startedAt": "2026-12-30T15:12:31.541Z",
-            "heartbeatAt": "2026-12-30T15:12:31.541Z",
-            "status": "running"
+            "heartbeatAt": "2026-12-30T15:13:05.642Z",
+            "status": "partial",
+            "completedAt": "2026-12-30T15:13:05.642Z",
+            "verifiedNewJobs": 1,
+            "newJobs": 1,
+            "notes": "Verificate schede FI307777 e Manpower 1063682. Pubblicata FI307777. Manpower richiede formazione a Corsico, verifica compatibilità geografica e deduplica ancora pendenti.",
+            "verifiedUrls": [
+              "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307777",
+              "https://www.manpower.it/it/annuncio-lavoro/retail/sales/sales-assistant/1063682"
+            ]
           }
         ]
       }
