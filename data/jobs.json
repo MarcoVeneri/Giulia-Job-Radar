@@ -13753,6 +13753,15 @@
             "pagination": "Prima pagina indicizzata."
           }
         ]
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-30T14:30:00Z",
+        "startedAt": "2026-12-30T14:34:45.245Z",
+        "heartbeatAt": "2026-12-30T14:34:45.245Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "checkpoints": {}
       }
     },
     "history": {
