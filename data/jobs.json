@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:32:57.749Z",
+  "generatedAt": "2026-12-30T09:18:26.343Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13719,14 +13719,11 @@
         "activeJobs": 424,
         "notes": "21 query Indeed Arezzo e 40 ricerche indicizzate sui 10 portali. Schede campione verificate, risultati ulteriori da esaminare. Copertura geografica e paginazione incomplete.",
         "publication": {
-          "status": "pending",
-          "previous": {
-            "status": "verified",
-            "verifiedAt": "2026-12-30T08:32:57.749Z",
-            "commitSha": "f9473bab9508226c6f5ac22c5337ceaa27a4f152",
-            "contentSha": "8db66566e96a9acf3f9fc827694c59032d11af1e",
-            "method": "Rilettura commit e confronto SHA blob JSON distribuito Pages"
-          }
+          "status": "verified",
+          "verifiedAt": "2026-12-30T09:18:26.343Z",
+          "commitSha": "919ee527b15f203c0cf30f7738d4c1ceb02b0c4c",
+          "contentSha": "08291f20208e81d16571789f175835e61b87cb11",
+          "method": "Rilettura commit e confronto blob SHA Pages"
         },
         "recoveries": [
           {
