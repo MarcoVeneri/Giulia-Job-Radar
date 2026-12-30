@@ -12672,7 +12672,7 @@
       "09:30": {
         "scheduledFor": "2026-12-30T09:30:00+01:00",
         "startedAt": "2026-12-30T08:30:04.979Z",
-        "heartbeatAt": "2026-12-30T09:16:40.645Z",
+        "heartbeatAt": "2026-12-30T09:17:07.764Z",
         "status": "partial",
         "requiredSourcesTotal": 10,
         "checkpoints": {
@@ -13466,7 +13466,35 @@
             "retry": {
               "query": "vendita",
               "resultsShown": 10
-            }
+            },
+            "recoveryHistory": [
+              {
+                "scheduledFor": "2026-12-30T10:15:00+01:00",
+                "startedAt": "2026-12-30T09:16:40.645Z",
+                "heartbeatAt": "2026-12-30T09:17:07.764Z",
+                "status": "partial",
+                "completedAt": "2026-12-30T09:17:07.764Z",
+                "newJobs": null,
+                "verifiedNewJobs": 0,
+                "portalsAttempted": 1,
+                "portalsVerified": 1,
+                "portalsUnavailable": 0,
+                "delaySeconds": 100.645,
+                "notes": "Recuperate due schede Indeed dalla coda. Aiuto cuoco Hotel Le Capanne duplicato per ID; servizi generali Marconi duplicato per azienda, posizione e comune con ID diverso. Ulteriori risultati, geografia e paginazione ancora da completare.",
+                "queries": [
+                  "site.it.indeed.com/viewjob \"marconi\" \"servizi generali\" Arezzo",
+                  "site.it.indeed.com/viewjob \"IRIS\" \"Magazziniere\" Arezzo",
+                  "site.it.indeed.com/viewjob \"Hotel le capanne\" \"aiuto cuoco\"",
+                  "site.it.indeed.com/viewjob \"Hoppy Lab\""
+                ],
+                "individualCardsVerified": 2,
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=073f5856dd071a60",
+                  "https://it.indeed.com/viewjob?jk=e4261daa687fda39"
+                ],
+                "pagination": "Prima pagina indicizzata."
+              }
+            ]
           },
           "linkedin": {
             "source": "LinkedIn Jobs",
@@ -13680,7 +13708,7 @@
             "errors": []
           }
         ],
-        "completedAt": "2026-12-30T08:30:48.783Z",
+        "completedAt": "2026-12-30T09:17:07.764Z",
         "delaySeconds": 4.979,
         "requiredSourcesChecked": 10,
         "portalsAttempted": 10,
@@ -13691,18 +13719,41 @@
         "activeJobs": 424,
         "notes": "21 query Indeed Arezzo e 40 ricerche indicizzate sui 10 portali. Schede campione verificate, risultati ulteriori da esaminare. Copertura geografica e paginazione incomplete.",
         "publication": {
-          "status": "verified",
-          "verifiedAt": "2026-12-30T08:32:57.749Z",
-          "commitSha": "f9473bab9508226c6f5ac22c5337ceaa27a4f152",
-          "contentSha": "8db66566e96a9acf3f9fc827694c59032d11af1e",
-          "method": "Rilettura commit e confronto SHA blob JSON distribuito Pages"
+          "status": "pending",
+          "previous": {
+            "status": "verified",
+            "verifiedAt": "2026-12-30T08:32:57.749Z",
+            "commitSha": "f9473bab9508226c6f5ac22c5337ceaa27a4f152",
+            "contentSha": "8db66566e96a9acf3f9fc827694c59032d11af1e",
+            "method": "Rilettura commit e confronto SHA blob JSON distribuito Pages"
+          }
         },
         "recoveries": [
           {
             "scheduledFor": "2026-12-30T10:15:00+01:00",
             "startedAt": "2026-12-30T09:16:40.645Z",
-            "heartbeatAt": "2026-12-30T09:16:40.645Z",
-            "status": "running"
+            "heartbeatAt": "2026-12-30T09:17:07.764Z",
+            "status": "partial",
+            "completedAt": "2026-12-30T09:17:07.764Z",
+            "newJobs": null,
+            "verifiedNewJobs": 0,
+            "portalsAttempted": 1,
+            "portalsVerified": 1,
+            "portalsUnavailable": 0,
+            "delaySeconds": 100.645,
+            "notes": "Recuperate due schede Indeed dalla coda. Aiuto cuoco Hotel Le Capanne duplicato per ID; servizi generali Marconi duplicato per azienda, posizione e comune con ID diverso. Ulteriori risultati, geografia e paginazione ancora da completare.",
+            "queries": [
+              "site.it.indeed.com/viewjob \"marconi\" \"servizi generali\" Arezzo",
+              "site.it.indeed.com/viewjob \"IRIS\" \"Magazziniere\" Arezzo",
+              "site.it.indeed.com/viewjob \"Hotel le capanne\" \"aiuto cuoco\"",
+              "site.it.indeed.com/viewjob \"Hoppy Lab\""
+            ],
+            "individualCardsVerified": 2,
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=073f5856dd071a60",
+              "https://it.indeed.com/viewjob?jk=e4261daa687fda39"
+            ],
+            "pagination": "Prima pagina indicizzata."
           }
         ]
       }
