@@ -13223,9 +13223,9 @@
         "status": "partial",
         "scheduledFor": "2026-12-31T14:30:00Z",
         "startedAt": "2026-12-31T14:35:46.451Z",
-        "heartbeatAt": "2026-12-31T14:39:47.416Z",
+        "heartbeatAt": "2026-12-31T15:16:07.077Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 9,
+        "requiredSourcesChecked": 10,
         "checkpoints": {
           "indeed": {
             "status": "partial",
@@ -13259,8 +13259,8 @@
         "actualStartedAt": "2026-12-31T14:34:55.057931Z",
         "delaySeconds": 295,
         "sourcesAttempted": 10,
-        "sourcesVerified": 9,
-        "sourcesUnavailable": 1,
+        "sourcesVerified": 10,
+        "sourcesUnavailable": 0,
         "newJobs": 2,
         "verifiedNewJobs": 2,
         "activeJobs": 427,
@@ -13454,9 +13454,9 @@
           },
           {
             "source": "Michael Page Italia",
-            "status": "unavailable",
+            "status": "partial",
             "attempted": true,
-            "verified": false,
+            "verified": true,
             "queries": [
               "site:michaelpage.it (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Incisa\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\") (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\")",
               "site:michaelpage.it (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Incisa\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\") (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\")",
@@ -13471,7 +13471,35 @@
               "note": "Ricerca indicizzata in tre famiglie di mansioni. Copertura delle pagine native e di tutte le combinazioni comune/mansione non confermata."
             },
             "notes": "Risultati indicizzati prevalentemente specialistici. Scheda Sales Executive non accessibile anche al secondo tentativo. Verifica incompleta.",
-            "checkedAt": "2026-12-31T14:38:17.198Z"
+            "checkedAt": "2026-12-31T14:38:17.198Z",
+            "recovery": {
+              "source": "Michael Page Italia",
+              "status": "partial",
+              "verified": true,
+              "queries": [
+                "site:michaelpage.it/job-detail \"Firenze\" \"addetto\" vendita magazzino",
+                "site:michaelpage.it/job-detail \"Arezzo\" produzione magazzino",
+                "site:michaelpage.it/job-detail \"Valdarno\" OR \"Reggello\" OR \"Montevarchi\""
+              ],
+              "indexedResults": 14,
+              "individualJobsVerified": 2,
+              "verifiedUrls": [
+                "https://www.michaelpage.it/job-detail/team-assistant-l6899-art-1/ref/jn-112026-7145320",
+                "https://www.michaelpage.it/job-detail/sales-promoter-horeca-toscana/ref/jn-092026-7114248"
+              ],
+              "excluded": 2,
+              "notes": "Team Assistant esclusa per mansioni amministrative e requisito L68/99 non confermato. Sales Promoter esclusa per copertura territoriale estesa alle province di Firenze, Arezzo e Siena.",
+              "pagination": {
+                "pagesRequested": 3,
+                "urls": [
+                  "https://www.michaelpage.it/jobs/firenze",
+                  "https://www.michaelpage.it/jobs/firenze?page=1",
+                  "https://www.michaelpage.it/jobs/arezzo"
+                ],
+                "exhausted": false,
+                "note": "Firenze espone 32 risultati, Arezzo 3. Pagine lette tramite indicizzazione, copertura corrente completa non attestabile."
+              }
+            }
           },
           {
             "source": "Lavoro per Te Toscana",
@@ -13521,7 +13549,6 @@
             "Michael Page Sales Executive non accessibile in due tentativi"
           ],
           "pending": [
-            "Michael Page verifica individuale",
             "Paginazione nativa e copertura completa per comune/mansione"
           ]
         },
@@ -13529,10 +13556,54 @@
           {
             "scheduledFor": "2026-12-31T15:15:00Z",
             "startedAt": "2026-12-31T15:15:24.971Z",
-            "heartbeatAt": "2026-12-31T15:15:24.971Z",
-            "status": "running",
+            "heartbeatAt": "2026-12-31T15:16:07.077Z",
+            "status": "partial",
             "targetSlot": "15:30",
-            "mode": "missing-phases-only"
+            "mode": "missing-phases-only",
+            "completedAt": "2026-12-31T15:16:07.077Z",
+            "delaySeconds": -15,
+            "newJobs": null,
+            "verifiedNewJobs": 0,
+            "sourcesAttempted": 1,
+            "sourcesVerified": 1,
+            "sourcesUnavailable": 0,
+            "requiredSourcesTotal": 10,
+            "requiredSourcesChecked": 10,
+            "activeJobs": 427,
+            "sourceOutcomes": [
+              {
+                "source": "Michael Page Italia",
+                "status": "partial",
+                "verified": true,
+                "queries": [
+                  "site:michaelpage.it/job-detail \"Firenze\" \"addetto\" vendita magazzino",
+                  "site:michaelpage.it/job-detail \"Arezzo\" produzione magazzino",
+                  "site:michaelpage.it/job-detail \"Valdarno\" OR \"Reggello\" OR \"Montevarchi\""
+                ],
+                "indexedResults": 14,
+                "individualJobsVerified": 2,
+                "verifiedUrls": [
+                  "https://www.michaelpage.it/job-detail/team-assistant-l6899-art-1/ref/jn-112026-7145320",
+                  "https://www.michaelpage.it/job-detail/sales-promoter-horeca-toscana/ref/jn-092026-7114248"
+                ],
+                "excluded": 2,
+                "notes": "Team Assistant esclusa per mansioni amministrative e requisito L68/99 non confermato. Sales Promoter esclusa per copertura territoriale estesa alle province di Firenze, Arezzo e Siena.",
+                "pagination": {
+                  "pagesRequested": 3,
+                  "urls": [
+                    "https://www.michaelpage.it/jobs/firenze",
+                    "https://www.michaelpage.it/jobs/firenze?page=1",
+                    "https://www.michaelpage.it/jobs/arezzo"
+                  ],
+                  "exhausted": false,
+                  "note": "Firenze espone 32 risultati, Arezzo 3. Pagine lette tramite indicizzazione, copertura corrente completa non attestabile."
+                }
+              }
+            ],
+            "notes": "Recuperata verifica individuale Michael Page. Nessuna nuova offerta idonea. Restano copertura completa per comune/mansione e paginazione nativa delle fonti. Esiti e due nuove offerte della scansione preservati.",
+            "publication": {
+              "status": "pending"
+            }
           }
         ]
       }
