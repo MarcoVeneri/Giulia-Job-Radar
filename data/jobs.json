@@ -13172,10 +13172,36 @@
         "status": "running",
         "scheduledFor": "2026-12-31T14:30:00Z",
         "startedAt": "2026-12-31T14:35:46.451Z",
-        "heartbeatAt": "2026-12-31T14:35:46.451Z",
+        "heartbeatAt": "2026-12-31T14:37:27.139Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 0,
-        "checkpoints": {}
+        "checkpoints": {
+          "indeed": {
+            "status": "partial",
+            "country": "IT",
+            "query": "addetto mensa",
+            "location": "Firenze",
+            "radius": 0,
+            "resultsShown": 1,
+            "totalAvailable": 1,
+            "individualVerified": 1,
+            "duplicates": 1,
+            "originalUrl": "https://it.indeed.com/viewjob?jk=dcf167aa92ca5b3a"
+          },
+          "linkedin": {
+            "status": "partial",
+            "queries": [
+              "site:linkedin.com (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Incisa\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\") (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\")",
+              "site:linkedin.com (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Incisa\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\") (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\")",
+              "site:linkedin.com (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Incisa\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\") (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\" OR \"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\")"
+            ],
+            "individualVerified": 0,
+            "errors": [
+              "Scheda Ottino 4462402842 non accessibile, secondo tentativo stesso errore."
+            ],
+            "retryCount": 1
+          }
+        }
       }
     },
     "history": {
