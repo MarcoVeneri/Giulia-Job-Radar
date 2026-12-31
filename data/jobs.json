@@ -12698,7 +12698,7 @@
         "status": "partial",
         "scheduledFor": "2026-12-31T08:30:00Z",
         "startedAt": "2026-12-31T08:28:44.062Z",
-        "heartbeatAt": "2026-12-31T08:29:23.186Z",
+        "heartbeatAt": "2026-12-31T09:16:25.934Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 3,
         "checkpoints": {
@@ -13122,7 +13122,15 @@
         ],
         "publication": {
           "status": "pending"
-        }
+        },
+        "recoveries": [
+          {
+            "scheduledFor": "2026-12-31T09:15:00Z",
+            "startedAt": "2026-12-31T09:16:25.934Z",
+            "heartbeatAt": "2026-12-31T09:16:25.934Z",
+            "status": "running"
+          }
+        ]
       }
     },
     "history": {
