@@ -13524,7 +13524,17 @@
             "Michael Page verifica individuale",
             "Paginazione nativa e copertura completa per comune/mansione"
           ]
-        }
+        },
+        "recoveryAttempts": [
+          {
+            "scheduledFor": "2026-12-31T15:15:00Z",
+            "startedAt": "2026-12-31T15:15:24.971Z",
+            "heartbeatAt": "2026-12-31T15:15:24.971Z",
+            "status": "running",
+            "targetSlot": "15:30",
+            "mode": "missing-phases-only"
+          }
+        ]
       }
     },
     "history": {
