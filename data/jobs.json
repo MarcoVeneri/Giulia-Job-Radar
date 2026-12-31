@@ -13167,6 +13167,15 @@
             "notes": "Offerta Margherita già presente. Altri candidati richiedono requisiti manageriali/specialistici o sedi fuori perimetro. Paginazione e copertura fonti ancora incomplete."
           }
         ]
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2026-12-31T14:30:00Z",
+        "startedAt": "2026-12-31T14:35:46.451Z",
+        "heartbeatAt": "2026-12-31T14:35:46.451Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "checkpoints": {}
       }
     },
     "history": {
