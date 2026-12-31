@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:20:41.682996+01:00",
+  "generatedAt": "2026-12-31T14:39:47.416Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13223,7 +13223,7 @@
         "status": "partial",
         "scheduledFor": "2026-12-31T14:30:00Z",
         "startedAt": "2026-12-31T14:35:46.451Z",
-        "heartbeatAt": "2026-12-31T14:38:34.299Z",
+        "heartbeatAt": "2026-12-31T14:39:47.416Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 9,
         "checkpoints": {
@@ -13255,7 +13255,7 @@
             "excluded": 1
           }
         },
-        "completedAt": "2026-12-31T14:38:34.299Z",
+        "completedAt": "2026-12-31T14:39:47.416Z",
         "actualStartedAt": "2026-12-31T14:34:55.057931Z",
         "delaySeconds": 295,
         "sourcesAttempted": 10,
@@ -13498,11 +13498,16 @@
           }
         ],
         "publication": {
-          "status": "pending",
-          "repositoryVerified": false,
-          "pagesVerified": false
+          "status": "verified",
+          "repositoryVerified": true,
+          "pagesVerified": true,
+          "verifiedAt": "2026-12-31T14:39:47.416Z",
+          "commitSha": "13e2c3c626bfa3a1b24e3faf61cfd47e1848914a",
+          "contentSha": "82e1ef94e87055835aa6b31015fa0b0cdc0878cc",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Uguaglianza byte tramite SHA blob Git tra commit riletto e JSON Pages"
         },
-        "notes": "Scansione con tutte le 21 keyword del catalogo, in 3 famiglie, e comuni consentiti. Verificate 13 schede individuali su 9 portali. Copertura nativa e paginazione incompleta, Michael Page non verificato dopo retry. Due nuove offerte di magazzino. Nessuna disattivazione.",
+        "notes": "Scansione con tutte le 21 keyword del catalogo, in 3 famiglie, e comuni consentiti. Verificate 12 schede individuali su 9 portali. Copertura nativa e paginazione incompleta, Michael Page non verificato dopo retry. Due nuove offerte di magazzino. Nessuna disattivazione.",
         "recovery": {
           "performed": true,
           "queries": [
