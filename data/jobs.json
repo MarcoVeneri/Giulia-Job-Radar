@@ -12698,9 +12698,9 @@
         "status": "partial",
         "scheduledFor": "2026-12-31T08:30:00Z",
         "startedAt": "2026-12-31T08:28:44.062Z",
-        "heartbeatAt": "2026-12-31T09:16:25.934Z",
+        "heartbeatAt": "2026-12-31T09:16:47.617Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 3,
+        "requiredSourcesChecked": 4,
         "checkpoints": {
           "indeed": {
             "status": "partial",
@@ -12867,7 +12867,29 @@
                 "advertiser_name": null
               }
             ],
-            "notes": "Schede originali e geografia dei risultati da verificare. API senza parametro paginazione."
+            "notes": "Schede originali e geografia dei risultati da verificare. API senza parametro paginazione.",
+            "recoveryHistory": [
+              {
+                "scheduledFor": "2026-12-31T09:15:00Z",
+                "startedAt": "2026-12-31T09:16:25.934Z",
+                "heartbeatAt": "2026-12-31T09:16:47.617Z",
+                "status": "partial",
+                "completedAt": "2026-12-31T09:16:47.617Z",
+                "newJobs": null,
+                "verifiedNewJobs": 0,
+                "sourcesAttempted": 1,
+                "sourcesVerified": 1,
+                "sourcesUnavailable": 0,
+                "queries": [
+                  "site:it.indeed.com/viewjob \"Margherita\" \"TRASPORTO PASTI\" Montevarchi"
+                ],
+                "individualCardsVerified": 1,
+                "verifiedUrls": [
+                  "https://it.indeed.com/viewjob?jk=487df7dadc2ab263"
+                ],
+                "notes": "Offerta Margherita già presente. Altri candidati richiedono requisiti manageriali/specialistici o sedi fuori perimetro. Paginazione e copertura fonti ancora incomplete."
+              }
+            ]
           },
           "linkedin": {
             "status": "partial",
@@ -12875,14 +12897,14 @@
             "excludedReason": "Ottima conoscenza inglese indispensabile"
           }
         },
-        "completedAt": "2026-12-31T08:29:23.186Z",
+        "completedAt": "2026-12-31T09:16:47.617Z",
         "actualStartAt": "2026-12-31T08:28:44.062Z",
         "startDelaySeconds": 0,
         "newJobs": null,
         "verifiedNewJobs": 0,
         "activeJobs": 425,
         "sourcesAttempted": 10,
-        "sourcesVerified": 3,
+        "sourcesVerified": 4,
         "sourcesUnavailable": 0,
         "notes": "30 query indicizzate con tutte le parole chiave e comuni. Verificate 3 schede individuali: Randstad e Synergie già presenti, Ottino esclusa per inglese avanzato. Paginazione e verifica altri risultati incomplete.",
         "sourceOutcomes": [
@@ -12970,8 +12992,8 @@
               "site:it.indeed.com (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Incisa\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\") (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\")",
               "site:it.indeed.com (\"Firenze\" OR \"Arezzo\" OR \"Figline\" OR \"Incisa\" OR \"Reggello\" OR \"Rignano\" OR \"San Giovanni Valdarno\" OR \"Montevarchi\" OR \"Terranuova Bracciolini\" OR \"Cavriglia\" OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR \"Bucine\" OR \"Laterina Pergine\") (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\" OR \"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\")"
             ],
-            "status": "partial",
-            "individualCardsVerified": 0,
+            "status": "verified",
+            "individualCardsVerified": 1,
             "pagination": "Prima pagina del motore; copertura non esaustiva",
             "resultReferences": [
               "turn892764507search0",
@@ -13127,8 +13149,22 @@
           {
             "scheduledFor": "2026-12-31T09:15:00Z",
             "startedAt": "2026-12-31T09:16:25.934Z",
-            "heartbeatAt": "2026-12-31T09:16:25.934Z",
-            "status": "running"
+            "heartbeatAt": "2026-12-31T09:16:47.617Z",
+            "status": "partial",
+            "completedAt": "2026-12-31T09:16:47.617Z",
+            "newJobs": null,
+            "verifiedNewJobs": 0,
+            "sourcesAttempted": 1,
+            "sourcesVerified": 1,
+            "sourcesUnavailable": 0,
+            "queries": [
+              "site:it.indeed.com/viewjob \"Margherita\" \"TRASPORTO PASTI\" Montevarchi"
+            ],
+            "individualCardsVerified": 1,
+            "verifiedUrls": [
+              "https://it.indeed.com/viewjob?jk=487df7dadc2ab263"
+            ],
+            "notes": "Offerta Margherita già presente. Altri candidati richiedono requisiti manageriali/specialistici o sedi fuori perimetro. Paginazione e copertura fonti ancora incomplete."
           }
         ]
       }
