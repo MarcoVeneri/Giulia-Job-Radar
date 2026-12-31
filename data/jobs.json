@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:39:47.416Z",
+  "generatedAt": "2026-12-31T15:17:20.978Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13556,11 +13556,11 @@
           {
             "scheduledFor": "2026-12-31T15:15:00Z",
             "startedAt": "2026-12-31T15:15:24.971Z",
-            "heartbeatAt": "2026-12-31T15:16:07.077Z",
+            "heartbeatAt": "2026-12-31T15:17:20.978Z",
             "status": "partial",
             "targetSlot": "15:30",
             "mode": "missing-phases-only",
-            "completedAt": "2026-12-31T15:16:07.077Z",
+            "completedAt": "2026-12-31T15:17:20.978Z",
             "delaySeconds": -15,
             "newJobs": null,
             "verifiedNewJobs": 0,
@@ -13602,7 +13602,13 @@
             ],
             "notes": "Recuperata verifica individuale Michael Page. Nessuna nuova offerta idonea. Restano copertura completa per comune/mansione e paginazione nativa delle fonti. Esiti e due nuove offerte della scansione preservati.",
             "publication": {
-              "status": "pending"
+              "status": "verified",
+              "repositoryVerified": true,
+              "pagesVerified": true,
+              "verifiedAt": "2026-12-31T15:17:20.978Z",
+              "commitSha": "1fdcee89fe6cedb36454fc138be78e5e3ae7ad51",
+              "contentSha": "afdca1fc1fee93fb90a735dd01a71a5d835b8ee9",
+              "method": "Uguaglianza byte SHA blob Git con JSON Pages"
             }
           }
         ]
