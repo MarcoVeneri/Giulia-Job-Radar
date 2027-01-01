@@ -13303,7 +13303,20 @@
           "blobSha": "26566923f3bcd58184129709124805d5d05907c4",
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
           "method": "Rilettura commit e confronto SHA blob dei byte pubblicati"
-        }
+        },
+        "recoveryAttempts": [
+          {
+            "id": "recovery-2027-01-01-16:15",
+            "status": "running",
+            "scheduledFor": "2027-01-01T15:15:00Z",
+            "startedAt": "2027-01-01T15:17:19.175Z",
+            "heartbeatAt": "2027-01-01T15:19:42.483Z",
+            "targetScheduledFor": "2027-01-01T14:30:00Z",
+            "mode": "recovery",
+            "sourceOutcomes": {},
+            "notes": "Recupero delle sole schede e paginazioni mancanti."
+          }
+        ]
       }
     },
     "history": {
