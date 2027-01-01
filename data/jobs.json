@@ -12982,6 +12982,16 @@
             "notes": "Recuperate verifiche individuali di sei fonti mancanti e nuova ricerca Indeed. Restano da completare copertura di tutte le keyword/comuni, paginazione e schede inaccessibili. Nessuna nuova offerta individualmente verificata in questo recupero."
           }
         ]
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2027-01-01T14:30:00Z",
+        "startedAt": "2027-01-01T14:27:42.821257Z",
+        "heartbeatAt": "2027-01-01T14:28:28.067Z",
+        "requiredSourcesTotal": 10,
+        "requiredSourcesChecked": 0,
+        "checkpoints": {},
+        "notes": "Scansione primaria. Avvio effettivo anticipato dal pianificatore."
       }
     },
     "history": {
