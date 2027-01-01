@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:20:40.484Z",
+  "generatedAt": "2027-01-01T14:31:30.529Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13114,7 +13114,8 @@
             ],
             "pagination": "Ricerca indicizzata in quattro famiglie. Paginazione nativa non completata; copertura non esaustiva.",
             "errors": [],
-            "notes": "SUGAR aggiunta. OBI richiede conoscenze tecniche e buone competenze digitali, non aggiunta."
+            "notes": "SUGAR aggiunta. OBI richiede conoscenze tecniche e buone competenze digitali, non aggiunta.",
+            "indexedResultsReturned": 12
           },
           "Randstad Italia": {
             "status": "partial",
@@ -13131,7 +13132,8 @@
             ],
             "pagination": "Ricerca indicizzata in quattro famiglie. Paginazione nativa non completata; copertura non esaustiva.",
             "errors": [],
-            "notes": "Posizione GDO Arezzo equivalente già presente; nessun nuovo duplicato."
+            "notes": "Posizione GDO Arezzo equivalente già presente; nessun nuovo duplicato.",
+            "indexedResultsReturned": 11
           },
           "Gi Group": {
             "status": "partial",
@@ -13150,7 +13152,8 @@
             "errors": [
               "1424295 non accessibile, ripetuto due volte"
             ],
-            "notes": "1420959 esclusa per diploma tecnico richiesto."
+            "notes": "1420959 esclusa per diploma tecnico richiesto.",
+            "indexedResultsReturned": 13
           },
           "Indeed Italia": {
             "status": "partial",
@@ -13177,7 +13180,8 @@
               "pagination": "Non esposta dal connettore",
               "notes": "Lavanderia, Gottardo, Fortune già presenti; esclusi inglese B1/B2 o superiore, vendita itinerante e sedi fuori perimetro."
             },
-            "notes": "Scheda Barista Leggendario verificata, già presente."
+            "notes": "Scheda Barista Leggendario verificata, già presente.",
+            "indexedResultsReturned": 13
           },
           "Adecco Italia": {
             "status": "partial",
@@ -13198,7 +13202,8 @@
             ],
             "pagination": "Ricerca indicizzata in quattro famiglie. Paginazione nativa non completata; copertura non esaustiva.",
             "errors": [],
-            "notes": "Dominio catalogo senza risultati. Recupero eseguito sul dominio corrente adecco.com. Offerta già presente."
+            "notes": "Dominio catalogo senza risultati. Recupero eseguito sul dominio corrente adecco.com. Offerta già presente.",
+            "indexedResultsReturned": 13
           },
           "Manpower Italia": {
             "status": "partial",
@@ -13214,7 +13219,8 @@
               "1074709"
             ],
             "pagination": "Ricerca indicizzata in quattro famiglie. Paginazione nativa non completata; copertura non esaustiva.",
-            "errors": []
+            "errors": [],
+            "indexedResultsReturned": 12
           },
           "Synergie Italia": {
             "status": "partial",
@@ -13231,7 +13237,8 @@
             ],
             "pagination": "Ricerca indicizzata in quattro famiglie. Paginazione nativa non completata; copertura non esaustiva.",
             "errors": [],
-            "notes": "368951 richiede spostamenti di circa 20km, destinazioni non confermate nel perimetro: non aggiunta."
+            "notes": "368951 richiede spostamenti di circa 20km, destinazioni non confermate nel perimetro: non aggiunta.",
+            "indexedResultsReturned": 12
           },
           "Openjobmetis": {
             "status": "partial",
@@ -13250,7 +13257,8 @@
             "errors": [
               "136621 non accessibile, ripetuto due volte"
             ],
-            "notes": "144865 già presente."
+            "notes": "144865 già presente.",
+            "indexedResultsReturned": 13
           },
           "Michael Page Italia": {
             "status": "partial",
@@ -13267,7 +13275,8 @@
             ],
             "pagination": "Ricerca indicizzata in quattro famiglie. Paginazione nativa non completata; copertura non esaustiva.",
             "errors": [],
-            "notes": "Ruolo direttivo escluso per mansioni e requisiti specialistici."
+            "notes": "Ruolo direttivo escluso per mansioni e requisiti specialistici.",
+            "indexedResultsReturned": 8
           },
           "Lavoro per Te Toscana": {
             "status": "partial",
@@ -13283,11 +13292,17 @@
               "FI307815"
             ],
             "pagination": "Ricerca indicizzata in quattro famiglie. Paginazione nativa non completata; copertura non esaustiva.",
-            "errors": []
+            "errors": [],
+            "indexedResultsReturned": 6
           }
         },
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2027-01-01T14:31:30.529Z",
+          "commitSha": "ae27f159577fce4ae66fc1727b1756381dd0c9ca",
+          "blobSha": "26566923f3bcd58184129709124805d5d05907c4",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Rilettura commit e confronto SHA blob dei byte pubblicati"
         }
       }
     },
