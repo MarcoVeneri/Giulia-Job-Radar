@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:31:30.529Z",
+  "generatedAt": "2027-01-01T15:22:19.380Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13347,9 +13347,9 @@
         },
         "publication": {
           "status": "verified",
-          "verifiedAt": "2027-01-01T14:31:30.529Z",
-          "commitSha": "ae27f159577fce4ae66fc1727b1756381dd0c9ca",
-          "blobSha": "26566923f3bcd58184129709124805d5d05907c4",
+          "verifiedAt": "2027-01-01T15:22:19.380Z",
+          "commitSha": "88a9155121ec0be3e9a87335a815848b91251ef9",
+          "blobSha": "28b55ff51cda53f86e55ed7d94aae1c7e6ef1ee3",
           "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
           "method": "Rilettura commit e confronto SHA blob dei byte pubblicati"
         },
@@ -13477,8 +13477,23 @@
             "verifiedNewJobs": 1,
             "activeJobs": 431,
             "publication": {
-              "status": "pending"
+              "status": "verified",
+              "verifiedAt": "2027-01-01T15:22:19.380Z",
+              "commitSha": "88a9155121ec0be3e9a87335a815848b91251ef9",
+              "blobSha": "28b55ff51cda53f86e55ed7d94aae1c7e6ef1ee3",
+              "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+              "method": "Rilettura commit e confronto SHA blob dei byte pubblicati"
             }
+          }
+        ],
+        "publicationHistory": [
+          {
+            "status": "verified",
+            "verifiedAt": "2027-01-01T14:31:30.529Z",
+            "commitSha": "ae27f159577fce4ae66fc1727b1756381dd0c9ca",
+            "blobSha": "26566923f3bcd58184129709124805d5d05907c4",
+            "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+            "method": "Rilettura commit e confronto SHA blob dei byte pubblicati"
           }
         ]
       }
