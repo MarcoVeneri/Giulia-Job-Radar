@@ -12773,13 +12773,13 @@
         "status": "partial",
         "scheduledFor": "2027-01-01T08:30:00Z",
         "startedAt": "2027-01-01T08:26:40.455Z",
-        "heartbeatAt": "2027-01-01T09:18:09.712Z",
+        "heartbeatAt": "2027-01-01T09:19:34.536Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 3,
-        "completedAt": "2027-01-01T08:27:16.818Z",
+        "requiredSourcesChecked": 9,
+        "completedAt": "2027-01-01T09:19:34.536Z",
         "sourcesAttempted": 10,
-        "sourcesVerified": 3,
-        "sourcesUnavailable": 0,
+        "sourcesVerified": 9,
+        "sourcesUnavailable": 1,
         "newJobs": 1,
         "verifiedNewJobs": 1,
         "activeJobs": 428,
@@ -12791,17 +12791,48 @@
             "country": "IT",
             "resultsShown": 1,
             "totalAvailable": 2,
-            "verifiedUrl": "https://it.indeed.com/viewjob?jk=a9fc83319075d68b"
+            "verifiedUrl": "https://it.indeed.com/viewjob?jk=a9fc83319075d68b",
+            "recovery": {
+              "status": "partial",
+              "method": "authorized_connector",
+              "query": "magazziniere",
+              "location": "Firenze",
+              "country": "IT",
+              "radius": 0,
+              "resultsShown": 8,
+              "totalAvailable": 12,
+              "pagination": "Parametro paginazione non esposto dal connettore; 4 risultati non restituiti.",
+              "verifiedNewJobs": 0,
+              "notes": "Bricocenter già presente. Altri risultati includono mansioni specialistiche, requisiti L68/99, inglese obbligatorio e Barberino di Mugello fuori perimetro. Il verifiedUrl Euro Market del checkpoint primario proviene da verifica web separata dalla query mensa."
+            }
           },
           "linkedin": {
             "status": "partial",
             "verifiedId": "4489256504",
-            "duplicates": 1
+            "duplicates": 1,
+            "recovery": {
+              "status": "partial",
+              "queries": [
+                "site:linkedin.com/jobs/view (confezionamento OR pelletteria OR \"operaio produzione\") (Reggello OR Montevarchi OR \"San Giovanni Valdarno\" OR \"Figline\")",
+                "site:linkedin.com/jobs/view (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo)"
+              ],
+              "individualPagesRead": 0,
+              "errors": [
+                "Scheda 4503229382 non accessibile in due tentativi"
+              ],
+              "pendingIds": [
+                "4503229382"
+              ],
+              "pagination": "Ricerca indicizzata, copertura e paginazione non esaustive",
+              "notes": "Conservata verifica primaria Camst 4489256504."
+            }
           }
         },
         "notes": "Copertura incompleta: 10 query indicizzate, una per fonte; non completate tutte le keyword e i comuni, né paginazione. Verificate schede individuali Randstad mensa Firenze, LinkedIn Camst Galluzzo e Indeed Euro Market Firenze. Altre fonti solo indicizzate, non conteggiate come verificate.",
         "publication": {
-          "status": "pending"
+          "status": "pending",
+          "previousVerifiedBlob": "1ed3edd6d8b6800fcd109f219c73fcdd51bd2918",
+          "previousVerifiedAt": "2027-01-01T09:19:34.536Z"
         },
         "recoveryAttempts": [
           {
@@ -12809,11 +12840,143 @@
             "scheduledFor": "2027-01-01T09:15:00Z",
             "targetScheduledFor": "2027-01-01T08:30:00Z",
             "startedAt": "2027-01-01T09:16:19.349608Z",
-            "heartbeatAt": "2027-01-01T09:18:09.712Z",
-            "status": "running",
+            "heartbeatAt": "2027-01-01T09:19:34.536Z",
+            "status": "partial",
             "mode": "recovery",
             "startDelaySeconds": 79.35,
-            "requiredSourcesTotal": 10
+            "requiredSourcesTotal": 10,
+            "completedAt": "2027-01-01T09:19:34.536Z",
+            "requiredSourcesChecked": 7,
+            "sourcesAttempted": 9,
+            "sourcesVerified": 7,
+            "sourcesUnavailable": 1,
+            "newJobs": null,
+            "verifiedNewJobs": 0,
+            "activeJobs": 428,
+            "sourceOutcomes": {
+              "Gi Group": {
+                "status": "partial",
+                "method": "individual_job_page",
+                "query": "confezionamento Reggello",
+                "urls": [
+                  "https://www.gigroup.it/offerte-lavoro-dettaglio/reggello-firenze-addetti-e-confezionamento-farmaceutico/1420959/"
+                ],
+                "individualPagesRead": 1,
+                "duplicates": 0,
+                "newJobs": 0,
+                "note": "Esclusa: diploma tecnico richiesto.",
+                "pagination": "Scheda singola; copertura keyword e comuni incompleta."
+              },
+              "Adecco Italia": {
+                "status": "partial",
+                "method": "individual_job_page",
+                "query": "magazziniere Terranuova Bracciolini",
+                "urls": [
+                  "https://www.adecco.com/it-it/cerca-lavoro/magazziniere-a-con-muletto_-levanella-terranuova-bracciolini-arezzo/bfcf67f1-6ecd-42ab-b8c8-1f9dc7f79aac"
+                ],
+                "individualPagesRead": 1,
+                "duplicates": 1,
+                "newJobs": 0,
+                "note": "Offerta già presente.",
+                "pagination": "Scheda singola; copertura keyword e comuni incompleta."
+              },
+              "Manpower Italia": {
+                "status": "partial",
+                "method": "individual_job_page",
+                "query": "vendita Firenze",
+                "urls": [
+                  "https://www.manpower.it/it/annuncio-lavoro/consumer-products/sales/addettoa-vendita/1074348"
+                ],
+                "individualPagesRead": 1,
+                "duplicates": 1,
+                "newJobs": 0,
+                "note": "Offerta già presente; formazione fuori sede da chiarire.",
+                "pagination": "Scheda singola; copertura keyword e comuni incompleta."
+              },
+              "Synergie Italia": {
+                "status": "partial",
+                "method": "individual_job_page",
+                "query": "confezionamento alimentare Reggello",
+                "urls": [
+                  "https://www.synergie-italia.it/candidato/offerte-di-lavoro/addettoa-al-confezionamento-alimentare-368894"
+                ],
+                "individualPagesRead": 1,
+                "duplicates": 1,
+                "newJobs": 0,
+                "note": "Offerta già presente.",
+                "pagination": "Scheda singola; copertura keyword e comuni incompleta."
+              },
+              "Openjobmetis": {
+                "status": "partial",
+                "method": "individual_job_page",
+                "query": "assemblaggio Figline e Incisa Valdarno",
+                "urls": [
+                  "https://www.openjobmetis.it/it/candidati/offerte-di-lavoro/addettaaddetto-assemblaggio-e-montaggio-manuale-144865"
+                ],
+                "individualPagesRead": 1,
+                "duplicates": 1,
+                "newJobs": 0,
+                "note": "Offerta già presente. Ulteriore scheda 142648 inaccessibile dopo due tentativi.",
+                "pagination": "Scheda singola; copertura keyword e comuni incompleta."
+              },
+              "Michael Page Italia": {
+                "status": "partial",
+                "method": "individual_job_page",
+                "query": "supporto operativo Arezzo",
+                "urls": [
+                  "https://www.michaelpage.it/job-detail/team-assistant-l6899-art-1/ref/jn-112026-7145320"
+                ],
+                "individualPagesRead": 1,
+                "duplicates": 0,
+                "newJobs": 0,
+                "note": "Esclusa: mansioni amministrative e requisito L68/99 non confermato.",
+                "pagination": "Scheda singola; copertura keyword e comuni incompleta."
+              },
+              "Indeed Italia": {
+                "status": "partial",
+                "method": "authorized_connector",
+                "query": "magazziniere",
+                "location": "Firenze",
+                "country": "IT",
+                "radius": 0,
+                "resultsShown": 8,
+                "totalAvailable": 12,
+                "pagination": "Parametro paginazione non esposto dal connettore; 4 risultati non restituiti.",
+                "verifiedNewJobs": 0,
+                "notes": "Bricocenter già presente. Altri risultati includono mansioni specialistiche, requisiti L68/99, inglese obbligatorio e Barberino di Mugello fuori perimetro. Il verifiedUrl Euro Market del checkpoint primario proviene da verifica web separata dalla query mensa."
+              },
+              "LinkedIn Jobs": {
+                "status": "partial",
+                "queries": [
+                  "site:linkedin.com/jobs/view (confezionamento OR pelletteria OR \"operaio produzione\") (Reggello OR Montevarchi OR \"San Giovanni Valdarno\" OR \"Figline\")",
+                  "site:linkedin.com/jobs/view (magazziniere OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo)"
+                ],
+                "individualPagesRead": 0,
+                "errors": [
+                  "Scheda 4503229382 non accessibile in due tentativi"
+                ],
+                "pendingIds": [
+                  "4503229382"
+                ],
+                "pagination": "Ricerca indicizzata, copertura e paginazione non esaustive",
+                "notes": "Conservata verifica primaria Camst 4489256504."
+              },
+              "Lavoro per Te Toscana": {
+                "status": "unavailable",
+                "query": "site:lavoro.regione.toscana.it \"FI307895\"",
+                "individualPagesRead": 0,
+                "attemptedIds": [
+                  "FI307895",
+                  "FI307777"
+                ],
+                "errors": [
+                  "FI307895 non accessibile due volte",
+                  "FI307777 non accessibile"
+                ],
+                "pagination": "Non accessibile"
+              }
+            },
+            "notes": "Recuperate verifiche individuali di sei fonti mancanti e nuova ricerca Indeed. Restano da completare copertura di tutte le keyword/comuni, paginazione e schede inaccessibili. Nessuna nuova offerta individualmente verificata in questo recupero."
           }
         ]
       }
