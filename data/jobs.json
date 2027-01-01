@@ -12740,18 +12740,69 @@
       "active": true,
       "firstSeenAt": "2026-12-31T14:38:17.198Z",
       "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-a9fc83319075d68b",
+      "date": "2027-01-01",
+      "company": "Euro Market",
+      "title": "Magazziniere anche senza esperienza",
+      "location": "Firenze",
+      "contract": "Da confermare",
+      "salary": "1.360–1.995,69 €/mese, lordo/netto non specificato",
+      "score": 8,
+      "url": "https://it.indeed.com/viewjob?jk=a9fc83319075d68b",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=a9fc83319075d68b",
+      "summary": "Ricevimento e controllo merci, carico e scarico, preparazione ordini e controllo scorte. Formazione iniziale prevista.",
+      "category": "Magazzino",
+      "source": "Indeed Italia",
+      "active": true,
+      "remote": false,
+      "workMode": "In presenza",
+      "firstSeenAt": "2027-01-01T08:27:16.818Z",
+      "firstSeenRun": "09:30",
+      "checks": [
+        "Scheda individuale verificata il 1 gennaio 2027",
+        "Tipologia contrattuale e indirizzo preciso da confermare"
+      ]
     }
   ],
   "audit": {
     "date": "2027-01-01",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2027-01-01T08:30:00Z",
         "startedAt": "2027-01-01T08:26:40.455Z",
-        "heartbeatAt": "2027-01-01T08:26:40.455Z",
+        "heartbeatAt": "2027-01-01T08:27:16.818Z",
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 0
+        "requiredSourcesChecked": 3,
+        "completedAt": "2027-01-01T08:27:16.818Z",
+        "sourcesAttempted": 10,
+        "sourcesVerified": 3,
+        "sourcesUnavailable": 0,
+        "newJobs": 1,
+        "verifiedNewJobs": 1,
+        "activeJobs": 428,
+        "checkpoints": {
+          "indeed": {
+            "status": "partial",
+            "query": "addetto mensa",
+            "location": "Firenze",
+            "country": "IT",
+            "resultsShown": 1,
+            "totalAvailable": 2,
+            "verifiedUrl": "https://it.indeed.com/viewjob?jk=a9fc83319075d68b"
+          },
+          "linkedin": {
+            "status": "partial",
+            "verifiedId": "4489256504",
+            "duplicates": 1
+          }
+        },
+        "notes": "Copertura incompleta: 10 query indicizzate, una per fonte; non completate tutte le keyword e i comuni, né paginazione. Verificate schede individuali Randstad mensa Firenze, LinkedIn Camst Galluzzo e Indeed Euro Market Firenze. Altre fonti solo indicizzate, non conteggiate come verificate.",
+        "publication": {
+          "status": "pending"
+        }
       }
     },
     "history": {
