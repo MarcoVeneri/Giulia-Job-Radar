@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:24:14.910972+01:00",
+  "generatedAt": "2027-01-01T09:20:40.484Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -12830,9 +12830,12 @@
         },
         "notes": "Copertura incompleta: 10 query indicizzate, una per fonte; non completate tutte le keyword e i comuni, né paginazione. Verificate schede individuali Randstad mensa Firenze, LinkedIn Camst Galluzzo e Indeed Euro Market Firenze. Altre fonti solo indicizzate, non conteggiate come verificate.",
         "publication": {
-          "status": "pending",
-          "previousVerifiedBlob": "1ed3edd6d8b6800fcd109f219c73fcdd51bd2918",
-          "previousVerifiedAt": "2027-01-01T09:19:34.536Z"
+          "status": "verified",
+          "verifiedAt": "2027-01-01T09:20:40.484Z",
+          "commitSha": "c078305694f80062ba4bde850c91c2de1b690254",
+          "blobSha": "697784a3c44e07af205d57fbcd79f6cef128b6c0",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Commit reread and Git blob SHA of deployed bytes matched"
         },
         "recoveryAttempts": [
           {
