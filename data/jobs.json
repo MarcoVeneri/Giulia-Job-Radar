@@ -12773,7 +12773,7 @@
         "status": "partial",
         "scheduledFor": "2027-01-01T08:30:00Z",
         "startedAt": "2027-01-01T08:26:40.455Z",
-        "heartbeatAt": "2027-01-01T08:27:16.818Z",
+        "heartbeatAt": "2027-01-01T09:18:09.712Z",
         "requiredSourcesTotal": 10,
         "requiredSourcesChecked": 3,
         "completedAt": "2027-01-01T08:27:16.818Z",
@@ -12802,7 +12802,20 @@
         "notes": "Copertura incompleta: 10 query indicizzate, una per fonte; non completate tutte le keyword e i comuni, né paginazione. Verificate schede individuali Randstad mensa Firenze, LinkedIn Camst Galluzzo e Indeed Euro Market Firenze. Altre fonti solo indicizzate, non conteggiate come verificate.",
         "publication": {
           "status": "pending"
-        }
+        },
+        "recoveryAttempts": [
+          {
+            "id": "41c886cc-6070-8328-958a-9437b491b7d8",
+            "scheduledFor": "2027-01-01T09:15:00Z",
+            "targetScheduledFor": "2027-01-01T08:30:00Z",
+            "startedAt": "2027-01-01T09:16:19.349608Z",
+            "heartbeatAt": "2027-01-01T09:18:09.712Z",
+            "status": "running",
+            "mode": "recovery",
+            "startDelaySeconds": 79.35,
+            "requiredSourcesTotal": 10
+          }
+        ]
       }
     },
     "history": {
