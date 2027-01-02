@@ -12839,19 +12839,44 @@
       "active": true,
       "firstSeenAt": "2027-01-01T15:21:01.661Z",
       "firstSeenRun": "15:30"
+    },
+    {
+      "id": "indeed-3da2c8f8c9947170",
+      "title": "Magazziniere full-time",
+      "company": "Dimensione Elettronica Srl",
+      "location": "Arezzo",
+      "category": "Magazzino",
+      "score": 9,
+      "date": "",
+      "source": "Indeed Italia",
+      "url": "https://it.indeed.com/viewjob?jk=3da2c8f8c9947170",
+      "originalUrl": "https://it.indeed.com/viewjob?jk=3da2c8f8c9947170",
+      "contract": "Tempo indeterminato, full-time",
+      "salary": "1.200–1.500 € mensili indicati",
+      "summary": "Preparazione ordini, sistemazione e controllo merci con attività manuali. Valutati anche candidati alla prima esperienza. Orario indicato lunedì–venerdì 08–13 e 15:30–18:30, sabato 09–13, monte ore da chiarire.",
+      "checks": [
+        "Scheda individuale verificata il 02/01/2027",
+        "Sede Arezzo confermata",
+        "Da chiarire monte ore e natura lorda o netta della retribuzione"
+      ],
+      "workMode": "In presenza",
+      "remote": false,
+      "active": true,
+      "firstSeenAt": "2027-01-02T08:35:03.983Z",
+      "firstSeenRun": "09:30"
     }
   ],
   "audit": {
     "date": "2027-01-02",
     "runs": {
       "09:30": {
-        "status": "running",
+        "status": "partial",
         "scheduledFor": "2027-01-02T08:30:00Z",
         "startedAt": "2027-01-02T08:32:18.987Z",
-        "heartbeatAt": "2027-01-02T08:34:19.714Z",
+        "heartbeatAt": "2027-01-02T08:35:03.983Z",
         "startDelaySeconds": 138.987,
         "requiredSourcesTotal": 10,
-        "requiredSourcesChecked": 0,
+        "requiredSourcesChecked": 9,
         "sourceOutcomes": {
           "LinkedIn Jobs": {
             "status": "partial",
@@ -12863,8 +12888,23 @@
             ],
             "indexedResults": 26,
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata",
-            "individualDetailsVerified": 1,
-            "errors": []
+            "individualDetailsVerified": 3,
+            "errors": [],
+            "verifiedIds": [
+              "4498372021",
+              "4503229382",
+              "4485585610"
+            ],
+            "excluded": [
+              {
+                "id": "4503229382",
+                "reason": "Diploma tecnico obbligatorio"
+              },
+              {
+                "id": "4485585610",
+                "reason": "Inglese fluente obbligatorio"
+              }
+            ]
           },
           "Randstad Italia": {
             "status": "partial",
@@ -12877,7 +12917,10 @@
             "indexedResults": 21,
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata",
             "individualDetailsVerified": 1,
-            "errors": []
+            "errors": [],
+            "verifiedIds": [
+              "be00d337-812e-4f3d-96aa-91f53cd42715"
+            ]
           },
           "Gi Group": {
             "status": "partial",
@@ -12890,7 +12933,13 @@
             "indexedResults": 25,
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata",
             "individualDetailsVerified": 1,
-            "errors": []
+            "errors": [],
+            "verifiedIds": [
+              "1425423"
+            ],
+            "duplicates": [
+              "gigroup-firenze-magazziniere-farmaceutica-1397581"
+            ]
           },
           "Indeed Italia": {
             "status": "partial",
@@ -12902,7 +12951,7 @@
             ],
             "indexedResults": 26,
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata. Connettore senza parametro pagina",
-            "individualDetailsVerified": 8,
+            "individualDetailsVerified": 9,
             "errors": [],
             "connectorQueries": [
               {
@@ -12921,6 +12970,21 @@
                 "resultsShown": 7,
                 "totalAvailable": 13
               }
+            ],
+            "verifiedIds": [
+              "3da2c8f8c9947170",
+              "f1434f68038a5624"
+            ],
+            "duplicates": [
+              "Zoolandia Market",
+              "Bricocenter",
+              "Gran Caffè della Stazione"
+            ],
+            "excluded": [
+              "ONIVERSE sede Barberino di Mugello",
+              "Max Mara inglese obbligatorio",
+              "Valenza e Tavanti collocamento mirato non documentato",
+              "Louis Vuitton ruolo manageriale"
             ]
           },
           "Adecco Italia": {
@@ -12940,6 +13004,9 @@
             "individualDetailsVerified": 1,
             "errors": [
               "Nessun risultato adecco.it, recuperato dominio adecco.com/it-it"
+            ],
+            "verifiedIds": [
+              "bfcf67f1-6ecd-42ab-b8c8-1f9dc7f79aac"
             ]
           },
           "Manpower Italia": {
@@ -12953,7 +13020,10 @@
             "indexedResults": 26,
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata",
             "individualDetailsVerified": 1,
-            "errors": []
+            "errors": [],
+            "verifiedIds": [
+              "945781"
+            ]
           },
           "Synergie Italia": {
             "status": "partial",
@@ -12966,7 +13036,13 @@
             "indexedResults": 12,
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata",
             "individualDetailsVerified": 1,
-            "errors": []
+            "errors": [],
+            "verifiedIds": [
+              "370799"
+            ],
+            "duplicates": [
+              "synergie-368085"
+            ]
           },
           "Openjobmetis": {
             "status": "partial",
@@ -12980,7 +13056,10 @@
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata",
             "individualDetailsVerified": 1,
             "errors": [
-              "136621 inaccessibile, retry in corso"
+              "Scheda 136621 inaccessibile dopo due tentativi"
+            ],
+            "verifiedIds": [
+              "144865"
             ]
           },
           "Michael Page Italia": {
@@ -12994,10 +13073,16 @@
             "indexedResults": 18,
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata",
             "individualDetailsVerified": 1,
-            "errors": []
+            "errors": [],
+            "verifiedIds": [
+              "jn-112026-7153139"
+            ],
+            "excluded": [
+              "Ruolo direttivo, competenze tecniche e inglese superiori al profilo"
+            ]
           },
           "Lavoro per Te Toscana": {
-            "status": "partial",
+            "status": "unavailable",
             "queries": [
               "site:lavoro.regione.toscana.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
               "site:lavoro.regione.toscana.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
@@ -13008,7 +13093,9 @@
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata",
             "individualDetailsVerified": 0,
             "errors": [
-              "FI307815 inaccessibile, retry in corso"
+              "FI307815 inaccessibile dopo due tentativi",
+              "FI307777 inaccessibile",
+              "AR306008 restituisce elenco vuoto, scheda non verificata"
             ]
           }
         },
@@ -13023,7 +13110,7 @@
             ],
             "indexedResults": 26,
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata. Connettore senza parametro pagina",
-            "individualDetailsVerified": 8,
+            "individualDetailsVerified": 9,
             "errors": [],
             "connectorQueries": [
               {
@@ -13042,6 +13129,21 @@
                 "resultsShown": 7,
                 "totalAvailable": 13
               }
+            ],
+            "verifiedIds": [
+              "3da2c8f8c9947170",
+              "f1434f68038a5624"
+            ],
+            "duplicates": [
+              "Zoolandia Market",
+              "Bricocenter",
+              "Gran Caffè della Stazione"
+            ],
+            "excluded": [
+              "ONIVERSE sede Barberino di Mugello",
+              "Max Mara inglese obbligatorio",
+              "Valenza e Tavanti collocamento mirato non documentato",
+              "Louis Vuitton ruolo manageriale"
             ]
           },
           "linkedin": {
@@ -13054,9 +13156,35 @@
             ],
             "indexedResults": 26,
             "pagination": "Ricerca indicizzata in quattro famiglie, paginazione nativa non completata",
-            "individualDetailsVerified": 1,
-            "errors": []
+            "individualDetailsVerified": 3,
+            "errors": [],
+            "verifiedIds": [
+              "4498372021",
+              "4503229382",
+              "4485585610"
+            ],
+            "excluded": [
+              {
+                "id": "4503229382",
+                "reason": "Diploma tecnico obbligatorio"
+              },
+              {
+                "id": "4485585610",
+                "reason": "Inglese fluente obbligatorio"
+              }
+            ]
           }
+        },
+        "completedAt": "2027-01-02T08:35:03.983Z",
+        "sourcesAttempted": 10,
+        "sourcesVerified": 9,
+        "sourcesUnavailable": 1,
+        "newJobs": 1,
+        "verifiedNewJobs": 1,
+        "activeJobs": 432,
+        "notes": "44 query indicizzate con tutte le keyword del catalogo raggruppate e comuni consentiti, più due query connettore Indeed. Verificate 19 schede individuali su nove portali. Copertura parziale: paginazione nativa non completata, Toscana Lavoro senza scheda verificabile e Openjobmetis 136621 inaccessibile dopo retry. Deduplicati titoli e posizioni equivalenti. Nessuna disattivazione.",
+        "publication": {
+          "status": "pending"
         }
       }
     },
