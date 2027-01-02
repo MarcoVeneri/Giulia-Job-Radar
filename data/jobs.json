@@ -13238,18 +13238,21 @@
             "indexedResults": 11
           },
           "Gi Group": {
-            "status": "unavailable",
+            "status": "partial",
             "queries": [
               "site:gigroup.it (\"addetto vendita\" OR \"commessa\" OR \"cassiere\" OR \"supermercato\" OR \"GDO\" OR \"alimentari\" OR \"surgelati\" OR \"banco gastronomia\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
               "site:gigroup.it (\"barista\" OR \"banconista\" OR \"ristorazione\" OR \"addetto mensa\" OR \"porzionamento pasti\" OR \"distribuzione pasti\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
               "site:gigroup.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
               "site:gigroup.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
             ],
-            "individualDetailsVerified": 0,
+            "individualDetailsVerified": 1,
             "pagination": "Risultati indicizzati, paginazione nativa non completata",
             "indexedResults": 13,
             "errors": [
-              "Scheda individuale inaccessibile dopo retry"
+              "Primo accesso fallito, retry riuscito"
+            ],
+            "excluded": [
+              "1420959 richiede diploma tecnico"
             ]
           },
           "Indeed Italia": {
@@ -13391,14 +13394,14 @@
             "indexedResults": 12
           }
         },
-        "requiredSourcesChecked": 7,
+        "requiredSourcesChecked": 8,
         "sourcesAttempted": 10,
-        "sourcesVerified": 7,
-        "sourcesUnavailable": 2,
+        "sourcesVerified": 8,
+        "sourcesUnavailable": 1,
         "newJobs": null,
         "verifiedNewJobs": 0,
         "activeJobs": 432,
-        "notes": "40 query sulle famiglie e comuni del catalogo. Sette schede individuali verificate, offerte pertinenti già presenti. Paginazione e verifica delle altre schede incomplete. Adecco senza risultati sul dominio del catalogo. Esito parziale.",
+        "notes": "40 query sulle famiglie e comuni del catalogo. Otto schede individuali verificate, offerte pertinenti già presenti. Paginazione e verifica delle altre schede incomplete. Adecco senza risultati sul dominio del catalogo. Esito parziale.",
         "publication": {
           "status": "pending"
         }
