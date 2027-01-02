@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:36:13.964Z",
+  "generatedAt": "2027-01-02T14:33:30.648Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13403,7 +13403,11 @@
         "activeJobs": 432,
         "notes": "40 query sulle famiglie e comuni del catalogo. Otto schede individuali verificate, offerte pertinenti già presenti. Paginazione e verifica delle altre schede incomplete. Adecco senza risultati sul dominio del catalogo. Esito parziale.",
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2027-01-02T14:33:30.648Z",
+          "commitSha": "05cdee4e3620d75d1d82b066e53eb93c1aee2940",
+          "blobSha": "1ddafce5efdb26eb386129c8b54f7a407bc00820",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
         }
       }
     },
