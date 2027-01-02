@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T14:33:30.648Z",
+  "generatedAt": "2027-01-02T15:20:56.272Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13526,7 +13526,14 @@
                 "pagination": "Non recuperata"
               }
             },
-            "notes": "Recuperata scheda Adecco sul dominio attuale, posizione già presente. Paginazione LinkedIn e Indeed e scheda Toscana ancora inaccessibili. Altre fasi di paginazione ancora incomplete."
+            "notes": "Recuperata scheda Adecco sul dominio attuale, posizione già presente. Paginazione LinkedIn e Indeed e scheda Toscana ancora inaccessibili. Altre fasi di paginazione ancora incomplete.",
+            "publication": {
+              "status": "verified",
+              "verifiedAt": "2027-01-02T15:20:56.272Z",
+              "commitSha": "925113af264c6e7f49750897df5e4e14b57715bb",
+              "blobSha": "2862dc0171d730f5bd49fc0895c94afa204b4c52",
+              "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json"
+            }
           }
         ]
       }
