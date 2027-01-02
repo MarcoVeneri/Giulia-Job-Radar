@@ -13285,12 +13285,30 @@
               "site:adecco.it (\"confezionamento\" OR \"pelletteria\" OR \"operaio produzione\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")",
               "site:adecco.it (\"magazziniere\" OR \"ricevimento merci\" OR \"smistamento merci\" OR \"servizi operativi\") (Firenze OR Arezzo OR \"Figline e Incisa Valdarno\" OR Reggello OR \"Rignano sull'Arno\" OR \"San Giovanni Valdarno\" OR Montevarchi OR \"Terranuova Bracciolini\" OR Cavriglia OR \"Loro Ciuffenna\" OR \"Castelfranco Piandiscò\" OR Bucine OR \"Laterina Pergine Valdarno\")"
             ],
-            "individualDetailsVerified": 0,
+            "individualDetailsVerified": 1,
             "pagination": "Risultati indicizzati, paginazione nativa non completata",
             "indexedResults": 0,
             "errors": [
               "Nessun risultato indicizzato sul dominio del catalogo, verifica incompleta"
-            ]
+            ],
+            "recovery": {
+              "status": "partial",
+              "queries": [
+                "site:adecco.com/it-it/offerte-lavoro (mensa OR confezionamento OR magazziniere OR vendita) (Firenze OR Arezzo OR Reggello OR Montevarchi)"
+              ],
+              "indexedResults": 12,
+              "individualDetailsVerified": 1,
+              "verifiedIds": [
+                "22008f8a-42b9-4b6d-be9e-c612e4a89b60"
+              ],
+              "duplicates": [
+                "adecco-bfcf67f1-6ecd-42ab-b8c8-1f9dc7f79aac"
+              ],
+              "errors": [
+                "Scheda 50132724 inaccessibile dopo due tentativi"
+              ],
+              "pagination": "Non completata"
+            }
           },
           "Manpower Italia": {
             "status": "partial",
@@ -13394,9 +13412,9 @@
             "indexedResults": 12
           }
         },
-        "requiredSourcesChecked": 8,
+        "requiredSourcesChecked": 9,
         "sourcesAttempted": 10,
-        "sourcesVerified": 8,
+        "sourcesVerified": 9,
         "sourcesUnavailable": 1,
         "newJobs": null,
         "verifiedNewJobs": 0,
@@ -13412,11 +13430,103 @@
         "recoveryAttempts": [
           {
             "id": "2027-01-02T15:15:00Z",
-            "status": "running",
+            "status": "partial",
             "scheduledFor": "2027-01-02T15:15:00Z",
             "startedAt": "2027-01-02T15:18:41.743Z",
-            "heartbeatAt": "2027-01-02T15:19:14.844Z",
-            "sourceOutcomes": {}
+            "heartbeatAt": "2027-01-02T15:19:53.289Z",
+            "sourceOutcomes": {
+              "Adecco Italia": {
+                "status": "partial",
+                "queries": [
+                  "site:adecco.com/it-it/offerte-lavoro (mensa OR confezionamento OR magazziniere OR vendita) (Firenze OR Arezzo OR Reggello OR Montevarchi)"
+                ],
+                "indexedResults": 12,
+                "individualDetailsVerified": 1,
+                "verifiedIds": [
+                  "22008f8a-42b9-4b6d-be9e-c612e4a89b60"
+                ],
+                "duplicates": [
+                  "adecco-bfcf67f1-6ecd-42ab-b8c8-1f9dc7f79aac"
+                ],
+                "errors": [
+                  "Scheda 50132724 inaccessibile dopo due tentativi"
+                ],
+                "pagination": "Non completata"
+              },
+              "Indeed Italia": {
+                "status": "unavailable",
+                "urls": [
+                  "https://it.indeed.com/jobs?q=addetto+mensa&l=Firenze&radius=0&start=10"
+                ],
+                "attempts": 2,
+                "individualDetailsVerified": 0,
+                "errors": [
+                  "Accesso non disponibile dopo retry"
+                ],
+                "pagination": "Non recuperata"
+              },
+              "LinkedIn Jobs": {
+                "status": "unavailable",
+                "urls": [
+                  "https://it.linkedin.com/jobs/search/?keywords=magazziniere&location=Arezzo&start=25"
+                ],
+                "attempts": 2,
+                "individualDetailsVerified": 0,
+                "errors": [
+                  "Accesso non disponibile dopo retry"
+                ],
+                "pagination": "Non recuperata"
+              },
+              "Lavoro per Te Toscana": {
+                "status": "unavailable",
+                "urls": [
+                  "https://lavoro.regione.toscana.it/ToscanaLavoro/cittadini/offerteLavoro.xhtml?q1=FI307777"
+                ],
+                "attempts": 2,
+                "individualDetailsVerified": 0,
+                "errors": [
+                  "Accesso non disponibile dopo retry"
+                ],
+                "pagination": "Non recuperata"
+              }
+            },
+            "completedAt": "2027-01-02T15:19:53.289Z",
+            "startDelaySeconds": 221.743,
+            "requiredSourcesTotal": 10,
+            "requiredSourcesChecked": 1,
+            "sourcesAttempted": 4,
+            "sourcesVerified": 1,
+            "sourcesUnavailable": 3,
+            "newJobs": null,
+            "verifiedNewJobs": 0,
+            "activeJobs": 432,
+            "checkpoints": {
+              "indeed": {
+                "status": "unavailable",
+                "urls": [
+                  "https://it.indeed.com/jobs?q=addetto+mensa&l=Firenze&radius=0&start=10"
+                ],
+                "attempts": 2,
+                "individualDetailsVerified": 0,
+                "errors": [
+                  "Accesso non disponibile dopo retry"
+                ],
+                "pagination": "Non recuperata"
+              },
+              "linkedin": {
+                "status": "unavailable",
+                "urls": [
+                  "https://it.linkedin.com/jobs/search/?keywords=magazziniere&location=Arezzo&start=25"
+                ],
+                "attempts": 2,
+                "individualDetailsVerified": 0,
+                "errors": [
+                  "Accesso non disponibile dopo retry"
+                ],
+                "pagination": "Non recuperata"
+              }
+            },
+            "notes": "Recuperata scheda Adecco sul dominio attuale, posizione già presente. Paginazione LinkedIn e Indeed e scheda Toscana ancora inaccessibili. Altre fasi di paginazione ancora incomplete."
           }
         ]
       }
