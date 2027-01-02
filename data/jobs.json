@@ -13205,6 +13205,14 @@
             "sourceOutcomes": {}
           }
         ]
+      },
+      "15:30": {
+        "status": "running",
+        "scheduledFor": "2027-01-02T14:30:00Z",
+        "startedAt": "2027-01-02T14:30:35.573Z",
+        "heartbeatAt": "2027-01-02T14:31:14.396Z",
+        "requiredSourcesTotal": 10,
+        "sourceOutcomes": {}
       }
     },
     "history": {
