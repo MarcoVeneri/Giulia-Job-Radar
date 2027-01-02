@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:42:36.292876+01:00",
+  "generatedAt": "2027-01-02T08:36:13.964Z",
   "source": "Ricerca quotidiana Giulia",
   "jobs": [
     {
@@ -13184,7 +13184,12 @@
         "activeJobs": 432,
         "notes": "44 query indicizzate con tutte le keyword del catalogo raggruppate e comuni consentiti, più due query connettore Indeed. Verificate 19 schede individuali su nove portali. Copertura parziale: paginazione nativa non completata, Toscana Lavoro senza scheda verificabile e Openjobmetis 136621 inaccessibile dopo retry. Deduplicati titoli e posizioni equivalenti. Nessuna disattivazione.",
         "publication": {
-          "status": "pending"
+          "status": "verified",
+          "verifiedAt": "2027-01-02T08:36:13.964Z",
+          "commitSha": "712af870d260ff83f66778de43ea94daf41071bd",
+          "blobSha": "4aa33e89e42448ed64e965d7944979fd21fb5dda",
+          "pagesUrl": "https://marcoveneri.github.io/Giulia-Job-Radar/data/jobs.json",
+          "method": "Rilettura commit e confronto SHA blob dei byte pubblicati"
         }
       }
     },
